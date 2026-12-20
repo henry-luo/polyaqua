@@ -1,0 +1,20 @@
+{
+  "name": "polyaqua",
+  "version": "0.1.0",
+  "description": "Aqua models in three.js with live motion, three detail levels and GLB downloads.",
+  "type": "module",
+  "license": "MIT",
+  "repository": "https://github.com/henry-luo/polyaqua.git",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node tests/check.mjs",
+    "test:all": "node tests/check.mjs --all",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "gltf-validator": "2.0.0-dev.3.10",
+    "puppeteer-core": "24.37.2",
+    "three": "0.187.0"
+  }
+}

@@ -1,0 +1,2451 @@
+{
+  "aqua-life/boesemani": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/melanotaenia_boesemani/melanotaenia_boesemani.glb",
+      "sha256": "78d15331485b02e9313456beb739ae3cac8d695cf34cfae749276b7570cc6c14",
+      "skinHash": "64057b232d64c018b6a617f032ddc85d897166ddb218a5d458b9b5dc718adbb0"
+    }
+  ],
+  "aqua-life/common-goldfish": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/carassius_auratus/carassius_auratus.glb",
+      "sha256": "575a8742daebbad2cd7a52aa056589ea68839ec816b1a02d2c5d3fceb7cae616",
+      "skinHash": "126e92440d04a0abc37cdf68554f19865e5340c0a35d99841a46cfe45f24d927"
+    }
+  ],
+  "aqua-life/neon-tetra": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/paracheirodon_innesi/paracheirodon_innesi.glb",
+      "sha256": "6556f4be18b9505e09cf656c2053ef1582d28ae915c51cf680c4ed86cacba98b",
+      "skinHash": "213590f3422ec7f833f0a46f404fd2c295249969d8e7f8a1424e7ebbd465a204"
+    }
+  ],
+  "aqua-sea/bigfin-squid": [
+    {
+      "url": "https://cda-social.github.io/aquarium/squid/aori.json",
+      "sha256": "9baaed7abcfddeccaec5a6ae88a0c3cf67ee677c7588fc4c5c1f1f816bda6955"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/squid/aori_dorsal.webp",
+      "sha256": "7a6a4e37e3fd032e550ae8d0d9afe3ee0efbe51dff69347aad478dc06c2f364f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/squid/aori_side.webp",
+      "sha256": "e058e926ee25ad68739cb2542621c1a25fcd12fc1a6a554785782f76c8a111eb"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/squid/aori_ventral.webp",
+      "sha256": "6d34fa010cbe23cce3c004d5628e4a4d11566e0893c812947f75ef5758b83343"
+    }
+  ],
+  "aqua-sea/clown-trigger": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/balistoides_conspicillum/balistoides_conspicillum.glb",
+      "sha256": "0df0ee08324236c7cecb003b14742f5740e0911645f843d7a273a2bd0886fa7e",
+      "skinHash": "516475ae715f30d9e87383318755e15b7147f56ec21d09800a7c4641a079b116"
+    }
+  ],
+  "aqua-sea/regal-angel": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/pygoplites_diacanthus/pygoplites_diacanthus.glb",
+      "sha256": "39506d1da57c191b78e00d4518050cc223a8ff58ef18fbcf6c33b881b8ea44b2",
+      "skinHash": "4f5c2bb9333d10f74699b448824fcb8987f7aac363076d6838d89ea70b9297ba"
+    }
+  ],
+  "aquascaping/k1": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/k1.glb",
+      "sha256": "e34ee0af88cbd7207c7d276f4087737acf73ad9e6503c5864d9cf79a3cae8c7f"
+    }
+  ],
+  "aquascaping/k2": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/k2.glb",
+      "sha256": "a49e3ae45270878cbec05756ae3c598c1946fe53778b3e54d9378eea7eee3458"
+    }
+  ],
+  "aquascaping/k3": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/k3.glb",
+      "sha256": "3a0f5ab35e621e54ac23977b503ea73b82f33eb58b848386fcfcd42fe0b3099e"
+    }
+  ],
+  "aquascaping/k4": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/k4.glb",
+      "sha256": "ee83a7c36b525e43020dc394fb557915b1d8f2d78e6c017d2903957a8cac45d6"
+    }
+  ],
+  "aquascaping/k5": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/k5.glb",
+      "sha256": "360cd1363929a0f82744079601cb004cee406d2dce333fb4ec00ea9ca40e4332"
+    }
+  ],
+  "aquascaping/r0": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/r0.glb",
+      "sha256": "50371e64f116a91957a650e175595f17f689066d11b9fe5315a2345fc77fdd13"
+    }
+  ],
+  "aquascaping/r1": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/r1.glb",
+      "sha256": "407b2d561e17f472a66bd11eac85ef29d2f6cb23374e91b6cb8d95aa81a53539"
+    }
+  ],
+  "aquascaping/r2": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/r2.glb",
+      "sha256": "57e9eb456bb38bb75914c8996d151feca9edc592694f6151d26238950d4d88a4"
+    }
+  ],
+  "aquascaping/r3": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/r3.glb",
+      "sha256": "a5eaac4348fc895b927be4c10e9900a95a029e2c90511b11887728c33767418f"
+    }
+  ],
+  "nachat-fish/abeny": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/abeny.glb",
+      "sha256": "369c70f35a8729f4b77394394713fa20529e9246ef029f5eb1f62de47fca8a04"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/abeny_lo.glb",
+      "sha256": "0bcd6e34c665687e042b889d939554e9b705761afe9691ba81ec74cc80a2741c"
+    }
+  ],
+  "nachat-fish/aigo": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/aigo.glb",
+      "sha256": "a8ff53ab6afca79965c4d5a78c3b672b439aa47e6f84aabef4015533402a84f8"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/aigo_lo.glb",
+      "sha256": "efd2354fb49a9aed63d39031aafd2888e5d5f64a085c0eafac706fd6fed7e11f"
+    }
+  ],
+  "nachat-fish/aji": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/aji.glb",
+      "sha256": "aa3892a3c28395aef09d648ead7606a34e38e23b47bc52f4927c29b1ccc5a537"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/aji_lo.glb",
+      "sha256": "e44092c15c4187458db3a1b15603b0d3a678450496e210a69f06a6baa9151f95"
+    }
+  ],
+  "nachat-fish/akaei": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/akaei.glb",
+      "sha256": "b27fd824c9415145c732d3240cb325bd80b431ec0bacc1d109fcfeb5d813c2c6"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/akaei_lo.glb",
+      "sha256": "03fea593091119fd3f979d578078dff9e8af113cc9998b45594838c0328d1fc3"
+    }
+  ],
+  "nachat-fish/akahata": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/akahata.glb",
+      "sha256": "c7ac0de4e0ea7a2ec64d87e245c3ce177559335ba496f1c1f91d7f11a87987d0"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/akahata_lo.glb",
+      "sha256": "b6b5287a4f160be57563f5de5cdb3ce8f85e160834a0f75d6beed3fff9ae1041"
+    }
+  ],
+  "nachat-fish/akahire": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/akahire.glb",
+      "sha256": "62f2498489a45a6959e75e217491e43185eb84184aafca6681593c4ad521ae0b"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/akahire_lo.glb",
+      "sha256": "d2659ed57652bee5e155d27575d9cbc95e4ab7ad9309b9b6032c0f558a058e27"
+    }
+  ],
+  "nachat-fish/akanehanagoi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/akanehanagoi.glb",
+      "sha256": "8556fd855397d69bd14fcf8b91af0b3ab417730446f2961e0f124c5e2fe0888c"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/akanehanagoi_lo.glb",
+      "sha256": "d987935c41e0a0d509ac5698818f6ab4fedcf20c48ff45dbd9c56866be9ab9de"
+    }
+  ],
+  "nachat-fish/amadai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/amadai.glb",
+      "sha256": "e4b4804f0ebf578f39f63f77d25c821299a4ccb4bdcf8349ef629c2915e2e0ba"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/amadai_lo.glb",
+      "sha256": "5bd4142e5f832501d3acc1fd60295188fc332a75be739b8b1dc54d4e885ac4d8"
+    }
+  ],
+  "nachat-fish/amago": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/amago.glb",
+      "sha256": "5ecf311605c5d92508d272979f95baef943644c90ac768b2a10a4af2c0df80b4"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/amago_lo.glb",
+      "sha256": "eabbefeb4d98e6c7ea9b0bd11e5d085e21e5cbc3edc303d9c10a48a56685b40e"
+    }
+  ],
+  "nachat-fish/angelfish": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/angelfish.glb",
+      "sha256": "17ebf7ed5dc6473324e5ae2c4aea77ec90dd2fc98eb4db19c5b7680c8736a5fc"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/angelfish_lo.glb",
+      "sha256": "be8c59ba5359e3f852df5129055f15c4f23dbcef03ab915ccc3f57f60c71d096"
+    }
+  ],
+  "nachat-fish/apisto": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/apisto.glb",
+      "sha256": "841cd694e87b94092a352e62e95a98051414a2be31f65673314f6823f76ba153"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/apisto_lo.glb",
+      "sha256": "de5e7ea1ca11f5d15ecf5ed59cc91826cca1da47109f646c8586765525afbf7f"
+    }
+  ],
+  "nachat-fish/asianarowana": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/asianarowana.glb",
+      "sha256": "d597245bf2696e9b4015263b157fdbe60e26719133792794b9c0a066c77fd935"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/asianarowana_lo.glb",
+      "sha256": "dbfa3a74e22bb8b522273eba290b9b2ecad570365a271ad458d6cf18eda6de73"
+    }
+  ],
+  "nachat-fish/azumanishiki": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/azumanishiki.glb",
+      "sha256": "3d019ff387be588cb431157dfec8ddcde73389cab6712f9e794024eab4bcae2e"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/azumanishiki_lo.glb",
+      "sha256": "3ae16faf3d63c13bb905f61e1c7d0ca758e4e24e9a0d9e70929f0abd9304ff83"
+    }
+  ],
+  "nachat-fish/baratanago": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/baratanago.glb",
+      "sha256": "010e9395c365383bf7524b9fe9bde90a4b52bf3623ad2dd748555cc0b4a2b8e6"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/baratanago_lo.glb",
+      "sha256": "1b372c559e22cb4d2df17b59bb6d1b6680d680cebeef18c6eac76b40fa1bdecc"
+    }
+  ],
+  "nachat-fish/betta": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/betta.glb",
+      "sha256": "364e551c974f0748a9931e01c414b5689eac8b737327a0293690d44acad111e6"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/betta_lo.glb",
+      "sha256": "4adc80d18803a4a8c813ed991e21e992a0e72136bad118e0682838fb2ea2fcc9"
+    }
+  ],
+  "nachat-fish/blackmolly": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/blackmolly.glb",
+      "sha256": "1a62e6753e9a68edae5619bb00cc5a46182181c962610369136193ef6c04f4c5"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/blackmolly_lo.glb",
+      "sha256": "b42d2ca5391821ae955de615579bc777de9fcbb6893a5740fd17a3c542d726d8"
+    }
+  ],
+  "nachat-fish/bluegill": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/bluegill.glb",
+      "sha256": "6156763249452b84b88d29e7f52216690dabfe49c06ec697102b9af5e443fe7f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/bluegill_lo.glb",
+      "sha256": "479ac121bd6609b08334429dec2395f0adf077b00e4806214de433a9ff16cdd7"
+    }
+  ],
+  "nachat-fish/bora": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/bora.glb",
+      "sha256": "4976991b34885610f4ef1c94e9cdcf410395a43c6b8243eb6af689ead3f81028"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/bora_lo.glb",
+      "sha256": "2a30bcabeb1ac5458c066283814355fab17cea21335c8577a525862c2d3645c6"
+    }
+  ],
+  "nachat-fish/bristlenose": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/bristlenose.glb",
+      "sha256": "127b4d48c38e35fb24e5626a6706bf4a5b144bb77ba9b4b09da95687d797145a"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/bristlenose_lo.glb",
+      "sha256": "984032bc0230b46b39da21eda3dead738d7504e75cfa6af8c5d147d8be512034"
+    }
+  ],
+  "nachat-fish/budai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/budai.glb",
+      "sha256": "becbfdfbc7de5110a57ad74698d6706f87752ac6faad463b23af873bea0d7b0f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/budai_lo.glb",
+      "sha256": "8c5c623038b7e3adbb62e1a1686ab4c3485e900d4e2cbcc015b892f880a6bb78"
+    }
+  ],
+  "nachat-fish/buri": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/buri.glb",
+      "sha256": "ea13f9f7513fb0c0825a29adaf40837c4651eded1fea65011a3020449530a296"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/buri_lo.glb",
+      "sha256": "50381f66f26a240b5b3e5535eb809e7d291b29bb3862114a7a0fc6beddf22dd3"
+    }
+  ],
+  "nachat-fish/cardinal": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/cardinal.glb",
+      "sha256": "5468a289a7117b2fee61066d47374764a2f5d93fb2c4f95c7b4c54537a617f20"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/cardinal_lo.glb",
+      "sha256": "d1a095f1846e0830ed2df549186352db60dc322ca43c526a3e918717dfd9a234"
+    }
+  ],
+  "nachat-fish/cherrybarb": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/cherrybarb.glb",
+      "sha256": "9b336b9e378b0446945fdf33d56a87f1a19dab656e87edddecf1b78d377f1338"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/cherrybarb_lo.glb",
+      "sha256": "d7877b0a3fffa7974620fe17a46b1c1263afa55a9e6606248d5765dd07e57058"
+    }
+  ],
+  "nachat-fish/chibidai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/chibidai.glb",
+      "sha256": "d91abba23df415b5ae94b279b6e1c7383740dbf1accc17aec96ee657e24e9a82"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/chibidai_lo.glb",
+      "sha256": "03400c569d1f535ecec02a8f80738ec1fcd6f6485c34471b80e67b0c09f86a6f"
+    }
+  ],
+  "nachat-fish/chinanago": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/chinanago.glb",
+      "sha256": "746a2d74b26c1491afed6078a8891601438cbcc3678be80aa705c2f4f2d8d8d9"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/chinanago_lo.glb",
+      "sha256": "ba4ae4b7d5e5b595227263eef6cd5ec39c731e508a44ee86e1b1dee8b176e17d"
+    }
+  ],
+  "nachat-fish/clownloach": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/clownloach.glb",
+      "sha256": "c0230287b0d1faf667d58208560c58e8382d1ee98259cb11369957df5c62e100"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/clownloach_lo.glb",
+      "sha256": "cbff0488317b305da3a10eb1615b33ffa8134bd2522ee0c339c6f7f2001225f5"
+    }
+  ],
+  "nachat-fish/comet": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/comet.glb",
+      "sha256": "154b279ff7285b5f5ca8b760810f7b58a23c7f62dad35a4f64514cf16a9ebbf8"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/comet_lo.glb",
+      "sha256": "ac20c60c3fc62fd1d8b74b6863e578bf97d31fbbf824084264e2f7d6d3d4f462"
+    }
+  ],
+  "nachat-fish/congotetra": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/congotetra.glb",
+      "sha256": "cae5142498fe1fb3d97d20a5321c522f30e7380ceb460e401aacdb7163acd2b5"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/congotetra_lo.glb",
+      "sha256": "126f7a5db234aec930e71052bb214608c1e4f1de083155ed0f8b000196d21804"
+    }
+  ],
+  "nachat-fish/debasuzume": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/debasuzume.glb",
+      "sha256": "e4d824dbb0f2b212b1ab7ddcfbcc79a0a3a573d395a200cf953267f0dd8d6c62"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/debasuzume_lo.glb",
+      "sha256": "c8264c752d81b47acb24a1d1e2d082a7de6048cbb76478e4e5e4865a9991cc73"
+    }
+  ],
+  "nachat-fish/demekin": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/demekin.glb",
+      "sha256": "7aa302217efc0ee7c239321a40ed7e1c8a9259838275fc4ded2442260501968d"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/demekin_lo.glb",
+      "sha256": "743ed3647eae84916ce1736bfe1e388525580448327517b2d69edaa69845dfe0"
+    }
+  ],
+  "nachat-fish/discus_blue": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/discus_blue.glb",
+      "sha256": "f9885b28c27eff7b2710f0a0e6646c14a9510eb51b3401b49d2304b82916a4c0"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/discus_blue_lo.glb",
+      "sha256": "abf40f6350535ab0d9f75845641e822155eb6a4bd82be6e3a63e2e4d16b6fdb1"
+    }
+  ],
+  "nachat-fish/discus_pigeon": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/discus_pigeon.glb",
+      "sha256": "ebcb77a29d7df1175ee75e069cd4f2d8d6592d3c24ae083a3ee2b29dbc3e6c3e"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/discus_pigeon_lo.glb",
+      "sha256": "8c79671db4f805f90a070992fb9aaa4e033529e5bfe65ee1c97331f82ecfa155"
+    }
+  ],
+  "nachat-fish/discus_red": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/discus_red.glb",
+      "sha256": "458f0df18b1ee2690b90221efd212b21f4f7b835ed976d4e04e3b1c6d2f3a3c9"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/discus_red_lo.glb",
+      "sha256": "bc82498c8658a9825470dc13b41bd7aef0f22c4251c113f5d487baefd0888ff6"
+    }
+  ],
+  "nachat-fish/discus_turq": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/discus_turq.glb",
+      "sha256": "abeed9d0e2efc1e892510892590f82596a9ce39b4239bd3a7260ed0856e825b1"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/discus_turq_lo.glb",
+      "sha256": "90ae935ddcfe080536fc00f94e04b9cf76a35628cde052f90dfe7729470c1ab2"
+    }
+  ],
+  "nachat-fish/donko": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/donko.glb",
+      "sha256": "7e7d2df3cdf77e172f37fab980751c655171f8020eb924c0c547b9f8bb649f8d"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/donko_lo.glb",
+      "sha256": "76a34da455f9cf48ace5bd904386ce306f086bc08fd4b4b17d48a7ea6498ec47"
+    }
+  ],
+  "nachat-fish/dwarfgourami": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/dwarfgourami.glb",
+      "sha256": "359f1a4852da025e149c28e7b08fdc3fe12d61568f9c161421c9e2ee17899684"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/dwarfgourami_lo.glb",
+      "sha256": "704c8aa4473f55f626cc1560217f6c71e38f13dfc95cc1840347abcef0229aa0"
+    }
+  ],
+  "nachat-fish/electricyellow": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/electricyellow.glb",
+      "sha256": "0b34b61fddac753f1ee5541e2e5e8fe8f3dee3f40a138d128f93ac014f6cf6f7"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/electricyellow_lo.glb",
+      "sha256": "144fb4ad55f4bc40c54ff6988f7431285d6cf9335f29434d1f977914457497d3"
+    }
+  ],
+  "nachat-fish/espei": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/espei.glb",
+      "sha256": "d7d11e00529a2b64dbdaf331d8e64ed286172e827fba1eacdd0647001575b6b3"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/espei_lo.glb",
+      "sha256": "35f4515a049bd6d026b80835efe7f88cd42ddfcc85da4c7e0dd7f7648fd4fb2b"
+    }
+  ],
+  "nachat-fish/fueyakko": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/fueyakko.glb",
+      "sha256": "98986104daac0f9b20c4c911c6a7856611e60eca01715ec5365d1029c5bc1623"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/fueyakko_lo.glb",
+      "sha256": "75c0a7a5c9f6be8243983ea4031eb51a65ce76f2fd48dac64ffda7e535d3d917"
+    }
+  ],
+  "nachat-fish/gamingchinanago": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/gamingchinanago.glb",
+      "sha256": "1c11f29e4655100a1adfe43a3d4a8abdde10e71571256cb5a96cf785257c48c2"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/gamingchinanago_lo.glb",
+      "sha256": "03dbe35dd98a85ca6f2623d868b64b8397fb2e2ad8ed5ba42971bfbf0caa960d"
+    }
+  ],
+  "nachat-fish/gar": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/gar.glb",
+      "sha256": "9803f117a307a92e5b6b9eda5f30f1708306f76657821da228a96f3672683f3f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/gar_lo.glb",
+      "sha256": "ec8c1b5c6cc2d3d14701a578ac79c2674f596219648a67bbef2b7560fda383a4"
+    }
+  ],
+  "nachat-fish/garra": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/garra.glb",
+      "sha256": "b0a52ee4394fad49229579e51dd8ee380beb346ff3d7dfd0dc8501f5e21f0e60"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/garra_lo.glb",
+      "sha256": "fd2678caa34418d34579a362e288e644facd52ff7dd3b705d63073321ecc2796"
+    }
+  ],
+  "nachat-fish/germanram": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/germanram.glb",
+      "sha256": "d380a56395f67b7f6e0e8e5452cbe2fb1debd103285dce42b8802aba5e8cdce4"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/germanram_lo.glb",
+      "sha256": "f14edc73cadef64310b91be02d0e9c77b16cba6b1f4bd56672552844171f9749"
+    }
+  ],
+  "nachat-fish/glasscat": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/glasscat.glb",
+      "sha256": "f49e9d4d23560d99daeefc9649b0dc82269f13b1b01d65c531fdfd550e5388a9"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/glasscat_lo.glb",
+      "sha256": "709a3a4e615860ce8e8ace53db38ab15906cfdba57467c091e0d70c94b862a00"
+    }
+  ],
+  "nachat-fish/glowlight": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/glowlight.glb",
+      "sha256": "a5afe6951554e913accc972051f5bdbf3369911b5275d5da2e8711e5a3f0f6f9"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/glowlight_lo.glb",
+      "sha256": "b55e6af3d9eb5b230ac4204bf9082974bdbd6542ad4df24461d98544a462ea28"
+    }
+  ],
+  "nachat-fish/gonzui": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/gonzui.glb",
+      "sha256": "e54e25dabfb71949c8d67bcc0114bfd395f436618e80bedc0f379647dc1598bf"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/gonzui_lo.glb",
+      "sha256": "7d5a92cdcd11133e3c2f61aad2d11acb8df12bd6d424a6f251841b132f8e58c4"
+    }
+  ],
+  "nachat-fish/guppy": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/guppy.glb",
+      "sha256": "e08bcacd6135b3b3e1a31b7fe5b52ddd2b740e8a397d0fd4bdb8bab5cd63ed42"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/guppy_lo.glb",
+      "sha256": "44e8ebb158995f5c51c2c4c95813bda6b0ca3030157260cec314c068be0d9af7"
+    }
+  ],
+  "nachat-fish/hakofugu": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hakofugu.glb",
+      "sha256": "704577ff8be2fcefe315d894f5c00d8edcd756abec27b9c174ba08919d52db7b"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hakofugu_lo.glb",
+      "sha256": "040b7aac4ab22c681c326021a8f14b965b31f663e9b1ff7741ab57f8ccb8c989"
+    }
+  ],
+  "nachat-fish/harisenbon": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/harisenbon.glb",
+      "sha256": "00388fe1268c21b9cc747f26363e063ca9f432bd33844285e9598d50b2049e83"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/harisenbon_lo.glb",
+      "sha256": "9285f8ca0e2a76ccf1d327d8ef6c6d837910f428dbe244885f92031396fdd0aa"
+    }
+  ],
+  "nachat-fish/hatahata": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hatahata.glb",
+      "sha256": "2ac9165c485c6fed56ff423c188eec426f863da2f0266d818d75452c3893f3f2"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hatahata_lo.glb",
+      "sha256": "c3dfd2c3b98cefe0bf7c4e4a83d3b317dabf9a08712b925946a90d4bd9c1bc69"
+    }
+  ],
+  "nachat-fish/hatatate": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hatatate.glb",
+      "sha256": "b2b6970500d000c7f95dfb8a19e89eb335e86d8205cc0422ebdfc9db2981fcf6"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hatatate_lo.glb",
+      "sha256": "aba09fceb18e7ea759f14fdd5784430a7b75dd984b38c1ca23882638ee33b017"
+    }
+  ],
+  "nachat-fish/hatchet": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hatchet.glb",
+      "sha256": "ec92856add57f0ab29088406669442a4239d838ede623010980e8db810b5fb9d"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hatchet_lo.glb",
+      "sha256": "169d8fbb6c3ad0ad52886e3674e70c083632526c28a895e9bd94310f0dc1f405"
+    }
+  ],
+  "nachat-fish/herabuna": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/herabuna.glb",
+      "sha256": "ffedd42e0469999205b39862158a98ef4417eb26eec1444e3da970c56b478c33"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/herabuna_lo.glb",
+      "sha256": "eaafee20d9bb7a3a0f9ae591808fd884f2d27ae586e51fb4613073f9b724e156"
+    }
+  ],
+  "nachat-fish/hiramasa": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/hiramasa.glb",
+      "sha256": "0b573131523c5e6b611557ce02ffa9655019e53763230bb39c8580fc6bf17872"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/hiramasa_lo.glb",
+      "sha256": "3848a2c8561113d940ee41c02631e61382ff095cceefc89b1c1054bd8411d86c"
+    }
+  ],
+  "nachat-fish/hirame": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hirame.glb",
+      "sha256": "214bddded0fc2fdd4b9f605feb56bf809ae824c1172f35d3d996df37154b4a08"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hirame_lo.glb",
+      "sha256": "bf5482407539256b8496c5e3cd392c3c23cfda414c15d912f2c4be3695e9ba03"
+    }
+  ],
+  "nachat-fish/hokke": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hokke.glb",
+      "sha256": "08415db3e82b0f1be76778c266651efe53080745518bad7f20c7a319c8952168"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/hokke_lo.glb",
+      "sha256": "5d513590a2f0873a136be3e8a2cd224be568f787ba4e9d5ef5b6d4122b27092f"
+    }
+  ],
+  "nachat-fish/honsomewake": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/honsomewake.glb",
+      "sha256": "9a0c23e2c42638ad5cca22d6fc9b8cf0140330431d10a5e8c8ff8ee41baf5430"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/honsomewake_lo.glb",
+      "sha256": "97f55ba1898540993c6379e62503cd6e41315e8a3349b7dacc4a2725511f65ec"
+    }
+  ],
+  "nachat-fish/houbou": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/houbou.glb",
+      "sha256": "533550bfa66466d4a37efa6923469e0d7cabb816e847ab9718bc7092fec58a0a"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/houbou_lo.glb",
+      "sha256": "3a93b4024f3404237b7cca8b0bb25f5a50e82e116a2d975fd009770e5a257c0c"
+    }
+  ],
+  "nachat-fish/ikanago": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/ikanago.glb",
+      "sha256": "8687f9f9f8fe866ef19cb44ecacd94153a30008bf6c4f84acec2a828ca28911f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/ikanago_lo.glb",
+      "sha256": "7706ed3feff1a96fa53c84035fe4be1a79f4effdba2a1b1d110c33a6445d2fa9"
+    }
+  ],
+  "nachat-fish/isaki": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/isaki.glb",
+      "sha256": "8dfc3cc191577f210ba54e6a763a470e495957c3770d699c4669a38bd120d041"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/isaki_lo.glb",
+      "sha256": "e8b89888b8c562bf426404204cc1f0d6534267085ee36e7915b3f87070c8658f"
+    }
+  ],
+  "nachat-fish/isaki_young": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/isaki_young.glb",
+      "sha256": "b00904686c325cefde1e916607421cb04f08ecddbde8f0dd915d346463bf084f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/isaki_young_lo.glb",
+      "sha256": "63ef772d032ac4bb0996c6b983589de93abfb4941f0a0612d6ee7dab9f84095c"
+    }
+  ],
+  "nachat-fish/ishigakidai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/ishigakidai.glb",
+      "sha256": "b6f93321e77fd61c9da4ceea1f16312ec1d4c2382b8f29411e9ff0b725418fbb"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/ishigakidai_lo.glb",
+      "sha256": "e5c8296afbf59ec6e3e66a36d967c4c4f32d5d8b242df6fc9d56f9200f849b7e"
+    }
+  ],
+  "nachat-fish/itou": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/itou.glb",
+      "sha256": "725ee6d6214697d99f7a9ce581fc51e7b1a6775cb1cf24222185d9c71c3751ea"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/itou_lo.glb",
+      "sha256": "d1d9245f3a9e5f1bac2b5b22c4a0b1233bf613ecc031bbc4368f9148ae4fbd46"
+    }
+  ],
+  "nachat-fish/itoyori": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/itoyori.glb",
+      "sha256": "ac8a743eadf2707dacf892e997adf14d89fd556ca05dd0a3f2a6d42da4e021f0"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/itoyori_lo.glb",
+      "sha256": "01f518c1c7c3a8add5288bf50cd0a4a6e96c3dcc91c663e486c6f5050ee0fe1d"
+    }
+  ],
+  "nachat-fish/iwana": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/iwana.glb",
+      "sha256": "5cf63bf6dbdf0c9ba60f78dc330ce984034d76693d23c2f70bfaa09cc1f4e401"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/iwana_lo.glb",
+      "sha256": "47f07d840039911f4e036cb235a565298e68ac6f8b5b741776018cca8114818c"
+    }
+  ],
+  "nachat-fish/kagokakidai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kagokakidai.glb",
+      "sha256": "4ec77b4d41c415473b233becbaff23f7b09a597c0e3cdd3bb0bd8dec5e0ff94d"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kagokakidai_lo.glb",
+      "sha256": "31491956bc9fe9f32cf0b7b63f691e64829987a3c8c037b3ffaabd8a55d966ab"
+    }
+  ],
+  "nachat-fish/kakurekumanomi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kakurekumanomi.glb",
+      "sha256": "00345fbf7da9deb32e9053aacda28a3a8abe36b91eb6184e4759c1b0807ff22c"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kakurekumanomi_lo.glb",
+      "sha256": "21fa6aaf21106ca6c6d0fb4aa7ca525d9d58c8f1597aa0203a3e18b7d2a6b73d"
+    }
+  ],
+  "nachat-fish/kamasu": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/kamasu.glb",
+      "sha256": "283c66e78abfb96d36d8d415c9777e16d7dc2a1522ee41825b58975d5393780d"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/kamasu_lo.glb",
+      "sha256": "38990d3f5b75ab6ae3a204878d939ba5e5033acd78b47963acf1ccaf40519ef6"
+    }
+  ],
+  "nachat-fish/kamatsuka": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kamatsuka.glb",
+      "sha256": "dfa5358eca9d5f3d1054df2142a0a38c93a64c224541f4f016b474e1899c1d53"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kamatsuka_lo.glb",
+      "sha256": "5f967bceec3112f701e99174ec70a1601841eb8148a011eb9b2ad983b62aa69b"
+    }
+  ],
+  "nachat-fish/kamuruchi": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/channa_argus/channa_argus.glb",
+      "sha256": "b34dc5cb26926d08e6ea7daab126d47672e1ea9eedeefcbc35917470d4f71191",
+      "skinHash": "5ca97cedfca2508e035e353e36726ede8060d4145e582aa50821175b0fdb2015"
+    }
+  ],
+  "nachat-fish/kanpachi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kanpachi.glb",
+      "sha256": "b5668e7031b44f210f33e47163c33e1f3d3ef2205dcf59663cd4a9e5f247a0d9"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kanpachi_lo.glb",
+      "sha256": "88a0a843dbf71d6701ce6f4e0a172f38801bbe244ad4937b112025caffcb8c8e"
+    }
+  ],
+  "nachat-fish/kasago": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/kasago.glb",
+      "sha256": "a2553d7a076b97817987062d6ba9357c771c7238554f63950947a656954cca2d"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/kasago_lo.glb",
+      "sha256": "04441dabd966a933b5acc4ae501dcbb5e6808926c49b78df1c0b86f3379c92dc"
+    }
+  ],
+  "nachat-fish/katakuchi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/katakuchi.glb",
+      "sha256": "69cce1af61956ff0fbbe6b0f4c9010d660d18ba4ef79282c37f69c997ecd5fe0"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/katakuchi_lo.glb",
+      "sha256": "ef78a72bf3354baee7dcf81fa525117b2ee1390b7c3f4a635d4728f80f995051"
+    }
+  ],
+  "nachat-fish/kawamutsu": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kawamutsu.glb",
+      "sha256": "4131e37ee9e5752814689be93290621f36dff9c3d2eff35f472c21193770feb5"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kawamutsu_lo.glb",
+      "sha256": "3e7437fd3d1212a384992506e3d9bd40e9b3bc1be730dcff238f42090bc1644b"
+    }
+  ],
+  "nachat-fish/kihada": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/kihada.glb",
+      "sha256": "ccdc3c079d0466e61e0150656b89dd04b46c299021ded0a5007f3e4546477326"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/kihada_lo.glb",
+      "sha256": "087cceafee879f5cfd39669471294ddf093d6f83b41525bd465ea313bdd394c5"
+    }
+  ],
+  "nachat-fish/kiirohagi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kiirohagi.glb",
+      "sha256": "7931075bde87ea6ae99e860a709750c6cf1e3705acdc8dbf7e68a9cfd3a9e09a"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kiirohagi_lo.glb",
+      "sha256": "e4d569f6b7d76d438fa61f0633cf8b36e858083ff2e42855ddc4a14d1dccc1a3"
+    }
+  ],
+  "nachat-fish/kinki": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kinki.glb",
+      "sha256": "4b7a09031cdfad0f1660fe6103d301a50cbec565501014c3227f7a15fcc89983"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kinki_lo.glb",
+      "sha256": "02bd9dff32df9ab51e8be82d0198722fb4643d1680af7f93f0e33927ae816e39"
+    }
+  ],
+  "nachat-fish/kinmedai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kinmedai.glb",
+      "sha256": "b5c710daf625f7ea6abcc91e966b2cb0008134076c556bfa7c3ba803b0a8ed3d"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kinmedai_lo.glb",
+      "sha256": "9c7aaab26f5ccae3943f4074afa4d0f6c9dd8cceca49baaae812699355666231"
+    }
+  ],
+  "nachat-fish/kobudai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kobudai.glb",
+      "sha256": "ee6f2bac8d99d23de08d68712aff2c864d2d808ae474cf47889240f622df6fb1"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kobudai_lo.glb",
+      "sha256": "1300f9890648b75baa5cbe5d32f9fd1f6054255fcf087632b44ed69a8fdaffa4"
+    }
+  ],
+  "nachat-fish/koi_kohaku": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/koi_kohaku.glb",
+      "sha256": "28f1a66081d270451d0f1e9c6f3702bdeb6d7d4c843b940bbfc66c60e74475ec"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/koi_kohaku_lo.glb",
+      "sha256": "c3a6c8590fda01654d58dd8484ac5c842dd2a74bddac4ee8d08d2bd85d777dbe"
+    }
+  ],
+  "nachat-fish/koi_ogon": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/koi_ogon.glb",
+      "sha256": "d448072053df59f4681e610a606135bebadf73e33819b698708020e004bf3876"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/koi_ogon_lo.glb",
+      "sha256": "d328383bc54d45d2f746f8c163b2f516d2a23a292a29dedec5d2054f40a261c4"
+    }
+  ],
+  "nachat-fish/koi_showa": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/koi_showa.glb",
+      "sha256": "a955ee3d7b282936dbfc72209ab5ad61f7d89d278c692b73b38ffb180544d620"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/koi_showa_lo.glb",
+      "sha256": "2338c4f63e58f72dbd411ba6499f6c421899bf921a01919a66bf026a91c294cd"
+    }
+  ],
+  "nachat-fish/konoshiro": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/konoshiro.glb",
+      "sha256": "5215e26100c802590ebb2c57db2deb7a980bc2a0f0a85caeefd0fd7319381ffa"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/konoshiro_lo.glb",
+      "sha256": "d9b59e6f0cb7a4a09eb139cb8201c514c8a9130d4ce6df6cd008abd19daed0c1"
+    }
+  ],
+  "nachat-fish/kuchibuto": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/kuchibuto.glb",
+      "sha256": "3a7485c94567340a664b31f90adf631811318ddaee564fffdcf5861ee7862814"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/kuchibuto_lo.glb",
+      "sha256": "b3d62fb36dbb91d2dd78a27804369c7542fbea013c1ce59350ab0c8c6908ea9c"
+    }
+  ],
+  "nachat-fish/kue": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kue.glb",
+      "sha256": "180be408e9dbd2b772ba4f8e26a39e7e2fb0948518f348daf8e04512f592d587"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kue_lo.glb",
+      "sha256": "e9e2553e3137df69cc7b232837c76f77e4606bd81576a22efb14b0ebe77656be"
+    }
+  ],
+  "nachat-fish/kurodai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/kurodai.glb",
+      "sha256": "9a4a1672950f0368e2acf1dc17c68e71990ccdf5eb8751632805a433f72761c2"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/kurodai_lo.glb",
+      "sha256": "d9f848cbfd7f45dbee38dd215d7cd110b6706a0c330c7d3773118314189ea360"
+    }
+  ],
+  "nachat-fish/kuromaguro": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kuromaguro.glb",
+      "sha256": "d5871661575438025e3843f67c7d1dc57db8f884f9d9d83f815865b306f9c96c"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kuromaguro_lo.glb",
+      "sha256": "bcd3f246e81bdd110c135f944f740515b7328d806222f79af3e46fa62faa15c6"
+    }
+  ],
+  "nachat-fish/kuromutsu": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kuromutsu.glb",
+      "sha256": "9e03dc990051edde9043cca32b7b1c58e5448c92950776060ad8bf747ab8a6a6"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kuromutsu_lo.glb",
+      "sha256": "3d50f318f2a8c2b6d0e711e211a223d9bbbc2e1e62cb8cadcf9e179c1e69daf3"
+    }
+  ],
+  "nachat-fish/kusafugu": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kusafugu.glb",
+      "sha256": "fec32878b9a61517f2bc1ec3281fcd75da39d983247044400ba332f0933313a4"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kusafugu_lo.glb",
+      "sha256": "76c97054128a31eb0e431cf0e4e4758f3b3549b280a6c913a2846e6b5696eeaf"
+    }
+  ],
+  "nachat-fish/kyusen": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kyusen.glb",
+      "sha256": "9827fcb540b69822cf146e7b6f60953c1446a526b92d9c93441180856b1fd0e7"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/kyusen_lo.glb",
+      "sha256": "dff944c7de053e4b9ef381fd942c0dd7ff1e8a01d69c27fe901852d0392aa1d0"
+    }
+  ],
+  "nachat-fish/maanago": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/maanago.glb",
+      "sha256": "11cb9028de869aa572da19daff04618bdbd524ed0cc67b3be81e4a5a7fd6b2cf"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/maanago_lo.glb",
+      "sha256": "00c64d1014e810cc3468e6ab92c4d43a57659210583d3c2e15e612d455f82346"
+    }
+  ],
+  "nachat-fish/madai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/madai.glb",
+      "sha256": "5c8facba5856aee45b29b077d54a968fb1296955a8ae9bcbd891ecd45d434437"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/madai_lo.glb",
+      "sha256": "001bc374a8dc954e4910b216fc50f11fc818173124b288194021db40aa99465a"
+    }
+  ],
+  "nachat-fish/madara": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/madara.glb",
+      "sha256": "ec7d43dd1b3df0ecb5dfbdc0c8f1044f12c21ea17f247d79a75b6c103b9b0ab6"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/madara_lo.glb",
+      "sha256": "571dcf2dd7422752a6154b2b3c68efda32d4c510b05d168c18cc7b304af5386e"
+    }
+  ],
+  "nachat-fish/magochi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/magochi.glb",
+      "sha256": "b15e252ef0acc00806c7e11117c4244857bd87ac0e48ee16a78ea99b6e2e86d2"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/magochi_lo.glb",
+      "sha256": "cf412446a811d3f9528ea262ca6e1fe6def7b16d47d0f81a1b3e73871462b0fe"
+    }
+  ],
+  "nachat-fish/magoi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/magoi.glb",
+      "sha256": "9478c0ae301fb6e6f0f22355f93add73cc913c424bdde27a22b96f638de43129"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/magoi_lo.glb",
+      "sha256": "95d084a6e973808c18febfed65e6145b6c5bdbf9439039f6c12f725ebb600fab"
+    }
+  ],
+  "nachat-fish/mahata": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/mahata.glb",
+      "sha256": "df9616fe7adeef0f349c1e1aa25d2a3c113094e41f9bc14314be0f508b3bce9c"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/mahata_lo.glb",
+      "sha256": "8098fd33c0875e7dc4567fc20e742a27bca7dd39e51a3998952dc07d63e180bb"
+    }
+  ],
+  "nachat-fish/makogarei": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/makogarei.glb",
+      "sha256": "1e91411a655ccb5bf7be3673c716480142dd845caf53e1649040e75966550586"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/makogarei_lo.glb",
+      "sha256": "4db9f6eab3463122f24dd160285a9d3ef2a4cf19ed35f5220c8055ced845813e"
+    }
+  ],
+  "nachat-fish/managatsuo": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/managatsuo.glb",
+      "sha256": "9bab87ce1266ff525104756ad5da76cd3216830c7db0745bf3650c03a051bfef"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/managatsuo_lo.glb",
+      "sha256": "e4f3352552c5d96e537850f2e7221078d3f4c8e43daf03a6c79bf13f0ddb4d6d"
+    }
+  ],
+  "nachat-fish/mandarin": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/mandarin.glb",
+      "sha256": "a8bb177843b9a9d5c99c99c12a69617ec06388a613a373e0636617d4e976d35c"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/mandarin_lo.glb",
+      "sha256": "1791606e751accd85c7e90e7d697ef75c15556d29cd020a393ef2a3d860e7a6c"
+    }
+  ],
+  "nachat-fish/matoudai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/matoudai.glb",
+      "sha256": "57ad2d2a6889d4702b30efc40853435d345cbff72e04796052feccec3a0ccb53"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/matoudai_lo.glb",
+      "sha256": "9ecf16626a64e6f7da6608aa7ea9a87354bbedb5dc7b94dde7453b0c28aa919e"
+    }
+  ],
+  "nachat-fish/mebaru": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/mebaru.glb",
+      "sha256": "49ea65bb0b0b7353b085218060303e7d33c527843db02a40d500c4ee071dcc8b"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/mebaru_lo.glb",
+      "sha256": "06c05fcce61df8dc3e48492012fad357c553cd18ef4e2b7ea745e98d3bdd0e09"
+    }
+  ],
+  "nachat-fish/minokasago": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/minokasago.glb",
+      "sha256": "845345768e0a7b1124395983bd1d6849a205b099c4dd0e273dd5acb27e245551"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/minokasago_lo.glb",
+      "sha256": "b8bff3a06cfc4caf4cdb1599a80bcf33cb466d8d3f147078a06a51c352ffb628"
+    }
+  ],
+  "nachat-fish/miyuki": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/miyuki.glb",
+      "sha256": "6f047962c3b17f905b3a698723e1a5aaa00b9e6b27a66fd34668bfca0c791fa4"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/miyuki_lo.glb",
+      "sha256": "bb18d2f6d9d0790f6905e0ba3dab3e760745fb4301ac3bb4091543e51ada02c9"
+    }
+  ],
+  "nachat-fish/mongara": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/mongara.glb",
+      "sha256": "7aa7c5e0f9adce8cd2889a53bea87fd407179a3e91a6aad72a882be8d7011f87"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/mongara_lo.glb",
+      "sha256": "2f075a6bfcf5afe3065a11d35e50b72f2489060270d20b3679a895b47a6edbc4"
+    }
+  ],
+  "nachat-fish/nanyouhagi": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/paracanthurus_hepatus/paracanthurus_hepatus.glb",
+      "sha256": "e042514eb3c5e3ed585209086da53616bb3a6a9bb5da7438c84385480201981a",
+      "skinHash": "e0becb90220b9fda6ac577b8746676a39a25d05a5b9a8896c58be5d1f4e9ee30"
+    }
+  ],
+  "nachat-fish/napoleon": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/napoleon.glb",
+      "sha256": "6f091f279ecbe853f97d2b644e599cae749a4dd89e7925f7687d5103e3176a80"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/napoleon_lo.glb",
+      "sha256": "b09ac3b7c986ca0463d452fe0b88b3a248bd6c06aee0564bb049c286b986fbdf"
+    }
+  ],
+  "nachat-fish/nenbutsu": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/nenbutsu.glb",
+      "sha256": "bd9e6e2e928061fdf6b674764067db663b514187c28a2238440b175159be3ff0"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/nenbutsu_lo.glb",
+      "sha256": "5ca1d7ad8dae945830975f163eedc271313774d20b4aa5aa4521ff2cfb5ec79c"
+    }
+  ],
+  "nachat-fish/neonrainbow": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/neonrainbow.glb",
+      "sha256": "3017617de79a3f7ca2326f25ea8f7fe857bb9a40d0772178b67ddd8eb4d6a733"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/neonrainbow_lo.glb",
+      "sha256": "9ad173c99abb63c6ba70eab65474e7ecedecc7cf00b51dedbeaabc30371305b2"
+    }
+  ],
+  "nachat-fish/nijimasu": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/nijimasu.glb",
+      "sha256": "f3d4d183e5ced1aa6492ccda458f43ce08eacd38ebd45a6e5abefad924d4192f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/nijimasu_lo.glb",
+      "sha256": "b7ff837daed4cfc109444a757790eaafba804f692d346a4ccd4b62a3434e7778"
+    }
+  ],
+  "nachat-fish/nishikianago": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/nishikianago.glb",
+      "sha256": "ff39ac213e41916566c36726993d79465a86ba78528117ba359b00098295c334"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/nishikianago_lo.glb",
+      "sha256": "e0725c8e35c6eaf933e9b71e517f9c2300f0f85f15a92313b8491fc82987845e"
+    }
+  ],
+  "nachat-fish/nishin": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/nishin.glb",
+      "sha256": "3254af5c50bf1e69aa15db3c111caa387dbb8cae5cf9dbd6c61f0ef5fab82d1d"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/nishin_lo.glb",
+      "sha256": "a2c8e1c27f3f35bd478968ed1a3fa8f73badb8c2de69927270129a374a880987"
+    }
+  ],
+  "nachat-fish/oikawa_female": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oikawa_female.glb",
+      "sha256": "e4f6f2019f19e7b197eba37cc3ead83699e71f54f6d09381b66ca5707ea326e6"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oikawa_female_lo.glb",
+      "sha256": "29f3bc5e9aeb6079f84bfb38558c71654584074662e76dd5dbd767428cafb1cf"
+    }
+  ],
+  "nachat-fish/oikawa_male": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oikawa_male.glb",
+      "sha256": "2ea84d16726effd20418682b78d6abd867c7f5b6857b016478024a37237ab82f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oikawa_male_lo.glb",
+      "sha256": "b9ddd35e191675f57cc3869955f5504b63fd532770025fe5f8bc1f178e094f24"
+    }
+  ],
+  "nachat-fish/oikawa_male2": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oikawa_male2.glb",
+      "sha256": "3dc4515f1e92ec072a6729f9735c75f71eca1787d8423ac8ba5e334f9330b17b"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oikawa_male2_lo.glb",
+      "sha256": "83d2b7cb7915d03f1590a13dbb76bc06fc540edf8a9681b0d22f6a1e5faf8c12"
+    }
+  ],
+  "nachat-fish/onagagure": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/onagagure.glb",
+      "sha256": "1ecdad16b2b784d683f7310c2f99263d38703127e7c13f5e419148e54aab0537"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/onagagure_lo.glb",
+      "sha256": "317e13d6a28edea11f0bc7055aa9bb5cf07358b1d210903fd953e7eabe99317a"
+    }
+  ],
+  "nachat-fish/oranda": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oranda.glb",
+      "sha256": "8c70eb9bc3e0de7192e3ac9212f3dd0af7b95f09c59c9e5d97ee74a0524ff9a6"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oranda_lo.glb",
+      "sha256": "fa6480314474a29c0d6bc4b6b55ea6f99fc0925780781f11f3fe79f83194f8e3"
+    }
+  ],
+  "nachat-fish/oscar": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oscar.glb",
+      "sha256": "7c0ed5a769e956c86c42e00409351272caa9077a498ecdfbe979fea5bc5c86bf"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oscar_lo.glb",
+      "sha256": "0b377a6c433d3969b113d9d84ecc3756d8b34a5c2ee533f0e4edbdf12ec07f3a"
+    }
+  ],
+  "nachat-fish/otocinclus": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/otocinclus.glb",
+      "sha256": "6b41b4a39dd82ea5356194867769f29f73781f9d8fab43c05380b88820815f8f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/otocinclus_lo.glb",
+      "sha256": "995d96847cc3a5d27606f7c5ad876b4f9f465d65682eecb405dfe327ee78fae7"
+    }
+  ],
+  "nachat-fish/oyanirami": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oyanirami.glb",
+      "sha256": "59348e53e68852b23712d0814be258bbc36b6845b91b9a3933d2956dd085aca0"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/oyanirami_lo.glb",
+      "sha256": "acb6925cbd931884ef5f1490377f1e902f4a950457c99626e967bc8d03bcc5f6"
+    }
+  ],
+  "nachat-fish/pearlgourami": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/pearlgourami.glb",
+      "sha256": "5628f44c5b583a0ad15d3a871832cb10bbbe381d399a57c03def7ca21b4c3ae5"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/pearlgourami_lo.glb",
+      "sha256": "6eaa864eabfac4b748037cbcf45ebc9aeadaf733e29d5c3da7db01dbfc925ece"
+    }
+  ],
+  "nachat-fish/penguintetra": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/penguintetra.glb",
+      "sha256": "31bd806e6cb826169101445e3fae7e78c8b6aa0f4ef1e768db92b7f755e3a5ad"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/penguintetra_lo.glb",
+      "sha256": "f18c45bbea4a9f2df13963f4e01aecbc3be09a9b105f3462c86e6b454ddc5d81"
+    }
+  ],
+  "nachat-fish/piranha": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/pygocentrus_nattereri/pygocentrus_nattereri.glb",
+      "sha256": "d27310fda9e4bb92301e1fd8ac928d1bb17877960159603ae0d55710822fa3aa",
+      "skinHash": "84b448b924b0abd94dc12135c0e9ac6635a2c88908d87457e2527e3b0c01858b"
+    }
+  ],
+  "nachat-fish/polypterus": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/polypterus.glb",
+      "sha256": "caf109cfed433de904df0aae984f0c6028ba452e4f05b7adb6823e7ab4a23873"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/polypterus_lo.glb",
+      "sha256": "9a948e24956311e7ce9732c118b3ff335613b2fd1dbd6fd87e8a21f3ccd598d8"
+    }
+  ],
+  "nachat-fish/rakugaki": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/rakugaki.glb",
+      "sha256": "0fcfec44df6010eca2c45f7debd18336fa5b6852980160eaf569ac5f744c47b0"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/rakugaki_lo.glb",
+      "sha256": "20741e4b91424d5cf114b078a2e260b2e34d78c24dafbebe0b3e89262d601047"
+    }
+  ],
+  "nachat-fish/ranchu": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/ranchu.glb",
+      "sha256": "78c757e770b250908edc6219d9f9cb8baf68cbb65861112dedff3c5417c5ba22"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/ranchu_lo.glb",
+      "sha256": "f4c7799b530fea27956438bb7577c62dc94e3e4f08c8244b43813937be25ee58"
+    }
+  ],
+  "nachat-fish/royalgramma": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/royalgramma.glb",
+      "sha256": "7d3a84aa8fad4b748e798000d9772b750f6c6a6d2de84963c51396d8987a4f72"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/royalgramma_lo.glb",
+      "sha256": "c9559fff838ceae87457518c6cfe2372f2b32f45e1392303bfb9b82870139848"
+    }
+  ],
+  "nachat-fish/rurisuzume": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/rurisuzume.glb",
+      "sha256": "3b53df97d0e4a016ce8cb7655d544ab837dd9906a114f23a1722a4ce33eb12b6"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/rurisuzume_lo.glb",
+      "sha256": "198b4dce9dc2ecffed3e45855ddf8fe91ba3aa4535430909c585f2ee2fdb09ec"
+    }
+  ],
+  "nachat-fish/ryukin": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/ryukin.glb",
+      "sha256": "694c86f2574d2f613ffaa2d29ee98b58924c60a9a6c3fa2acfd71fd9d7c0c491"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/ryukin_lo.glb",
+      "sha256": "0594aa35a03ae8a4ebd23c36aef90549dc88b4c4c91f0b32960d5403e0a33a33"
+    }
+  ],
+  "nachat-fish/saba": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/saba.glb",
+      "sha256": "63d4ffd91af7039b02fb25bfd2fc71c6ce1042e5be90a4771e2b3fe1b3cfedb1"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/saba_lo.glb",
+      "sha256": "e65d6a3a0e898be24dc7c00a921f6b10c703f31395ab4beecef2bc83f9ec521b"
+    }
+  ],
+  "nachat-fish/sanma": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/sanma.glb",
+      "sha256": "ef834a5c1cb663af47c4c69f8b939096092edf7f0a9908c86e76be026d0e6c2f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/sanma_lo.glb",
+      "sha256": "ee4e8b770809587d522921056053d0db603a0723974cd8ffa2ff523ef526a22c"
+    }
+  ],
+  "nachat-fish/sawara": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/sawara.glb",
+      "sha256": "372b1b97dd4b9465454b1e567122088064a0d06cd3f9e037229d660aae1f2255"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/sawara_lo.glb",
+      "sha256": "ee31bbf88efcf5dc39359cec624eab98cbb51b13f950dc4149181d397c636211"
+    }
+  ],
+  "nachat-fish/sayori": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/sayori.glb",
+      "sha256": "e700e78c3af6b923920bd5ffac10c69dee4241c093204ad81e4802ebf5f8f46a"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/sayori_lo.glb",
+      "sha256": "9154a38dc47d998b35f422e266ba9ca540200cd3097622ba2c0bfa98a75794a2"
+    }
+  ],
+  "nachat-fish/seabass": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/suzuki.glb",
+      "sha256": "848d5660f4f612ce0ec310a7d1d47e6509d34f7604aa20a47fe39a18a45aa9d5"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/suzuki_lo3.glb",
+      "sha256": "6b78a1173dac1b2cfd8f0b9862d94d5ab62a05ba552e71674f05c7ac7efcf921"
+    }
+  ],
+  "nachat-fish/shibudai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/shibudai.glb",
+      "sha256": "1a4d1c5c55804b400d78885457a2afb51cba3a2e20b472fbb0f8243e37e000f6"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/shibudai_lo.glb",
+      "sha256": "4387bbc90d001dc907d9e07e950ffe74e6860b1738c23b7c51bf53e270b28de5"
+    }
+  ],
+  "nachat-fish/shiira": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shiira.glb",
+      "sha256": "2d6acb29a4a5949b65832130a0a87c8ec6d626b0d5ecb32a8988f429cb41a205"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shiira_lo.glb",
+      "sha256": "2ea41292dd5b11cb5abd3b89be91e1bb9b7a2c5f6c1a62fde753296c85302ef7"
+    }
+  ],
+  "nachat-fish/shimaaji": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shimaaji.glb",
+      "sha256": "3af2e266e0588d9268076ab90cc56d99b16fcf4a4848816b998f6101a70f2087"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shimaaji_lo.glb",
+      "sha256": "38c168c1343106792e13c09d056bffb534c72643e89e17b548be6199e65a862a"
+    }
+  ],
+  "nachat-fish/shimadojou": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shimadojou.glb",
+      "sha256": "f5dc04229491066ec4394057e058cba056881745a58edabe610eaa585c5b76b0"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shimadojou_lo.glb",
+      "sha256": "470cd7f14d982e650e1019a15bc578d0bcde446856b20f4ec4322c7a9a4eadcc"
+    }
+  ],
+  "nachat-fish/shiroguchi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shiroguchi.glb",
+      "sha256": "171e626a4ea8791f66b7b4696a0b55dbb3c820c6cb5558a4dcf6770322157809"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shiroguchi_lo.glb",
+      "sha256": "09c074316755fac4d9b7ab9aa1c922d10a8807767cc0c9cb484dd217d1cc0a8d"
+    }
+  ],
+  "nachat-fish/shirozake": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shirozake.glb",
+      "sha256": "89287bd93ad3d08d7c868e867a750aae6bec51250ed9f2b23f84fd6df9aa35ce"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shirozake_lo.glb",
+      "sha256": "670f0de9bb2e69cc5ecec24ef37290e0e7e75107a65ebeb96b4aa2c55a029deb"
+    }
+  ],
+  "nachat-fish/shishamo": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shishamo.glb",
+      "sha256": "120a1c884ef23a83fec00710fc0cadedd48e3ff4eb355c7ff0431de80c40c74a"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shishamo_lo.glb",
+      "sha256": "3265d7f26e18f0f0fbfd2f7556131d69d1188776a615d5e89994d79eef9a7db4"
+    }
+  ],
+  "nachat-fish/shubunkin": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shubunkin.glb",
+      "sha256": "55f657cf12316b0d2a0e2352aea83799d61a2e30f4a79e189eabff82d8035733"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/shubunkin_lo.glb",
+      "sha256": "5c9c4868659d39c295579fd6368e821e74fa082356edaa2977e7b96f588effbc"
+    }
+  ],
+  "nachat-fish/silverarowana": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/silverarowana.glb",
+      "sha256": "c03748551ec9d78cf75c7a74297218d10fe3e3e2c22bcd2b8f65497be0cbf820"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/silverarowana_lo.glb",
+      "sha256": "747fa0d605be45cd25cb77fb120b4a850b557278beef3aed9262232656bd68c4"
+    }
+  ],
+  "nachat-fish/somewake": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/somewake.glb",
+      "sha256": "d060b0faf7d5c42f668bf3b60c6d41f71887195f05f1c0eca293c5d8be55f310"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/somewake_lo.glb",
+      "sha256": "db1655f25366a0c2bdc5edef1cafa444578decff2b7e917bb5be7ec5ae8c3d8b"
+    }
+  ],
+  "nachat-fish/sterbai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/sterbai.glb",
+      "sha256": "00f8288c42644b4950b525cdd38ae5c5e5df8514206dd2631d13c9c94aa7eb98"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/sterbai_lo.glb",
+      "sha256": "6115d84e888b0e64c91c43db0f14506a4b5f10114b18d8e54d862d4185e13e66"
+    }
+  ],
+  "nachat-fish/suketoudara": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/suketoudara.glb",
+      "sha256": "a80e7ea94d8d097c96389b14e90555c4c42c4a5cba9434a8ae9729889c7761a1"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/suketoudara_lo.glb",
+      "sha256": "eabc11c94d7bedfb2ecb0bec6647a59dddc7587cb375aa82e476928353d29623"
+    }
+  ],
+  "nachat-fish/sumatra": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/sumatra.glb",
+      "sha256": "929eb3eaf31212a029b3d0e932a6367ad453f328ede38bcedfeac3c0aca77f59"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/sumatra_lo.glb",
+      "sha256": "752219ff47496e078b2cd855a8f05e774338875ae321086c7a2b3691b4201d45"
+    }
+  ],
+  "nachat-fish/suzumedai": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/suzumedai.glb",
+      "sha256": "bc2b15fc0a337dcd6ed1716fd31ef22f014b545b0c0e6a82719ae85a0458c75a"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/suzumedai_lo.glb",
+      "sha256": "b683e5dfa3afebb73a53768726f7e8c8d1511a2a3213a7dfe7613af4a9b4e0e7"
+    }
+  ],
+  "nachat-fish/swordtail": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/swordtail.glb",
+      "sha256": "2a648d59f00402ba3aee2da550ccdc157b07cb3c08e454b3331b3114f39acd1f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/swordtail_lo.glb",
+      "sha256": "b058d69a8cedb83c21f38f705c2cf5f7f3748ef88feb23b5e0b96e372f0217f4"
+    }
+  ],
+  "nachat-fish/tachiuo": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/tachiuo.glb",
+      "sha256": "30b1c1cb46339bdc0674cc717e5e6e4de782f6aee29ed2c02375f98df6c3af03"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/tachiuo_lo.glb",
+      "sha256": "f896c1189c5b8dbe903fa2c070b02fbe2b3d954df294185d979d583e8902572e"
+    }
+  ],
+  "nachat-fish/taiyaki": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/taiyaki.glb",
+      "sha256": "2cb60de3f4c1fec42898d253a6df816f5835abd04ae7e5152ba6437cf7655f9c"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/taiyaki_lo.glb",
+      "sha256": "8e105c8faeb24fa11b639f327e866e1b4200db514743c7981c629b982b1160dd"
+    }
+  ],
+  "nachat-fish/tatejima": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/pomacanthus_imperator/pomacanthus_imperator.glb",
+      "sha256": "65fa2471687dbdfb84963fa7ac2239e6f78b2de666be07b62224bccfaf4fcd30",
+      "skinHash": "858f8cc2d063e6ba656cd0ab348ba5aa7b119224582b6bfe7b02b6ebe0224c8d"
+    }
+  ],
+  "nachat-fish/tatsunootoshigo": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/tatsunootoshigo.glb",
+      "sha256": "830c3ece548f2457ac9a829525dd3aa58d3953817998d94fda83b666ad1d1bae"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/tatsunootoshigo_lo.glb",
+      "sha256": "15fe2aa1d844c014b071b293192afc5b79ba804345dcc8c6d516c0832f74d60f"
+    }
+  ],
+  "nachat-fish/tobiuo": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/tobiuo.glb",
+      "sha256": "0b526e8dc0873dddea2d8639873065ad79409cca762174da567b477a9186976e"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/tobiuo_lo.glb",
+      "sha256": "ea7099a40f0b8c0505260d6705f2fa6821b5d20d77d973f665f0748083113176"
+    }
+  ],
+  "nachat-fish/togecho": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/togecho.glb",
+      "sha256": "ce361e196d642a42230bb69e4192b897f3a8556e9c01d7151ae0e88da53a1e62"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/togecho_lo.glb",
+      "sha256": "6d26acf57e8a7bce553f13e3e9c095ffb469daffe7033dec67744d636b850c2d"
+    }
+  ],
+  "nachat-fish/tsubameuo": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/platax_teira/platax_teira.glb",
+      "sha256": "7874a2e7bbf41194563c5207cbe70b886b434e0e465acb8bf4dfd708573e5de9",
+      "skinHash": "3cbbbd80c5e892d5eee040489cc5048bd28cb288cd0cf06a4da8fea3a9d0e92c"
+    }
+  ],
+  "nachat-fish/tsunodashi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/tsunodashi.glb",
+      "sha256": "3c8e4db302cea1e01bf6e61a6e8ae9783df48cb8c64d094761297a4fbd55229f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/tsunodashi_lo.glb",
+      "sha256": "bc962b8db23c2c03c065ea98bdc0f55f21239b53e596ea5f156caed01a5a54ce"
+    }
+  ],
+  "nachat-fish/ugui": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/ugui.glb",
+      "sha256": "d80032988aa37aca285f4e3e5a436061cc05d1334936dc9e6afa763d50724207"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/ugui_lo.glb",
+      "sha256": "a2e93f64fc4df092cdab523d298865cab9aeb9d70be3d240cc6f108419275005"
+    }
+  ],
+  "nachat-fish/umazurahagi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/umazurahagi.glb",
+      "sha256": "e82e70354160c93a86076f018e12adb66eb6f88dc9430e4bf09e76671d9d9e4a"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/umazurahagi_lo.glb",
+      "sha256": "3c961625f4ef3b9f57672dcb68b2d2adf8794621dc8182e00a7988d2ce3c1a90"
+    }
+  ],
+  "nachat-fish/unagi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/unagi.glb",
+      "sha256": "dcb08231ee8e2e4f4e52e30af83dff0f1fa72eb6a5f64981eacede30a17c510a"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/unagi_lo.glb",
+      "sha256": "ee2d1ce105dae89d5e94f31f9e2e88be4c0cf33be92cb673e422d3b3ca649302"
+    }
+  ],
+  "nachat-fish/urumeiwashi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/urumeiwashi.glb",
+      "sha256": "a2a123726476994cd9712a8f674224e5b72ed800b9bb7f713fb3d41f91321213"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/urumeiwashi_lo.glb",
+      "sha256": "7008943069838e2cd7ea54800c61374933e0fa881073b65815c81f997a5723c4"
+    }
+  ],
+  "nachat-fish/utsubo": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/utsubo.glb",
+      "sha256": "b2ea77ef9fe9df80ad282e8aa66473d2d26d7d02fc7bab462390413faeb33d5e"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/utsubo_lo.glb",
+      "sha256": "1021a897f600c7a858a0d9065ec29225a341e545d70e67f5e01da5b165dea4e6"
+    }
+  ],
+  "nachat-fish/wakasagi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/wakasagi.glb",
+      "sha256": "15516515ba49c0aa71f1aeaeabb9ba23ac076c90098e01e78173900a62d54e9f"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/wakasagi_lo.glb",
+      "sha256": "e4d2c1abc49f376fe0a5cc4bb60ffc94acbcf89cb23d355adb8b60cdfa0267ad"
+    }
+  ],
+  "nachat-fish/youkihi": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/youkihi.glb",
+      "sha256": "225c059cbb47791fe65c1e98f12dde0d6bd82d801b1d2c901ff3c8a587147d5b"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/youkihi_lo.glb",
+      "sha256": "4d444af5d858f06558f5dc5f6ec4d87845abddf48a640dca98a7ada20840a0df"
+    }
+  ],
+  "nachat-fish/zebradanio": [
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/zebradanio.glb",
+      "sha256": "f00854cd66a26f3ea3f26093461237321fb898b99a3a3d2192471b3a82cb4a7e"
+    },
+    {
+      "url": "https://cda-social.github.io/aquarium/fish/v2/zebradanio_lo.glb",
+      "sha256": "3aec96bc24c57e92300988411a76619753fb2ba8901290b9f92cb4d4ee8a556c"
+    }
+  ],
+  "nachat-plant/anubias": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/anubias.glb",
+      "sha256": "885b729f6671de1fa9b499d0125168bbdc6bac6bf5c0642fc8f651883ccbde78"
+    }
+  ],
+  "nachat-plant/crypt": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/crypt.glb",
+      "sha256": "71f8df715d1b2254c88a627e7d1d83c057f2a0380db1c3a2e18a92a33ef95735"
+    }
+  ],
+  "nachat-plant/fern": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/fern.glb",
+      "sha256": "ac4bbe6932b7025a6b7b15662327b4ee618bd9cab134dfef977135247ce43203"
+    }
+  ],
+  "nachat-plant/hair": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/hair.glb",
+      "sha256": "c372dc60341a78eb89e156d11079a88be25a7d65569d08d3eabc6c84e847a214"
+    }
+  ],
+  "nachat-plant/hc": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/hc.glb",
+      "sha256": "49ec6f49905fa3785fdcffa9563b3c06698f36d791ea719b3250d3d3b6077224"
+    }
+  ],
+  "nachat-plant/hygro": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/hygro.glb",
+      "sha256": "479c94a13ef46eb49b2cdacc1c5e8a6483428c285af54fa3e7c5a775e153d77a"
+    }
+  ],
+  "nachat-plant/ludwigia": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/ludwigia.glb",
+      "sha256": "fbea51ba7122846e9401707cf8d83e58822a5a5a9916364eca2b553dd7cdf6b1"
+    }
+  ],
+  "nachat-plant/montecarlo": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/montecarlo.glb",
+      "sha256": "4f0f40ee4bf8eb0b6c697a4fdf722bc7453bb7768fc0f9e9e31e20e039b74604"
+    }
+  ],
+  "nachat-plant/moss": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/moss.glb",
+      "sha256": "691ba7d06d3a92d17ceaa9efe7fadc83d00f4e71958d00a64763800be12c7fc8"
+    }
+  ],
+  "nachat-plant/rotala": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/rotala.glb",
+      "sha256": "a6d49f3b7dadc615494aa06de78294c8d6530cedb3bb696ae86c873ec08e9b51"
+    }
+  ],
+  "nachat-plant/sword": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/sword.glb",
+      "sha256": "31cbc147523ac7589ae05fe85c74108b2a7198bacf07081b989d0f9f8da672d1"
+    }
+  ],
+  "nachat-plant/swordUp": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/swordUp.glb",
+      "sha256": "a5822a34e459c161198ca1e4d4965bff38fdcb8112f1a8f046944f52667fc3c2"
+    }
+  ],
+  "nachat-plant/vallis": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/vallis.glb",
+      "sha256": "e54d0700d0063a49fd0e3ab06c3d1c621ed410098b208d95766736b90503e1da"
+    }
+  ],
+  "nachat-sand/coral_sand": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/coral_sand.glb",
+      "sha256": "38d45d3d39a0a881adaca49dbab027da6361e08d290f83140c938ff909b08f6e"
+    }
+  ],
+  "nachat-sand/river_sand": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/river_sand.glb",
+      "sha256": "450229987cb0e77ac8b1565adcf0b65a7979226258ef1741c492ea81914af827"
+    }
+  ],
+  "nachat-wood/w1": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/w1.glb",
+      "sha256": "be63653ef23bf96c5f8192c7476151e506c7238e843c09db741946007dd222ea"
+    }
+  ],
+  "nachat-wood/w2": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/w2.glb",
+      "sha256": "c818b978d1db2752a1d8b8e77caf54170e1c59fd602bed213d275baf9fa4f2a2"
+    }
+  ],
+  "nachat-wood/w3": [
+    {
+      "url": "https://cda-social.github.io/aquarium/objects/w3.glb",
+      "sha256": "61ebd03e05b3ef52077a1a15f97abe5123dcdd14e176509143bc1bbafc0297dc"
+    }
+  ],
+  "world-fish/abyssobrotula-galatheae": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/abyssobrotula_galatheae/abyssobrotula_galatheae.glb",
+      "sha256": "d3542bbf886daacab7a1d26776ae6fb926c9e8a9e1b6795782f5f01aa5bd2333",
+      "skinHash": "a80c65a53a7b5fdbe88311f265551c3bebc1c18093f48f8b0017aef18934ba85"
+    }
+  ],
+  "world-fish/alepisaurus-ferox": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/alepisaurus_ferox/alepisaurus_ferox.glb",
+      "sha256": "54f47be1ad92b13dafd8c33b3215492ef8abd910b36b00a67e8b2d32767bac91",
+      "skinHash": "8304b0269546c95d4c01a77296821469e5fc66620ce6ec599e1ec9907a1ff41d"
+    }
+  ],
+  "world-fish/amia-calva": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/amia_calva/amia_calva.glb",
+      "sha256": "90bf61af610a9b98b9b804fc3a5b0df56d94adda4800a23e2b183d61c60b7eb7",
+      "skinHash": "1cc2fdc962b30923ba6d7b2222c3b10209353e00623eeb138446322bd5ba8872"
+    }
+  ],
+  "world-fish/anabas-testudineus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/anabas_testudineus/anabas_testudineus.glb",
+      "sha256": "209509befd6ca6ae1357d7fbf623cfb1fb4f1c4656e884f08688c04b75e03e58",
+      "skinHash": "6becba79a4bd124d912718159625bab55b333e6445c59584d1f0460c191bf0a5"
+    }
+  ],
+  "world-fish/anarhichas-lupus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/anarhichas_lupus/anarhichas_lupus.glb",
+      "sha256": "82b70765e9b6d46fa5ab80aceb533124680ea0a1a0a658235f03186ea2ba5536",
+      "skinHash": "67d35caa988141c60a9e9ff8cf4e75575d81076ff3164cd66582386f2bf2a314"
+    }
+  ],
+  "world-fish/anoplogaster-cornuta": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/anoplogaster_cornuta/anoplogaster_cornuta.glb",
+      "sha256": "8f8aa9f298a3f629ad4afe71442686291b9b10bc4ad40bc415716bb668684082",
+      "skinHash": "c84a664dfa73c6df19f8157de4057aa7d6941ed17ea23868a191da6a56152718"
+    }
+  ],
+  "world-fish/argyropelecus-aculeatus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/argyropelecus_aculeatus/argyropelecus_aculeatus.glb",
+      "sha256": "404ea8cac362ef46a250aeef501b32fdc6c337b2b8ec4615e40fb7d9fb6c47dd",
+      "skinHash": "9dff7fb16119c3eacc0bbfad32a89dae4e4e03110b2597592d16c8c6f7c6b0b3"
+    }
+  ],
+  "world-fish/arothron-hispidus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/arothron_hispidus/arothron_hispidus.glb",
+      "sha256": "a6961b214bcc4b0ffc0a4fd05ac84cfdf0547562aca7a2833a0ef881522be42a",
+      "skinHash": "8903bf385f56c55bfa4745726e63e748bdcf9ce63d30247b5c612a1811d07539"
+    }
+  ],
+  "world-fish/bathypterois-grallator": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/bathypterois_grallator/bathypterois_grallator.glb",
+      "sha256": "3e63e3b99ccdeb7eb177f31efb5382f6d47c996be9e535181138e24be76d69aa",
+      "skinHash": "61c137924b6234adb3e683e89c32bdd2e03c126e0ef953d5983adabe4cc8bc9f"
+    }
+  ],
+  "world-fish/beryx-decadactylus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/beryx_decadactylus/beryx_decadactylus.glb",
+      "sha256": "8d91456525499a606473b2b6189ea4e44258a8a902cfc3a30701c1e644aaa9d1",
+      "skinHash": "0824e21cf549111c6d3bdba5aaf310ba153b214da2a5bd77b9b02ce76a98cbb6"
+    }
+  ],
+  "world-fish/boreogadus-saida": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/boreogadus_saida/boreogadus_saida.glb",
+      "sha256": "de42b80e35eab5be025e0f44ff07238f6f65dadb024426c610c4cd5dbcc197ed",
+      "skinHash": "bee879505c16090a0a3de1c4f3991be2fb0ab52403e69e2f2daaf2d0df9a9842"
+    }
+  ],
+  "world-fish/caranx-ignobilis": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/caranx_ignobilis/caranx_ignobilis.glb",
+      "sha256": "194feaf926a8cb411e070ff72b2368956a9fa49358959e32c98a6690f287e0ce",
+      "skinHash": "595b1adc205c20f50963ae5cc65a1b817161e917de38bfbf9904a9480bd12d2b"
+    }
+  ],
+  "world-fish/chaenocephalus-aceratus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/chaenocephalus_aceratus/chaenocephalus_aceratus.glb",
+      "sha256": "698548367a3b55504ebb54a19a6eb0b1e66855968edcfb2c1c9f000ac90a64f2",
+      "skinHash": "891309ca807dc938189e4a700911c9507379d5a85eb5f60f2626c1eca2de4bfd"
+    }
+  ],
+  "world-fish/chauliodus-sloani": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/chauliodus_sloani/chauliodus_sloani.glb",
+      "sha256": "a3cb8a9027942e1c310794702209bce6701a977968ee22fc496c41954ad9fb55",
+      "skinHash": "7acfb7aeac27ccc98f51eb2b58318f9db13fe730074515bd60c2747a7698d262"
+    }
+  ],
+  "world-fish/chimaera-monstrosa": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/chimaera_monstrosa/chimaera_monstrosa.glb",
+      "sha256": "036996e1c107082c263de2a965eb3e5d1a4ea438dc33842f28eca753dd1f083a",
+      "skinHash": "fdc93381433a4c5eb304a2a9f0bec35187887f364ae1822c6f368ffe55ce1b8a"
+    }
+  ],
+  "world-fish/chlamydoselachus-anguineus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/chlamydoselachus_anguineus/chlamydoselachus_anguineus.glb",
+      "sha256": "71aa871a6c4cdce878b0985e1ee2113a7615abaf230801956aa2d31bd5fa453d",
+      "skinHash": "49b4436a62d5722a9c76e868b6edcacd45362395fe299387e86add9c88172c2f"
+    }
+  ],
+  "world-fish/clupea-harengus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/clupea_harengus/clupea_harengus.glb",
+      "sha256": "a6dea96ec82abf1308f6ccdb235e48fba6e96ff576c01747a244b216466fe982",
+      "skinHash": "ac0d47f8f49ed5419e20bb37595e3560835c04869cd87ee9cff53250a4b2f169"
+    }
+  ],
+  "world-fish/coryphaenoides-armatus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/coryphaenoides_armatus/coryphaenoides_armatus.glb",
+      "sha256": "df65e7a586e606834018183fecea4c93742579c9f1b087a35e3be229edc7e7a4",
+      "skinHash": "77c3562283f939a311d8126926106c7d5da84628d8395d682c0494ec20a2fecc"
+    }
+  ],
+  "world-fish/dicentrarchus-labrax": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/dicentrarchus_labrax/dicentrarchus_labrax.glb",
+      "sha256": "b2248ffd2359ec25228a90d9e303443d7b638fb9870e48e229e2a354ae3ee2f2",
+      "skinHash": "9298fe2766a365e419e22b9b3c99a2382f765c5cbe75c0418312735f0a437466"
+    }
+  ],
+  "world-fish/dissostichus-eleginoides": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/dissostichus_eleginoides/dissostichus_eleginoides.glb",
+      "sha256": "50eb7aded06bfaadb93dd5b1b1faa3eae73086433092d610aa614c3b3cacda65",
+      "skinHash": "9543bebf29b13832ee621b985890834b779bfed34e997e9f00512ba6126cee33"
+    }
+  ],
+  "world-fish/epinephelus-lanceolatus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/epinephelus_lanceolatus/epinephelus_lanceolatus.glb",
+      "sha256": "3ea7d91fb301c82ce1cf7d47876b0764f9c76ab80919bf92f009d3ae4149fd57",
+      "skinHash": "4e38f708a8d7e4f3b52694d090e1aea70cc80439c30890878be3e3a94b1ea935"
+    }
+  ],
+  "world-fish/esox-lucius": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/esox_lucius/esox_lucius.glb",
+      "sha256": "a4c90cee0e59d6c3a0a71928fd63aef28d89a598ad35219cedc3f6a3d3b624bd",
+      "skinHash": "c2a2d33180c86d5f8a0c5780aa3e9da21965ac346a502dc67b38d97b24889477"
+    }
+  ],
+  "world-fish/exocoetus-volitans": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/exocoetus_volitans/exocoetus_volitans.glb",
+      "sha256": "64d657f3ffb36ef3173224cdf738d67aa57ed07a2f2794a76ada118b25ee7c96",
+      "skinHash": "65e30e1093dd11b68c2afe149a80d5099d88a8302edeb75b7e2293a51ec5bd10"
+    }
+  ],
+  "world-fish/gadus-morhua": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/gadus_morhua/gadus_morhua.glb",
+      "sha256": "fad4f0b7a810f0a87f1b8e092348058a344d795bae147b105d971d0a1f136858",
+      "skinHash": "3df007fff7006c07c93c6815408f59e125b567227b1144c8164454ac49600b9d"
+    }
+  ],
+  "world-fish/gnathonemus-petersii": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/gnathonemus_petersii/gnathonemus_petersii.glb",
+      "sha256": "15158422ce8c4453dcbe20af4a1a465bd93bec287a0b04b91b6059c8d6ca0a2b",
+      "skinHash": "a79dfb2ac6514ae77b49a4d6edc6207de2e074187714536e984da34b0b9f8ac7"
+    }
+  ],
+  "world-fish/heterodontus-portusjacksoni": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/heterodontus_portusjacksoni/heterodontus_portusjacksoni.glb",
+      "sha256": "774f6cda6ce02a42a053995f4c445f413f4e63cc50421542e6476c5c2a8bc4dc",
+      "skinHash": "a3327a595f3b7af6f43acb6eaa3e395cd66aa3a841106cd6dd6b46d790ac0c7b"
+    }
+  ],
+  "world-fish/himantolophus-groenlandicus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/himantolophus_groenlandicus/himantolophus_groenlandicus.glb",
+      "sha256": "1bb93bb4c2cc1716c1b1328ba25fa8ce323855e061d13022d5e93457379d2c78",
+      "skinHash": "e5df3976b8253f3eab0e1fe0977993a4fbf903ba1afada038346ee14898b0a2a"
+    }
+  ],
+  "world-fish/hippoglossus-hippoglossus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/hippoglossus_hippoglossus/hippoglossus_hippoglossus.glb",
+      "sha256": "05cca0359d805561a79778c1d69f5606849f86ff760cf9ba73b1bd084a38dffe",
+      "skinHash": "3251c53d98799aea5f147d67221642d6510cb3d9f05a241ed4d47ad6527d77fc"
+    }
+  ],
+  "world-fish/hoplostethus-atlanticus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/hoplostethus_atlanticus/hoplostethus_atlanticus.glb",
+      "sha256": "b2890df593545fe2db954f884d0da74dde084dcbd32600ba277fffa5218c10f2",
+      "skinHash": "945898cdce906111531a443db029d56a81ed798a90b5a214d19218cd717d3f31"
+    }
+  ],
+  "world-fish/hucho-hucho": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/hucho_hucho/hucho_hucho.glb",
+      "sha256": "009c059e838f24619088a0126978499da9708ac6467ad2b328f7109627cf7bfb",
+      "skinHash": "384380bf68b8756a5d02d3707398a356a5a6ca1cf08185f813971bbde4bf1f78"
+    }
+  ],
+  "world-fish/huso-huso": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/huso_huso/huso_huso.glb",
+      "sha256": "d7ba8f0da171868c9a77b8262b9248beddc3e766eb78c8996d2b58c43560fd09",
+      "skinHash": "d11e07706cc9c5c58e894a46910861ee820c7a598a0a45d77db2ea210c5174a0"
+    }
+  ],
+  "world-fish/ipnops-murrayi": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/ipnops_murrayi/ipnops_murrayi.glb",
+      "sha256": "af8a9c05d2705b877a338ac89530a89e0dbbe56e34cde93b2e2f0068dc146cd4",
+      "skinHash": "4dae6b0c71e49ef25f452e82156f2c2c0da6ff0befcc7d669e59f4b41ab36019"
+    }
+  ],
+  "world-fish/istiophorus-platypterus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/istiophorus_platypterus/istiophorus_platypterus.glb",
+      "sha256": "665daecc43043d16f5775cf423836e857931b9455de00ac131669e52d9e44366",
+      "skinHash": "60a1264860a45963f2c05c6d898dc38bb8b616d8d17c7cc025c07b465d804280"
+    }
+  ],
+  "world-fish/katsuwonus-pelamis": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/katsuwonus_pelamis/katsuwonus_pelamis.glb",
+      "sha256": "8d597d0fb980a132b1656847dc42eeed7c9fcb65dd95977f5259d6a77116d264",
+      "skinHash": "6c03bb9be4377d2c921682449d06a64b2386b7014c25c9419e98f5f22cdcedba"
+    }
+  ],
+  "world-fish/lampris-guttatus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/lampris_guttatus/lampris_guttatus.glb",
+      "sha256": "4a63d0a3ea49a81d1bad637705778199c51845254847dbdb81d81bf60e10e3b1",
+      "skinHash": "4d357b72b8f0e9d3a90ae07f82ec2f60ab4451e745dd72532dfd9d9da9cf36b3"
+    }
+  ],
+  "world-fish/lates-niloticus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/lates_niloticus/lates_niloticus.glb",
+      "sha256": "62a6b1954d0b1c21aaa5dd569ce2c16bcc3724c79856eefe7797d532a309693d",
+      "skinHash": "31727d9ab4764a759800b4306d071a5f224f2d921ebc45887c71e03f6f2e1f63"
+    }
+  ],
+  "world-fish/latimeria-chalumnae": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/latimeria_chalumnae/latimeria_chalumnae.glb",
+      "sha256": "32e256965efccb8f54bc1133b3fae3e17cafbcabdef13fa34eda91f4e5729872",
+      "skinHash": "191f2af1dd5b6d35c12e2decc055d9ea124475369a5aa5c2c10aafd4d0bebb3e"
+    }
+  ],
+  "world-fish/lepisosteus-osseus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/lepisosteus_osseus/lepisosteus_osseus.glb",
+      "sha256": "77544e53f503a56c996a86b3b20aca2c75a34b8b6c3e79fc10aeeda937057ab1",
+      "skinHash": "b20047afe3cb5b5578c98f19dd1f2977eae503a2e83f9e6e8844736fd8591bf9"
+    }
+  ],
+  "world-fish/lophius-piscatorius": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/lophius_piscatorius/lophius_piscatorius.glb",
+      "sha256": "df3257bed1ba5ffeafa97902d5372756bc272bedf7b501e2ef228817cfe50f48",
+      "skinHash": "53ad70763f9b6ba02f8c7fddb1af852eb791faa6a76d7894d9f9be937edee5d4"
+    }
+  ],
+  "world-fish/lutjanus-kasmira": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/lutjanus_kasmira/lutjanus_kasmira.glb",
+      "sha256": "853cb6f4ab6ea9e9065bbebe8a4750b4ea6cde330f597bba441795ce559087e9",
+      "skinHash": "854ac7b5779e0243c538eed69bb8b52067b515bef2d45878db1d419d2ed72150"
+    }
+  ],
+  "world-fish/maccullochella-peelii": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/maccullochella_peelii/maccullochella_peelii.glb",
+      "sha256": "969c59f59ab82d8decaec1979405db15c6fb7dd1118a5088b316be7b482202cc",
+      "skinHash": "67cf8500e04628c66a9d71773b2b0e3bb332158bab42b16c984efce04bd60141"
+    }
+  ],
+  "world-fish/macropinna-microstoma": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/macropinna_microstoma/macropinna_microstoma.glb",
+      "sha256": "3eb7b14d8d1d00bf95050d415e322026fc2e0502d8764a072e7ed244da63791a",
+      "skinHash": "df5dc48c6fd59765b70d18b4103d09b4ed2471c811569f96fefb001f837ccf61"
+    }
+  ],
+  "world-fish/makaira-nigricans": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/makaira_nigricans/makaira_nigricans.glb",
+      "sha256": "513dcea0bfe0790ec1e14d4170a217784e7edeb04b8b60363daf3264bc92dfde",
+      "skinHash": "2b0b6f2c0512e47bd1eea02363e668bbafc2fde6a5897f0690dacd2aa19cb620"
+    }
+  ],
+  "world-fish/malacosteus-niger": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/malacosteus_niger/malacosteus_niger.glb",
+      "sha256": "947649c7601fcb52f2a1ca5b75f04f70718e1088f91f0c63106802fdd83c4d24",
+      "skinHash": "9eaf633ff2150d32306f40edb898dcf1f8fdceffca4dfc9130a908f3452978e2"
+    }
+  ],
+  "world-fish/maylandia-zebra": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/maylandia_zebra/maylandia_zebra.glb",
+      "sha256": "22fa658563f6de13990ef27d54b5f817db6d1650973814cbfd334cba850104dc",
+      "skinHash": "bd6160cc8b6e06d3802941b1bb9e55feb5740bbfb26dc16f69bfb4c2e58b654a"
+    }
+  ],
+  "world-fish/micropterus-salmoides": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/micropterus_salmoides/micropterus_salmoides.glb",
+      "sha256": "73101ff8fa922f7fe705504930379a75e3d51a087208a8dce4326480744ce3a5",
+      "skinHash": "185f347a3d168ba413d6eb9e362970e90c19bc63cec10f1fc03b31d904cb49e6"
+    }
+  ],
+  "world-fish/mitsukurina-owstoni": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/mitsukurina_owstoni/mitsukurina_owstoni.glb",
+      "sha256": "9691a74bdddacc4dd2be878d57b4ba77513182ccf991683ade006c189145a615",
+      "skinHash": "39e2b7f7bb3f2c54c88d2c000887abe3b25720dae09811a6c40033518078d388"
+    }
+  ],
+  "world-fish/mobula-birostris": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/mobula_birostris/mobula_birostris.glb",
+      "sha256": "78310e504eb5b79cff8c87f58cc6b797c6e4560608dc0304a5754df1556b1f09",
+      "skinHash": "379602603c018840d90224571685bd6333a74d2bc5eef05f02bd4a503511f873"
+    }
+  ],
+  "world-fish/mustelus-mustelus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/mustelus_mustelus/mustelus_mustelus.glb",
+      "sha256": "243c2c348b4bf59bf1639ffa3e27e528f1fe21298af59e6c3d6d3a1de8c7fb54",
+      "skinHash": "42625962c5900626eb8204eb0c14df385774ddd24a8b73e8910be0d4bfcfe8ec"
+    }
+  ],
+  "world-fish/myctophum-punctatum": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/myctophum_punctatum/myctophum_punctatum.glb",
+      "sha256": "652f0d6c7245821d3efd95c8363bd9edd9ef261e9c0216e7f28f9dea6cdfdf2a",
+      "skinHash": "15f6f191c16b2162e7fddaaa887084be6d983cab9c923df7969a95a626c760ec"
+    }
+  ],
+  "world-fish/neoceratodus-forsteri": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/neoceratodus_forsteri/neoceratodus_forsteri.glb",
+      "sha256": "9a4eb4dcdc821c64d6c5842113bb1840d0a392a8a50ae8989d9a491ba6f7aedf",
+      "skinHash": "f82a48169adf704af32f33ab2bbbe6b289be5526b92f59a5c3dc8d8f91aa6291"
+    }
+  ],
+  "world-fish/odonus-niger": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/odonus_niger/odonus_niger.glb",
+      "sha256": "640b7c7b8486c1d68b8d1fd39ac43f9db7d7013b3534e2e31e4e863890af995a",
+      "skinHash": "a9f7b5a6c106461f4d7a80eae4dfe58a4711d75b6d6df32e53fabc1798ddc610"
+    }
+  ],
+  "world-fish/oncorhynchus-nerka": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/oncorhynchus_nerka/oncorhynchus_nerka.glb",
+      "sha256": "9123e93f87b63f5850d9cdf9aa0e9a02e95825aa493bda932f3d18859099112e",
+      "skinHash": "9c855e0d72cbb0ce228d608ba7ed249cd29c49dcf9ee5ce8034eed31c6529b48"
+    }
+  ],
+  "world-fish/opisthoproctus-soleatus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/opisthoproctus_soleatus/opisthoproctus_soleatus.glb",
+      "sha256": "e7d61624ec5f7f297cd2f8a6dde7657c6d2e6f5f17d753984ca82c9933c2dd77",
+      "skinHash": "008567837916e70f1190e0788bb7bf51a2b2d4a6f0181dc2f3cf05d40f461d5e"
+    }
+  ],
+  "world-fish/oreochromis-niloticus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/oreochromis_niloticus/oreochromis_niloticus.glb",
+      "sha256": "f497999e1bfd71b69556e95cbd8dc09e818e59e0af643ae2b683d950a1aa2b55",
+      "skinHash": "cb1e58faf24de2ee51d6d10d2f1f94dfdb26c62330cbfa1aea7538126185f66f"
+    }
+  ],
+  "world-fish/osphronemus-goramy": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/osphronemus_goramy/osphronemus_goramy.glb",
+      "sha256": "2ddd246365f9b9a945489bc8f8be03bd3d835d1784ec3ba65fb67dae82f64c2c",
+      "skinHash": "4023cef378d07022eede1037b2b09ba0d762e28753597baff929ab92e840fa76"
+    }
+  ],
+  "world-fish/ostracion-cubicum": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/ostracion_cubicum/ostracion_cubicum.glb",
+      "sha256": "9e73fbcff7e1c8cb3617e5d0182369207ad4061c8dc0ce88c9bcead0d9526bd6",
+      "skinHash": "be5240fdc59cf1a012daa59a04451e2127c3fab0c5ac79bc23c517e2bbb4db8a"
+    }
+  ],
+  "world-fish/pagothenia-borchgrevinki": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/pagothenia_borchgrevinki/pagothenia_borchgrevinki.glb",
+      "sha256": "8a0488c2a995c6d9caa1a873740be6cf08a919def289df9b5f4f9f12b85b61b1",
+      "skinHash": "e4e082fdd622c085790362b2bd65823b05aac7bcea49e9f57d3fbe3b79cc57a9"
+    }
+  ],
+  "world-fish/pangasianodon-gigas": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/pangasianodon_gigas/pangasianodon_gigas.glb",
+      "sha256": "0af0df3f84ba6bbe569bbce57d285f0e20cbcc54f6a096359c23b682fdf36da7",
+      "skinHash": "5690533235a54e9d81b882d2b07cf383cad6043c1508a58741326bf81781edda"
+    }
+  ],
+  "world-fish/perca-fluviatilis": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/perca_fluviatilis/perca_fluviatilis.glb",
+      "sha256": "ff7dd7fb7cfe4afc374893da734ab53a0a4d67c0ff43d732bee818ab73afffab",
+      "skinHash": "e22171f5558c0a98c29c693fde71b7dfea36f0b1ce0e1e4d7d8767f412a99b88"
+    }
+  ],
+  "world-fish/polyodon-spathula": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/polyodon_spathula/polyodon_spathula.glb",
+      "sha256": "f3ce70b3266b4d5519789860dc28153058d5530fe4d67101794d20f620e8b6a7",
+      "skinHash": "8cecdcc2cfc81bbd3ec626056ab2f9790ffa2d57d180da0bff504ee15bd09906"
+    }
+  ],
+  "world-fish/polypterus-senegalus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/polypterus_senegalus/polypterus_senegalus.glb",
+      "sha256": "64a67eef3349ff350c67fe060836f78280c30ee22c59dc105fd37672d18ae561",
+      "skinHash": "0097e00fd225f57a82329146639fab5420e619e0a81811fc239c26b24fd1b65f"
+    }
+  ],
+  "world-fish/protopterus-annectens": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/protopterus_annectens/protopterus_annectens.glb",
+      "sha256": "9c18fb298e8290e8af9a9bc146aecdcae7892bac49517fad7a498c168f2b4010",
+      "skinHash": "68d004f7561699c3b27708cb4082888990cbdede03d8dc8f9add674494675204"
+    }
+  ],
+  "world-fish/psychrolutes-marcidus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/psychrolutes_marcidus/psychrolutes_marcidus.glb",
+      "sha256": "ca84d6f41bd693f9c737e56e1cd5e7477082fa3b127d631c957e4dd43a23ea3a",
+      "skinHash": "d06f8a9fee3e9a6c10436b5341796f60e64f378b535119102b04c89fa33a6d2d"
+    }
+  ],
+  "world-fish/pterois-volitans": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/pterois_volitans/pterois_volitans.glb",
+      "sha256": "93fd935dc7914f296bdf01a170e2cceb765b18e773858ab925c8fae979e50ceb",
+      "skinHash": "8cfde5a269ac089229b1dc4527e600cb20492d245cee5cc72c039d5376384560"
+    }
+  ],
+  "world-fish/rachycentron-canadum": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/rachycentron_canadum/rachycentron_canadum.glb",
+      "sha256": "c56b4206e02e81569c5a721bf1035fda4d3927957da3b596ba52e659537fae17",
+      "skinHash": "756cc51f78d91c53ee09734dbfa0e76bdac52873db9c0f57af4af3cb397e18e7"
+    }
+  ],
+  "world-fish/raja-clavata": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/raja_clavata/raja_clavata.glb",
+      "sha256": "5789b0d01b5612f2462408e6bee718365e885cf9d864a58764f7a305c6942165",
+      "skinHash": "af16097c4b6d9286ede61eec8cbd79fb9774fa28d9c23ead03ac52ca8e68fb84"
+    }
+  ],
+  "world-fish/regalecus-glesne": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/regalecus_glesne/regalecus_glesne.glb",
+      "sha256": "58ea257dd575a17d10a66f2e016e0799b05ed4985d7628dc519661843bcf4f64",
+      "skinHash": "b5d9b5e82d67c023e3698ffcc7f36e8a0f14261e29deacc42b38bb2f1304e888"
+    }
+  ],
+  "world-fish/rutilus-rutilus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/rutilus_rutilus/rutilus_rutilus.glb",
+      "sha256": "e40f36f9bc944a1f66e0ef840df4307564e8458655bc1dce07bb1d29f284ee17",
+      "skinHash": "29d1e25efac1d4e7db65fb46cb4f5be59455775ddc2ec37866b8e13390a79f03"
+    }
+  ],
+  "world-fish/salmo-salar": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/salmo_salar/salmo_salar.glb",
+      "sha256": "2899af0ded532d18d384e187dc10833c1264d0c43c734df9b326788c4702a6f9",
+      "skinHash": "91a1cd31bfb8be2c1f0e8ebe595fbca91adeb70b83bdc08a4e30ee58cc981010"
+    }
+  ],
+  "world-fish/salmo-trutta": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/salmo_trutta/salmo_trutta.glb",
+      "sha256": "97134dfafcdd683375fe81bd0389342e9bdf069e1260fa003ca49e360ce17eed",
+      "skinHash": "cd6e4fe9d70dd4a655436eea7ed3722486f0899a5f1570c0dcca5b3399e7c6b4"
+    }
+  ],
+  "world-fish/salvelinus-alpinus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/salvelinus_alpinus/salvelinus_alpinus.glb",
+      "sha256": "6d30219ad6bf845c2bce9a3a8ba4f6f703b0320a45e0e9cdc3c5549eddf15b20",
+      "skinHash": "0f48b9382192d202e999a4db324de374e7ebe6259de95e73e530dc7988e0c327"
+    }
+  ],
+  "world-fish/sardina-pilchardus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/sardina_pilchardus/sardina_pilchardus.glb",
+      "sha256": "d383264bb2f1473204db07ef6e16f26f5ee7d409dbb56ef71e98c97e2bced263",
+      "skinHash": "c440874040d009804298888d6bf108a49bc7cd617db784dd5a1051158c555e24"
+    }
+  ],
+  "world-fish/scomber-scombrus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/scomber_scombrus/scomber_scombrus.glb",
+      "sha256": "a8b2b5e2125500759a933817e2c3d204b2fb27d5dc5185265b3473210390723e",
+      "skinHash": "9b7d9c39e0db3abc9e8aa7597a372475f1e102b8e9618fb3c323bbe91305f460"
+    }
+  ],
+  "world-fish/scophthalmus-maximus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/scophthalmus_maximus/scophthalmus_maximus.glb",
+      "sha256": "c07ff67e7e2043fafc49749a3755083f18c151976dbbf29db43db9c64bbfd59c",
+      "skinHash": "40293a3562ed2254c1bf836c61a9097fd4184b9780107ff1b9b5382f9b97c48b"
+    }
+  ],
+  "world-fish/sebastes-norvegicus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/sebastes_norvegicus/sebastes_norvegicus.glb",
+      "sha256": "a1fb5d56ef13ac872240a1418d2961e8081923327aa807333bae94e452692f4a",
+      "skinHash": "d2b8812d4920d75665588ab1278973c123a738e36fadb42322e30f34d376565e"
+    }
+  ],
+  "world-fish/silurus-glanis": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/silurus_glanis/silurus_glanis.glb",
+      "sha256": "c1087239a0b8269872c67a3facfa459ce405bf5d53656edd383334742bca2a1a",
+      "skinHash": "fa42260321e5342beed930865525ef862417dcb4eda0b9fdc44b74fa290c906f"
+    }
+  ],
+  "world-fish/somniosus-microcephalus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/somniosus_microcephalus/somniosus_microcephalus.glb",
+      "sha256": "39c8c94cc59f70fe85315e585a94c8a5a256365fccaba9f631392972e43dc145",
+      "skinHash": "babb00b2aef9b48bf4f39c8c8f436c3678c0caba9334f6c3fe2ee22f66ec189f"
+    }
+  ],
+  "world-fish/sparus-aurata": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/sparus_aurata/sparus_aurata.glb",
+      "sha256": "274f808e3c86135de22e126e197751ff4a2446a071f1206eec36a44f4d5d91eb",
+      "skinHash": "c04357c644395a5fe2454b5ab322d197628197567844616d8fd96f0eb7c6880f"
+    }
+  ],
+  "world-fish/sphyraena-barracuda": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/sphyraena_barracuda/sphyraena_barracuda.glb",
+      "sha256": "8134401defdcf20479a4d868212d2dfa5b3c3a2e3b6802014b03830a27884bbb",
+      "skinHash": "4f4601eba43920cadb959c6c775c588ebcba976b2764a7f650693ac13b6c05a9"
+    }
+  ],
+  "world-fish/stomias-boa": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/stomias_boa/stomias_boa.glb",
+      "sha256": "635ab061a4bc3bb9813fa0bfd766d48ef8bb5123d18ec60007a4cebd201f215b",
+      "skinHash": "27295fed0a5e2d36b7b890642550151c1178b54674dbb2862095e81a57fff5d8"
+    }
+  ],
+  "world-fish/symphysodon-aequifasciatus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/symphysodon_aequifasciatus/symphysodon_aequifasciatus.glb",
+      "sha256": "0966d1c12e5bd497edc89a2edbaf68ad414ade4346ddc202239694d943566651",
+      "skinHash": "1dfef3501e2c8ae9abf538174c5a48c23510afaa1d889b0fc2e852abb9fcef80"
+    }
+  ],
+  "world-fish/takifugu-rubripes": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/takifugu_rubripes/takifugu_rubripes.glb",
+      "sha256": "dd285632b84574c35efd0d79ae07b40a03e210898d15edf1690a38b0c440afb3",
+      "skinHash": "5a0983bde4171a8a3788bb9ac48952de4e721d4ea8b9da67c00f47cd330d6b6b"
+    }
+  ],
+  "world-fish/thymallus-thymallus": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/thymallus_thymallus/thymallus_thymallus.glb",
+      "sha256": "4e1dcc88242a322b08bf3eea092124d127a4604cbcf8befadd67a76385f3feeb",
+      "skinHash": "5ed7ab93e3ac1efc338c5c5f18ddb01c6a850da9288a9d8d363e2f9ded854c28"
+    }
+  ],
+  "world-fish/torpedo-marmorata": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/torpedo_marmorata/torpedo_marmorata.glb",
+      "sha256": "909735878266b2eea110bc809867bd0664c8ccbe312e685d970e452931556371",
+      "skinHash": "a9a5e728461487d62437f438c59b4173e9ff3ba8f55589fe014bff7e168094cd"
+    }
+  ],
+  "world-fish/toxotes-jaculatrix": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/toxotes_jaculatrix/toxotes_jaculatrix.glb",
+      "sha256": "ee34c24bdfffaa1005eed9b0aff43d840516ccaed1b7882879eb4134cc1be2f1",
+      "skinHash": "bc780960572ae9d2df1268defc54e0330dc35af6abf85c81ce1e4132820034e4"
+    }
+  ],
+  "world-fish/xiphias-gladius": [
+    {
+      "url": "https://huggingface.co/datasets/codepawl/world-fish-glb/resolve/d611224be0f7b357a1ff957eb4bd742e5017fab6/engine/xiphias_gladius/xiphias_gladius.glb",
+      "sha256": "25229ff2157d44e5028572a8aeae8a8ad0e6467ff1eb7d0634679663abeff0cd",
+      "skinHash": "16b885ebb82bf0fe72bf748ac3885f9642fc1ca3076661f9483b07de065f06d4"
+    }
+  ]
+}
