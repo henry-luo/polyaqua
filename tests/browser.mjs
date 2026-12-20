@@ -38,6 +38,34 @@ await chrome(async(page,url)=>{
     });
     assert.deepEqual(issues,[]);
   }
+  // Measure the rendered silhouette, including instancing and live shaders.
+  async function framing() {
+    return page.evaluate(async()=>{
+      await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+      const canvas=document.querySelector('canvas'),box=canvas.getBoundingClientRect();
+      const top=document.querySelector('.top').getBoundingClientRect().bottom-box.top;
+      const bottom=document.querySelector('.controls').getBoundingClientRect().top-box.top;
+      const image=document.createElement('canvas');
+      const w=image.width=Math.round(box.width),h=image.height=Math.round(box.height);
+      const ctx=image.getContext('2d');
+      ctx.drawImage(canvas,0,0,w,h);
+      const rgba=ctx.getImageData(0,0,w,h).data;
+      let left=w,right=0,low=h,high=0;
+      for(let y=0,i=3;y<h;y++) for(let x=0;x<w;x++,i+=4) {
+        if(rgba[i]<12) continue;
+        left=Math.min(left,x);right=Math.max(right,x+1);
+        low=Math.min(low,y);high=Math.max(high,y+1);
+      }
+      return {width:right-left,fill:Math.max((right-left)/w,(high-low)/(bottom-top)),
+        margins:[left,w-right,low-top,bottom-high]};
+    });
+  }
+  async function checkFit() {
+    const f=await framing();
+    assert(f.fill>.78 && f.fill<.96 && Math.min(...f.margins)>3,
+      'Unexpected model framing at '+page.url()+' '+JSON.stringify(f));
+    return f;
+  }
   async function checkClips(names,selected=0) {
     const state=await page.evaluate(()=>({
       hidden:document.querySelector('#motion').hidden,
@@ -72,6 +100,19 @@ await chrome(async(page,url)=>{
   await page.click('#wire');
   await checkClips(['Crawl','Idle'],1);
   for (const b of ['#spin','#spin','[data-angle=quarter]','#home','#info','dialog button']) await page.click(b);
+  await page.goto(url+'#homer-coral/star');
+  await ready('homer-coral/star',0);
+  const initial=await checkFit();
+  await page.hover('canvas');
+  await page.mouse.wheel({deltaY:-250});
+  assert((await framing()).width>initial.width*1.05);
+  await page.click('#home');
+  assert(Math.abs((await checkFit()).width-initial.width)<5);
+  await page.setViewport({width:1210,height:620});
+  await checkFit();
+  await page.goto(url+'#aqua-sea/seahorse');
+  await ready('aqua-sea/seahorse',0);
+  await checkFit();
   await page.setViewport({width:861,height:740});
   await page.goto(url+'#aqua-life/bamboo-shrimp');
   await ready('aqua-life/bamboo-shrimp',0);
@@ -79,10 +120,19 @@ await chrome(async(page,url)=>{
   await page.goto(url+'#aqua-life/dwarf-frog');
   await ready('aqua-life/dwarf-frog',0);
   await checkClips(['Swim']);
+  await checkFit();
   await page.click('#full');
   await checkOverlays();
   await page.click('#full');
   await page.setViewport({width:390,height:820,isMobile:true,hasTouch:true});
+  await page.goto(url+'#homer-coral/star');
+  await ready('homer-coral/star',0);
+  await checkFit();
+  for(const level of [1,2]) {
+    await page.click('[data-level="'+level+'"]');
+    await ready('homer-coral/star',level);
+    await checkFit();
+  }
   await page.goto(url+'#aqua-life/bamboo-shrimp');
   await ready('aqua-life/bamboo-shrimp',0);
   await page.tap('#clips button:last-child');

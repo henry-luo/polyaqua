@@ -147,7 +147,7 @@ async function choose(row,l,write=true) {
   }
   $('#sheet').href='docs/views/'+row.id+'.webp';
   $('#animate').disabled=$('#photo').disabled=true;
-  showMotion(null);
+  if(!same) showMotion(null);
   $('#fallback').hidden=true;
   $('#loading').hidden=false;
   $('#loading').textContent='Loading model…';
@@ -177,6 +177,7 @@ async function choose(row,l,write=true) {
     if(task.signal.aborted) return;
     $('#loading').hidden=true;
     canvas.style.visibility='hidden';
+    showMotion(null);
     $('#fallback').src=$('#sheet').href;
     $('#fallback').hidden=false;
     tell('Showing still views. The GLB is available for download.');
@@ -285,9 +286,16 @@ document.addEventListener('keydown',e=>{
     choose(filtered[(i+(e.key==='ArrowUp'?-1:1)+filtered.length)%filtered.length],level);
   }
 });
-new ResizeObserver(([{contentRect:r}])=>{
-  if(r.width&&r.height) viewer?.resize(r.width,r.height);
-}).observe($('#viewport'));
+// Fit between the overlays, including wrapped titles and two-row toolbars.
+// The canvas itself still covers the entire stage for orbiting and zooming.
+const layout=new ResizeObserver(()=>{
+  const bounds=$('#viewport').getBoundingClientRect();
+  if(!bounds.width||!bounds.height||!viewer) return;
+  viewer.resize(bounds.width,bounds.height,$('.top').getBoundingClientRect().bottom-bounds.top,
+    bounds.bottom-$('.controls').getBoundingClientRect().top);
+  if(viewer.model) viewer.render(time);
+});
+for(const element of $$('#viewport,.top,.controls,footer')) layout.observe(element);
 try {
   rows=await catalog();
   const rank=id=>first.includes(id)?first.indexOf(id):first.length;

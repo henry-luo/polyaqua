@@ -31,7 +31,7 @@ The counts follow Aqua's library categories and include variants. One entry can 
 
 ## View and download
 
-- Drag to orbit and scroll or pinch to zoom. Choose **Front**, **Side** or **¾** for fixed views. Use the orbit, wireframe and expand controls to inspect a surface.
+- Each model opens centered between its title and the toolbar, with room for movement. Drag to orbit, scroll or pinch to zoom, and use **Reset camera** to restore the opening view. Choose **Front**, **Side** or **¾** for fixed views. Use the orbit, wireframe and expand controls to inspect a surface.
 - When several animations are available, choose one beside the play button in the bottom toolbar. Try **Swim** and **Glide** on the [flame angelfish](https://henry-luo.github.io/polyaqua/#aqua-sea/flame-angel) or **Crawl** and **Idle** on the [axolotl](https://henry-luo.github.io/polyaqua/#aqua-life/axolotl). The underline marks the active animation.
 - Pick **L0 Full**, **L1 Game** or **L2 Mobile**. The viewer keeps the camera, selected animation and playback time across level changes. **Share** copies a link to the model and level.
 - **Download GLB** saves the selected level as a static glTF 2.0 model with embedded materials. The menu also offers a transparent PNG, a three-view image and, for 487 moving animals, an **Animated GLB**.
