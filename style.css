@@ -50,26 +50,32 @@ option{background:#102834}
 .empty{padding:18px;color:var(--muted)}
 #stage{flex:1;min-width:0;min-height:0;position:relative;display:flex;flex-direction:column;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse 89% 98% at 46% 18%,#194b5a,#0d3142 50%,#061d2d 100%)}
 #stage:before{content:"";position:absolute;inset:0;background:linear-gradient(117deg,transparent 17%,#81d2d606 25%,transparent 29%,#72dcf008 31%,transparent 48%);pointer-events:none}
+/* Only the buttons intercept input over the full-size orbit surface. */
+.top,.controls,footer{position:relative;z-index:1;pointer-events:none;text-shadow:0 1px 3px #00131f,0 0 8px #00131f66}
+#stage button{pointer-events:auto;background:none;text-shadow:inherit}
+#stage button svg{filter:drop-shadow(0 1px 2px #00131fd9)}
 .top{align-items:flex-start;gap:20px;justify-content:space-between;padding:clamp(24px,3vw,48px) clamp(26px,3.4vw,60px) 0}
 .eyebrow{font-size:11px;color:var(--mint);text-transform:uppercase;letter-spacing:2.3px;font-weight:650;min-height:16px}
 h1{font-size:clamp(29px,3vw,49px);letter-spacing:-.04em;line-height:1.11;margin:8px 0 6px;font-weight:600}
 #latin{display:block;font:italic clamp(17px,1.5vw,22px)/1.3 Georgia,serif;color:#c0d7dd;min-height:1.2em}
-.segmented{background:#041c28a8;box-shadow:0 4px 16px #00111c14;border:1px solid #c9f1ff24;border-radius:10px;padding:4px;gap:1px}
+.segmented{gap:1px}
 .segmented button{min-height:33px;min-width:35px;font-size:13px;color:#c2d8e1;padding:7px 11px;gap:5px;border-radius:6px;font-weight:500}
-.segmented button[aria-pressed=true]{background:#265561;color:#9bffec}
-.levels button[aria-pressed=true]{background:#d8f5f1;color:#09212a;font-weight:650}
+.segmented button:hover,#info:hover{color:white}
+.segmented button[aria-pressed=true]{color:#9bffec;box-shadow:inset 0 -2px var(--mint);border-radius:0}
+.levels button[aria-pressed=true]{font-weight:650}
 .levels button span{font-weight:450}
-#viewport{position:relative;min-height:0;flex:1}
+#viewport{position:absolute;inset:0}
 canvas,#fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;outline:none;cursor:grab}
 canvas:active{cursor:grabbing}
 #loading,#toast{position:absolute;left:50%;transform:translateX(-50%);pointer-events:none;background:#061923c7;color:#d8f5f3;border-radius:9px;padding:8px 14px;font-size:13px}
 #loading{top:45%}
 #toast{bottom:136px}
-.controls{justify-content:center;gap:12px;padding:10px 12px 25px}
+.controls{margin-top:auto;justify-content:center;gap:12px;padding:10px 12px 25px}
+.controls .segmented:not([hidden])+.segmented{border-left:1px solid #c9f1ff42;padding-left:12px}
 .controls button[data-icon]{padding:7px 10px}
 #play{color:var(--mint)}
 #rate{min-width:52px}
-footer{min-height:56px;gap:18px;border-top:1px solid var(--line);padding:0 27px 0 16px;font-size:13px;color:#b8cdd4;background:#03182633;font-variant-numeric:tabular-nums}
+footer{min-height:56px;gap:18px;padding:0 27px 0 16px;font-size:13px;color:#b8cdd4;font-variant-numeric:tabular-nums}
 .guide{font-size:12px;border-left:1px solid #ffffff30;padding-left:18px;color:var(--muted)}
 dialog{width:min(560px,94vw);padding:23px;color:var(--ink);font-size:14px}
 dialog::backdrop{background:#021019a8;backdrop-filter:blur(4px)}
@@ -109,7 +115,7 @@ body.wide :is(aside,header,footer){display:none}
   .levels button span{display:inline}
   .segmented button{font-size:12px;padding:5px 7px;min-width:25px;min-height:29px}
   .controls{gap:5px;padding:6px 4px 20px}
-  .controls .segmented{padding:3px}
+  .controls .segmented:not([hidden])+.segmented{padding-left:5px}
   .controls button[data-icon]{padding:5px}
   #rate{min-width:36px;padding:5px 2px}
   footer{padding:0 12px 0 3px;gap:9px;font-size:12px;min-height:48px}

@@ -34,7 +34,9 @@ export function stage(canvas,ratio=Math.min(2,devicePixelRatio)) {
       fit=Math.max(fit,v.dot(eye)+Math.max(Math.abs(v.dot(right))/(.84*camera.aspect),Math.abs(v.dot(up))/.77)/fov);
     }
     const zoom=keep?controls.getDistance()/distance:1;
-    distance=Math.max(extent*.62,fit);
+    // Reserve room for the farthest corner to rotate into the vertical axis.
+    const orbitDistance=size.length()*.5/Math.sin(Math.atan(.94*fov));
+    distance=Math.max(orbitDistance,fit);
     controls.target.copy(center);
     camera.position.copy(center).addScaledVector(eye,distance*zoom);
     camera.near=extent*.001; camera.far=distance*16;

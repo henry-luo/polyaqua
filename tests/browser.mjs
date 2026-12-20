@@ -10,7 +10,30 @@ await chrome(async(page,url)=>{
   await page.goto(url);
   const ready=async(id,l)=>page.waitForFunction((id,l)=>document.querySelector('#download').href.endsWith(id+'.lod'+l+'.glb')&&
     !document.querySelector('#photo').disabled && document.querySelector('#fallback').hidden,{},id,l);
+  // The title and controls overlay the same canvas, including while zoomed.
+  async function checkOverlays(){
+    const issues=await page.evaluate(()=>{
+      const failures=[];
+      const canvas=document.querySelector('canvas');
+      const rect=selector=>document.querySelector(selector).getBoundingClientRect();
+      if(['top','bottom','left','right'].some(k=>rect('canvas')[k]!==rect('#stage')[k]))
+        failures.push('Canvas does not cover the viewer');
+      for(const el of document.querySelectorAll('.top,.controls,footer,.segmented,#stage button')) {
+        const css=getComputedStyle(el);
+        if(css.backgroundColor!=='rgba(0, 0, 0, 0)' || css.backgroundImage!=='none')
+          failures.push('Opaque overlay '+(el.id||el.className));
+      }
+      for(const selector of ['#title','.controls']) {
+        const r=rect(selector);
+        if(document.elementFromPoint(r.left+1,r.top+1)!==canvas)
+          failures.push(selector+' blocks orbit gestures');
+      }
+      return failures;
+    });
+    assert.deepEqual(issues,[]);
+  }
   await ready('aqua-sea/flame-angel',0);
+  await checkOverlays();
   assert.equal(await page.$$eval('.item',els=>els.length),650);
   await page.type('#query','Ambystoma mexicanum');
   assert.equal(await page.$$eval('.item',els=>els.length),1);
@@ -22,9 +45,15 @@ await chrome(async(page,url)=>{
     await ready('aqua-life/axolotl',level);
   }
   for (const b of ['#wire','#wire','#spin','#spin','[data-angle=quarter]','#home','#info','dialog button']) await page.click(b);
+  await page.goto(url+'#aqua-life/dwarf-frog');
+  await ready('aqua-life/dwarf-frog',0);
+  await page.click('#full');
+  await checkOverlays();
+  await page.click('#full');
   await page.setViewport({width:390,height:820,isMobile:true,hasTouch:true});
   await page.goto(url+'#aquaria/acropora&lod=2');
   await ready('aquaria/acropora',2);
+  await checkOverlays();
   for(const level of [0,1,2]) {
     await page.click('[data-level="'+level+'"]');
     await ready('aquaria/acropora',level);
