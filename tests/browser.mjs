@@ -81,6 +81,29 @@ await chrome(async(page,url)=>{
   await checkClips(['Swim','Glide'],1);
   await checkOverlays();
   assert.equal(await page.$$eval('.item',els=>els.length),650);
+  assert.equal(await page.$eval('#group',el=>el.textContent),'Saltwater Fish');
+  assert.equal(await page.$('#family option[value="Fish"]'),null);
+  const selectCategory=async(name,count)=>{
+    await page.select('#family',name);
+    assert.equal(await page.$eval('#family',el=>el.selectedOptions[0].textContent),name+' ('+count+')');
+    const ids=await page.$$eval('.item',items=>items.map(el=>el.dataset.id));
+    assert.equal(ids.length,count);
+    assert.equal(new Set(ids).size,count);
+    return new Set(ids);
+  };
+  const fresh=await selectCategory('Freshwater Fish',189);
+  assert(fresh.has('nachat-fish/guppy') && !fresh.has('aqua-life/axolotl'));
+  await page.type('#query','guppy');
+  assert.equal(await page.$$eval('.item',items=>items.length),1);
+  await page.select('#family','Saltwater Fish');
+  assert.equal(await page.$$eval('.item',items=>items.length),0);
+  await page.$eval('#query',q=>{q.value='';q.dispatchEvent(new Event('input'));});
+  const salt=await selectCategory('Saltwater Fish',255);
+  assert(salt.has('aqua-sea/flame-angel') && salt.has('kelp-fish/garibaldi') && !salt.has('aqua-sea/bottlenose'));
+  assert.equal([...fresh].filter(id=>salt.has(id)).length,8);
+  assert(fresh.has('world-fish/salmo-salar') && salt.has('world-fish/salmo-salar'));
+  assert((await selectCategory('Decorations',6)).has('nachat-fish/taiyaki'));
+  await page.select('#family','');
   await page.type('#query','Ambystoma mexicanum');
   assert.equal(await page.$$eval('.item',els=>els.length),1);
   await page.click('.item');
@@ -151,6 +174,8 @@ await chrome(async(page,url)=>{
   await checkClips(['Swimming · flipper strokes and glides']);
   await page.click('#browse');
   await page.$eval('#query',q=>{q.value='';q.dispatchEvent(new Event('input'));});
+  await selectCategory('Freshwater Fish',189);
+  await selectCategory('Saltwater Fish',255);
   await page.select('#family','Marine mammals');
   assert.equal(await page.$$eval('.item',els=>els.length),12);
   await page.click('.item[data-id="aqua-sea/bottlenose"]');

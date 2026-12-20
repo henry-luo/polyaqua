@@ -89,10 +89,21 @@ function reveal() {
     active.scrollIntoView({block:'nearest'});
   }
 }
+// Aqua tags freshwater tanks as Planted and marine tanks as Reef.
+// A fish can belong to both filters while retaining a single catalog entry.
+function categories({family,habitat,id}) {
+  if(family!=='Fish') return [family];
+  const fresh='Freshwater Fish',salt='Saltwater Fish';
+  if(habitat==='Both') return [fresh,salt];
+  if(habitat==='Freshwater'||habitat==='Planted') return [fresh];
+  if(habitat==='Marine'||habitat==='Reef'||id.startsWith('kelp-fish/')) return [salt];
+  if(id==='nachat-fish/taiyaki') return ['Decorations'];
+  return [family];
+}
 function filter() {
   const key=$('#query').value.toLowerCase().trim(),family=$('#family').value;
-  filtered=rows.filter(r=>(!family||r.family===family)&&
-    [r.name,r.scientific,r.id,r.catalogId,r.habitat,r.family].join(' ').toLowerCase().includes(key));
+  filtered=rows.filter(r=>(!family||r.categories.includes(family))&&
+    [r.name,r.scientific,r.id,r.catalogId,r.habitat,...r.categories].join(' ').toLowerCase().includes(key));
   if(alpha) filtered.sort((a,b)=>a.name.localeCompare(b.name));
   $('#total').textContent=number(filtered.length);
   const fragment=document.createDocumentFragment();
@@ -103,7 +114,7 @@ function filter() {
     item.innerHTML='<img width="74" height="54" alt="" loading="lazy"><span><strong></strong><i></i></span>';
     item.firstChild.src='docs/cards/'+r.id+'.webp';
     item.querySelector('strong').textContent=r.name;
-    item.querySelector('i').textContent=r.scientific||r.family;
+    item.querySelector('i').textContent=r.scientific||r.categories.join(' / ');
     item.title=r.name+' · '+(r.scientific||r.id);
     item.onclick=()=>{toggleLibrary(false);choose(r,level);};
     fragment.append(item);
@@ -137,7 +148,8 @@ async function choose(row,l,write=true) {
   document.title=row.name+' · PolyAqua';
   $('#title').textContent=row.name;
   $('#latin').textContent=row.scientific||'';
-  $('#group').textContent=[row.family,row.habitat].filter(Boolean).join('  /  ');
+  const group=row.family==='Fish'?row.categories:[row.family,row.habitat];
+  $('#group').textContent=group.filter(Boolean).join('  /  ');
   $('#triangles').textContent=number(asset.triangles)+' triangles';
   $('#size').textContent=bytes(asset.bytes);
   for(const button of $$('[data-level]')) button.setAttribute('aria-pressed',+button.dataset.level===l);
@@ -297,11 +309,11 @@ const layout=new ResizeObserver(()=>{
 });
 for(const element of $$('#viewport,.top,.controls,footer')) layout.observe(element);
 try {
-  rows=await catalog();
+  rows=(await catalog()).map(r=>({...r,categories:categories(r)}));
   const rank=id=>first.includes(id)?first.indexOf(id):first.length;
   rows.sort((a,b)=>rank(a.id)-rank(b.id)||a.name.localeCompare(b.name));
-  for (const family of [...new Set(rows.map(r=>r.family))].sort()) {
-    const n=rows.filter(r=>r.family===family).length;
+  for (const family of [...new Set(rows.flatMap(r=>r.categories))].sort()) {
+    const n=rows.filter(r=>r.categories.includes(family)).length;
     $('#family').add(new Option(family+' ('+n+')',family));
   }
   updatePlay();filter();navigate();

@@ -10,7 +10,7 @@ PolyAqua publishes the model library from Aqua, developed in [Lambda Script](htt
 
 ## Find a model
 
-Search by common name, scientific name or Aqua ID. Press **/** to search and the **up and down arrows** to move through the results. On a phone, open **Library** first. Select **Model details** for a three-view sheet, triangle counts, file sizes, sources and available photo links.
+Choose **Freshwater Fish** or **Saltwater Fish** from the category list. Search by common name, scientific name or Aqua ID. Press **/** to search and the **up and down arrows** to move through the results. On a phone, open **Library** first. Select **Model details** for a three-view sheet, triangle counts, file sizes, sources and available photo links.
 
 | [Flame angelfish](https://henry-luo.github.io/polyaqua/#aqua-sea/flame-angel) | [Green sea turtle](https://henry-luo.github.io/polyaqua/#aqua-sea/sea-turtle) | [Blueface angelfish](https://henry-luo.github.io/polyaqua/#aqua-sea/blueface-angel) | [Axolotl](https://henry-luo.github.io/polyaqua/#aqua-life/axolotl) |
 |:-:|:-:|:-:|:-:|
@@ -20,14 +20,14 @@ Search by common name, scientific name or Aqua ID. Press **/** to search and the
 
 | Category | Entries | Category | Entries |
 |---|---:|---|---:|
-| Fish | 437 | Water plants | 44 |
-| Invertebrates | 45 | Corals and sponges | 44 |
-| Marine mammals | 12 | Rocks and wood | 48 |
-| Amphibians | 2 | Equipment | 10 |
-| Reptiles | 1 | Decorations | 5 |
-| Substrate | 2 | **Total** | **650** |
+| Freshwater Fish | 189 | Saltwater Fish | 255 |
+| Invertebrates | 45 | Water plants | 44 |
+| Marine mammals | 12 | Corals and sponges | 44 |
+| Amphibians | 2 | Rocks and wood | 48 |
+| Reptiles | 1 | Equipment | 10 |
+| Substrate | 2 | Decorations | 6 |
 
-The counts follow Aqua's library categories and include variants. One entry can be a single animal, a planted patch, a whole colony or a piece of equipment. Habitat tags are browsing aids.
+**All categories** lists 650 distinct entries, including variants. Eight fish tagged for both habitats appear in both fish filters. The fish-shaped Taiyaki pastry is under Decorations.
 
 ## View and download
 
@@ -39,7 +39,7 @@ The counts follow Aqua's library categories and include variants. One entry can 
 
 ## Use the files directly
 
-[Browse the GLBs](models/) or read [the JSON catalog](data/models.json). Each record has a stable ID, category, credit and three level records with a path, triangle count, file size, estimated decoded texture bytes and SHA-256 digest. Texture estimates use RGBA8 before mipmaps. The `catalogId` field identifies replacements and shared models. Use `family` for display categories. The optional `motion` and `alternateMotion` fields describe the viewer’s procedural animations. The internal `kind` field groups all moving animals under the same rendering route.
+[Browse the GLBs](models/) or read [the JSON catalog](data/models.json). Each record has a stable ID, category, credit and three level records with a path, triangle count, file size, estimated decoded texture bytes and SHA-256 digest. Texture estimates use RGBA8 before mipmaps. The `catalogId` field identifies replacements and shared models. The viewer uses `family` and `habitat` to group models. Freshwater Fish includes Freshwater and Planted. Saltwater Fish includes Marine, Reef and the three kelp forest fish. The optional `motion` and `alternateMotion` fields describe the viewer’s procedural animations. The internal `kind` field groups all moving animals under the same rendering route.
 
 | Level | Example | Highest triangle count | Combined GLB size |
 |---|---|---:|---:|

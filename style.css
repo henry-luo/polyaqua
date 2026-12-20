@@ -34,9 +34,9 @@ h2{font-size:16px;letter-spacing:-.25px;margin:0;font-weight:630}
 input{border:none;background:none;outline:none;width:100%;min-width:0;color:var(--ink)}
 input::placeholder{color:var(--muted)}
 kbd{font:12px monospace;border:1px solid var(--line);border-radius:4px;padding:0 4px}
-select{width:100%;padding:0 11px;cursor:pointer;color:#d1e1e6;font-size:13px}
+select{width:100%;padding:0 4px 0 10px;cursor:pointer;color:#d1e1e6;font-size:13px}
 option{background:#102834}
-#sort{font-size:13px;color:#cbd9df;gap:5px}
+#sort{padding:9px;font-size:13px;color:#cbd9df;gap:5px}
 #sort[aria-pressed=true]{color:var(--mint);border-color:#68e2d28a}
 #list{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#284754 transparent;padding:10px;overscroll-behavior:contain}
 .item{width:100%;text-align:left;justify-content:start;padding:8px;gap:13px;border:1px solid transparent;margin-bottom:3px;border-radius:10px;white-space:normal}
