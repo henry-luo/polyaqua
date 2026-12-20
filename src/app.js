@@ -48,6 +48,27 @@ function updatePlay() {
   $('#play').setAttribute('aria-label',label);
   icon($('#play'),playing?'pause':'play');
 }
+function showMotion(model) {
+  const group=$('#clips');
+  const clips=model?.clips||[];
+  $('#motion').hidden=wire || !clips.length;
+  group.hidden=clips.length<2;
+  group.replaceChildren();
+  if(group.hidden) return;
+  for(const [index,clip] of clips.entries()) {
+    const button=document.createElement('button');
+    button.textContent=button.title=clip.name;
+    button.setAttribute('aria-pressed',index===model.clipIndex);
+    button.onclick=()=>{
+      if(index===model.clipIndex) return;
+      model.selectClip(index);
+      time=0;
+      for(const b of group.children) b.setAttribute('aria-pressed',b===button);
+      viewer.render(time);
+    };
+    group.append(button);
+  }
+}
 function loop(now) {
   if(viewer?.model) {
     if(playing && !wire) time+=Math.min(.1,(now-previous)/1000)*rate;
@@ -126,7 +147,7 @@ async function choose(row,l,write=true) {
   }
   $('#sheet').href='docs/views/'+row.id+'.webp';
   $('#animate').disabled=$('#photo').disabled=true;
-  $('#motion').hidden=!row.motion||!viewer||wire;
+  showMotion(null);
   $('#fallback').hidden=true;
   $('#loading').hidden=false;
   $('#loading').textContent='Loading model…';
@@ -137,9 +158,17 @@ async function choose(row,l,write=true) {
     if(!viewer) throw Error('WebGL 2 unavailable');
     const model=await loadModel(row,l,task.signal);
     if(task.signal.aborted){model.dispose();return;}
+    const prior=viewer.model;
+    if(same && prior?.info===row && prior.clips.length) {
+      const name=prior.clips[prior.clipIndex]?.name;
+      const index=model.clips[prior.clipIndex]?.name===name ? prior.clipIndex
+        : model.clips.findIndex(clip=>clip.name===name);
+      if(index>0) model.selectClip(index);
+    }
     model.mode(wire?'wire':'live');
     viewer.show(model);
     viewer.render(time);
+    showMotion(model);
     canvas.style.visibility='visible';
     $('#loading').hidden=true;
     $('#animate').disabled=!model.canSwim;
@@ -189,7 +218,7 @@ $('#wire').onclick=()=>{
   wire=!wire;
   viewer?.model?.mode(wire?'wire':'live');
   $('#wire').setAttribute('aria-pressed',wire);
-  $('#motion').hidden=wire||!selected?.motion;
+  $('#motion').hidden=wire||!$('#loading').hidden||!$('#fallback').hidden||!viewer?.model?.clips.length;
 };
 $('#full').onclick=()=>$('#full').setAttribute('aria-pressed',document.body.classList.toggle('wide'));
 $('#share').onclick=async()=>{
@@ -216,7 +245,8 @@ $('#info').onclick=()=>{
   $('#detailName').textContent=r.name;
   $('#credit').textContent=r.credit;
   $('#views').src=$('#sheet').href;
-  const stats=[['Model ID',r.id],['Motion',r.motion||'Static'],
+  const motion=viewer?.model?.info===r ? viewer.model.clips.map(c=>c.name).join(' · ') : r.motion;
+  const stats=[['Model ID',r.id],['Motion',motion||'Static'],
     ...r.levels.map((m,i)=>['L'+i,number(m.triangles)+' triangles · '+bytes(m.bytes)])];
   stats.push(['Texture memory · L'+level,bytes(r.levels[level].textureBytes)]);
   $('#metrics').replaceChildren(...stats.map(([name,value])=>{

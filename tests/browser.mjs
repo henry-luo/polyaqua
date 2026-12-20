@@ -23,6 +23,12 @@ await chrome(async(page,url)=>{
         if(css.backgroundColor!=='rgba(0, 0, 0, 0)' || css.backgroundImage!=='none')
           failures.push('Opaque overlay '+(el.id||el.className));
       }
+      const stage=rect('#stage');
+      for(const el of document.querySelectorAll('.controls button')) {
+        const r=el.getBoundingClientRect();
+        if(r.width && (r.left<stage.left || r.right>stage.right || r.bottom>stage.bottom))
+          failures.push('Clipped control '+(el.id||el.textContent));
+      }
       for(const selector of ['#title','.controls']) {
         const r=rect(selector);
         if(document.elementFromPoint(r.left+1,r.top+1)!==canvas)
@@ -32,27 +38,59 @@ await chrome(async(page,url)=>{
     });
     assert.deepEqual(issues,[]);
   }
+  async function checkClips(names,selected=0) {
+    const state=await page.evaluate(()=>({
+      hidden:document.querySelector('#motion').hidden,
+      picker:!document.querySelector('#clips').hidden,
+      clips:[...document.querySelectorAll('#clips button')].map(b=>[b.textContent,b.getAttribute('aria-pressed')])
+    }));
+    assert.deepEqual(state,{hidden:!names.length,picker:names.length>1,
+      clips:names.length>1?names.map((name,i)=>[name,String(i===selected)]):[]});
+  }
   await ready('aqua-sea/flame-angel',0);
+  await checkClips(['Swim','Glide']);
+  await page.click('#clips button:last-child');
+  await checkClips(['Swim','Glide'],1);
   await checkOverlays();
   assert.equal(await page.$$eval('.item',els=>els.length),650);
   await page.type('#query','Ambystoma mexicanum');
   assert.equal(await page.$$eval('.item',els=>els.length),1);
   await page.click('.item');
   await ready('aqua-life/axolotl',0);
+  await checkClips(['Crawl','Idle']);
   await page.click('#play');
+  await page.click('#clips button:last-child');
+  await checkClips(['Crawl','Idle'],1);
+  assert.equal(await page.$eval('#play',el=>el.title),'Play motion');
   for(const level of [2,1,0]) {
     await page.click('[data-level="'+level+'"]');
     await ready('aqua-life/axolotl',level);
+    await checkClips(['Crawl','Idle'],1);
   }
-  for (const b of ['#wire','#wire','#spin','#spin','[data-angle=quarter]','#home','#info','dialog button']) await page.click(b);
+  await page.click('#wire');
+  assert(await page.$eval('#motion',el=>el.hidden));
+  await page.click('#wire');
+  await checkClips(['Crawl','Idle'],1);
+  for (const b of ['#spin','#spin','[data-angle=quarter]','#home','#info','dialog button']) await page.click(b);
+  await page.setViewport({width:861,height:740});
+  await page.goto(url+'#aqua-life/bamboo-shrimp');
+  await ready('aqua-life/bamboo-shrimp',0);
+  await checkOverlays();
   await page.goto(url+'#aqua-life/dwarf-frog');
   await ready('aqua-life/dwarf-frog',0);
+  await checkClips(['Swim']);
   await page.click('#full');
   await checkOverlays();
   await page.click('#full');
   await page.setViewport({width:390,height:820,isMobile:true,hasTouch:true});
+  await page.goto(url+'#aqua-life/bamboo-shrimp');
+  await ready('aqua-life/bamboo-shrimp',0);
+  await page.tap('#clips button:last-child');
+  await checkClips(['Filter feeding · fan sweeps','Idle'],1);
+  await checkOverlays();
   await page.goto(url+'#aquaria/acropora&lod=2');
   await ready('aquaria/acropora',2);
+  await checkClips([]);
   await checkOverlays();
   for(const level of [0,1,2]) {
     await page.click('[data-level="'+level+'"]');
@@ -60,6 +98,7 @@ await chrome(async(page,url)=>{
   }
   await page.goto(url+'#aqua-sea/sea-turtle&lod=1');
   await ready('aqua-sea/sea-turtle',1);
+  await checkClips(['Swimming · flipper strokes and glides']);
   await page.click('#browse');
   await page.$eval('#query',q=>{q.value='';q.dispatchEvent(new Event('input'));});
   await page.select('#family','Marine mammals');
@@ -72,26 +111,59 @@ await chrome(async(page,url)=>{
   await page.goto(url+'tools/bake.html');
   const ids=await page.evaluate(async()=>{
     const lib=await import('/src/aqua.js');
-    const {read}=await import('/src/glb.js');
+    const {read,Binary}=await import('/src/glb.js');
+    // Verify embedded glTF clips independently of Aqua's procedural motors.
+    const b=new Binary();
+    const position=b.attribute(new Float32Array([0,0,0,1,0,0,0,1,0]),3,true);
+    b.doc.meshes=[{primitives:[{attributes:{POSITION:position}}]}];
+    b.doc.nodes=[{mesh:0,name:'subject'}];
+    b.doc.scenes[0].nodes=[0];
+    const input=b.attribute(new Float32Array([0,1]),1,true,0);
+    b.doc.animations=['Left','Right'].map((name,i)=>({name,
+      samplers:[{input,output:b.attribute(new Float32Array([0,0,0,i?1:-1,0,0]),3,false,0)}],
+      channels:[{sampler:0,target:{node:0,path:'translation'}}]}));
+    const fetchAsset=window.fetch;
+    window.fetch=async()=>new Response(b.bytes());
+    try {
+      const model=await lib.loadModel({levels:[{path:'animation-test.glb'}]});
+      if(model.clips.map(c=>c.name).join()!=='Left,Right') throw Error('Missing glTF clips');
+      for(const i of [0,1,0]) {
+        model.selectClip(i);
+        model.pose(.25);
+        if(model.object.children[0].position.x!==(i?.25:-.25)) throw Error('Wrong glTF clip pose');
+      }
+      model.dispose();
+    } finally {window.fetch=fetchAsset;}
     const rows=await lib.catalog();
     window.check=async(id,l,copy)=>{
       const model=await lib.loadModel(rows.find(r=>r.id===id),l);
       try {
         if(!model.canSwim) throw Error(id+' missing motor');
-        const bytes=await model.animated();
-        const {doc:d,data}=read(bytes.buffer);
-        if(d.animations?.length!==1 || d.meshes[0].primitives[0].targets.length!==12) throw Error(id+' animation');
-        const targets=d.meshes[0].primitives[0].targets.map(t=>{
-          const a=d.accessors[t.POSITION],v=d.bufferViews[a.bufferView];
-          return new Float32Array(data.buffer,data.byteOffset+v.byteOffset,v.byteLength/4);
-        });
-        if(!targets.some(t=>t.some((x,i)=>Math.abs(x-targets[0][i])>1e-7))) throw Error(id+' static animation');
-        if(copy) {
-          let text='';
-          for(let i=0;i<bytes.length;i+=8192) text+=String.fromCharCode(...bytes.subarray(i,i+8192));
-          return btoa(text);
+        let first;
+        const exports=[];
+        let motor;
+        model.object.traverse(n=>{if(n.isMesh) motor=n.material.uniforms.motor.value;});
+        for(const [index,clip] of model.clips.entries()) {
+          model.selectClip(index);
+          model.pose(.25);
+          if(motor[1]!==clip.effort || Math.abs(motor[0]-clip.speed*Math.PI/2)>1e-6) throw Error(id+' wrong live motion');
+          const bytes=await model.animated();
+          const {doc:d,data}=read(bytes.buffer);
+          if(d.animations?.length!==1 || d.animations[0].name!==clip.name || d.meshes[0].primitives[0].targets.length!==12) throw Error(id+' animation');
+          const targets=d.meshes[0].primitives[0].targets.map(t=>{
+            const a=d.accessors[t.POSITION],v=d.bufferViews[a.bufferView];
+            return new Float32Array(data.buffer,data.byteOffset+v.byteOffset,v.byteLength/4);
+          });
+          if(!targets.some(t=>t.some((x,i)=>Math.abs(x-targets[0][i])>1e-7))) throw Error(id+' static animation');
+          if(first && !targets.some((t,j)=>t.some((x,i)=>Math.abs(x-first[j][i])>1e-7))) throw Error(id+' identical animations');
+          first=targets;
+          if(copy) {
+            let text='';
+            for(let i=0;i<bytes.length;i+=8192) text+=String.fromCharCode(...bytes.subarray(i,i+8192));
+            exports.push(btoa(text));
+          }
         }
-        return true;
+        return {count:model.clips.length,exports};
       } finally {model.dispose();}
     };
     return rows.filter(r=>r.kind==='fish' && r.motion).map(r=>r.id);
@@ -102,11 +174,12 @@ await chrome(async(page,url)=>{
   for(const id of process.argv.includes('--all')?ids:focus) {
     for (const l of [0,1,2]) {
       const result=await page.evaluate((...args)=>window.check(...args),id,l,focus.includes(id));
-      if(result!==true) {
-        const report=await validateBytes(new Uint8Array(Buffer.from(result,'base64')));
+      for(const file of result.exports) {
+        const report=await validateBytes(new Uint8Array(Buffer.from(file,'base64')));
         assert.equal(report.issues.numErrors,0,id+' '+JSON.stringify(report.issues.messages.filter(m=>m.severity===0).slice(0,2)));
       }
-      if(++n%100===0) console.log('Checked',n,'animated exports');
+      n+=result.count;
+      if(n%100===0) console.log('Checked',n,'animated exports');
     }
   }
   assert.deepEqual(failures,[]);

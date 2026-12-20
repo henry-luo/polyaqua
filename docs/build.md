@@ -6,7 +6,8 @@ For local viewing, run `npm start` in the repository root with Node.js 22 or new
 
 - `npm test` checks IDs, credits, file lengths, SHA-256 digests, detailed triangle counts including GPU instances, texture sizes, shader dependencies and preview files.
 - `npm ci` installs development tools. Then `npm run test:all` also runs the Khronos glTF Validator on every GLB.
-- Set `CHROME` to your Chrome or Chromium executable if you use a different path from the macOS default. `npm run test:browser` exercises the desktop and phone interfaces and validates 24 animated downloads. `npm run test:browser -- --all` additionally checks for changing morph positions in every supported animal export.
+- Set `CHROME` to your Chrome or Chromium executable if you use a different path from the macOS default. `npm run test:browser` checks the toolbar on desktop, tablet and phone widths, exercises switching embedded glTF clips and validates 42 animated downloads. `npm run test:browser -- --all` additionally checks for changing morph positions in every supported animal export.
+- `node tools/motions.mjs` updates `alternateMotion` in the catalog. It compares vertex positions at three matching phases with normal and reduced effort. The toolbar offers Glide or Idle only when the second motion differs from the first and continues to animate at every level.
 - `node tools/preview.mjs` rewrites the model cards and comparison sheets. It renders two phases per level and checks pixel coverage. Pass space-separated Aqua IDs to update a subset. The ignored `preview.log` holds the visible and changed pixel counts.
 
 The first release rendered 650 entries at all three levels and checked 1,461 animated exports. The static GLBs passed validation with two types of warning. Some viewers generate tangents at load time and the validator cannot inspect all features of WebP images. The browser checks exercise the textured models. A pixel difference establishes that something moved. It cannot certify anatomical accuracy.
@@ -23,6 +24,7 @@ work=$(mktemp -d)
 python3 tools/extract.py "$AQUA_SOURCE" "$work"
 node tools/bake.mjs "$AQUA_SOURCE" "$work"
 node tools/pack.mjs "$AQUA_SOURCE" "$work"
+node tools/motions.mjs
 node tools/preview.mjs
 npm run test:all
 npm run test:browser -- --all

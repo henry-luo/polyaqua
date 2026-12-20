@@ -20,11 +20,21 @@ export async function catalog() {
   return response.json();
 }
 
+// tools/motions.mjs checks whether the motor responds to stride or stroke
+// effort at every level. Gliding uses 70% pace and half thrust.
+function motorClips(info,speed) {
+  const clips=[{name:info.motion,speed,effort:1}];
+  if(info.alternateMotion==='Idle') clips.push({name:'Idle',speed,effort:0});
+  if(info.alternateMotion==='Glide') clips.push({name:'Glide',speed:speed*.7,effort:.7*.5});
+  return clips;
+}
+
 export async function loadModel(info,level=0,signal) {
   const response=await fetch(address(info.levels[level]),{signal});
   if (!response.ok) throw Error('Could not download '+info.name);
   const buffer=await response.arrayBuffer();
-  const {scene:object,parser}=await new GLTFLoader().parseAsync(buffer,'');
+  const {scene:object,parser,animations}=await new GLTFLoader().parseAsync(buffer,'');
+  const mixer=animations.length?new T.AnimationMixer(object):null;
   const parts=[],textures=new Set(), speed=info.frequency || (info.family==='Marine mammals'?.64:info.motion==='Crawl'?.82:1.15);
   object.updateMatrixWorld();
   const box=new T.Box3().setFromObject(object), size=box.getSize(new T.Vector3());
@@ -36,6 +46,8 @@ export async function loadModel(info,level=0,signal) {
     parts.push({mesh,standard,config});
   });
   function dispose() {
+    mixer?.stopAllAction();
+    mixer?.uncacheRoot(object);
     for (const {mesh,standard,live} of parts) {
       mesh.geometry.dispose();
       standard.dispose();
@@ -88,12 +100,28 @@ export async function loadModel(info,level=0,signal) {
       mesh.material=part.live;
     }));
   } catch(e) {dispose(); throw e;}
+  const canSwim=!mixer && info.kind==='fish' && !!info.motion && parts.length===1 && !!parts[0].live;
+  const clips=mixer ? animations.map((clip,i)=>({name:clip.name || 'Animation '+(i+1)}))
+    : canSwim ? motorClips(info,speed) : info.motion ? [{name:info.motion}] : [];
+  let clipIndex=0;
+  function selectClip(index) {
+    if(!clips[index]) throw new RangeError('Unknown animation');
+    clipIndex=index;
+    if(mixer) {
+      mixer.stopAllAction();
+      mixer.clipAction(animations[index]).reset().play();
+    }
+  }
+  if(mixer) selectClip(0);
   function pose(seconds) {
+    if(mixer) mixer.setTime(seconds);
+    const clip=clips[clipIndex];
     for(const p of parts) {
       if(p.clock) p.clock.value=seconds;
       if(!p.live) continue;
       const u=p.live.uniforms;
-      u.motor.value[0]=seconds*speed*2*Math.PI;
+      u.motor.value[0]=seconds*(clip?.speed??speed)*2*Math.PI;
+      u.motor.value[1]=clip?.effort??1;
       if(u.seconds) u.seconds.value=seconds;
       if(u.phase) u.phase.value=seconds*Math.PI/12;
     }
@@ -104,39 +132,45 @@ export async function loadModel(info,level=0,signal) {
       p.standard.wireframe=kind==='wire';
     }
   }
-  const canSwim=info.kind==='fish' && !!info.motion && parts.length===1 && !!parts[0].live;
-  // Convert one motor cycle into a conventional, self-contained morph animation.
-  async function animated() {
+  function sampleCycle(phases) {
     if(!canSwim) throw Error('No animal motor');
+    const clip=clips[clipIndex];
     const {mesh,body,config}=parts[0];
     const attrs=mesh.geometry.attributes;
     const streams={};
     for(const key of ['position','normal','uv',...Object.keys(config.custom)])
       if(attrs[key]) streams[key]=attrs[key].array;
-    const phases=Array.from({length:12},(_,i)=>2*Math.PI*i/12);
     const scale=config.values.bodyInfo?.[1]||1;
-    const frames=await sample({streams,widths:config.custom,shader:{vertex:body},
-      phases,values:{...config.values,anchor:[0,0,0,scale]}});
+    return sample({streams,widths:config.custom,shader:{vertex:body},
+      phases,effort:clip.effort,values:{...config.values,anchor:[0,0,0,scale]}});
+  }
+  // Convert the selected cycle into a conventional, self-contained morph animation.
+  async function animated() {
+    const clip=clips[clipIndex];
+    const phases=Array.from({length:12},(_,i)=>2*Math.PI*i/12);
+    const frames=await sampleCycle(phases);
+    const {mesh}=parts[0],position=mesh.geometry.attributes.position.array;
     const b=new Binary(read(buffer)), d=b.doc, primitive=d.meshes[0].primitives[0];
     const inverse=mesh.quaternion.clone().invert(), p=new T.Vector3();
     primitive.targets=frames.map(frame=>{
-      const delta=new Float32Array(streams.position.length);
+      const delta=new Float32Array(position.length);
       for(let i=0;i<delta.length/3;i++) {
         p.fromArray(frame,4*i).applyQuaternion(inverse);
-        delta[3*i]=p.x-streams.position[3*i];
-        delta[3*i+1]=p.y-streams.position[3*i+1];
-        delta[3*i+2]=p.z-streams.position[3*i+2];
+        delta[3*i]=p.x-position[3*i];
+        delta[3*i+1]=p.y-position[3*i+1];
+        delta[3*i+2]=p.z-position[3*i+2];
       }
       return {POSITION:b.attribute(delta,3,true)};
     });
     const n=phases.length;
-    const times=Float32Array.from({length:n+1},(_,i)=>i/(n*speed));
+    const times=Float32Array.from({length:n+1},(_,i)=>i/(n*clip.speed));
     const weights=new Float32Array((n+1)*n);
     for(let i=0;i<=n;i++) weights[i*n+i%n]=1;
-    d.animations=[{name:info.motion,samplers:[{input:b.attribute(times,1,true,0),
+    d.animations=[{name:clip.name,samplers:[{input:b.attribute(times,1,true,0),
       output:b.attribute(weights,1,false,0),interpolation:'LINEAR'}],
       channels:[{sampler:0,target:{node:0,path:'weights'}}]}];
     return b.bytes();
   }
-  return {object,box,size,center,info,level,pose,mode,animated,canSwim,dispose};
+  return {object,box,size,center,info,level,pose,mode,animated,sampleCycle,canSwim,dispose,clips,selectClip,
+    get clipIndex(){return clipIndex;}};
 }

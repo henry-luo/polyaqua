@@ -48,7 +48,7 @@ option{background:#102834}
 .item strong{font-weight:570}
 .item i{color:#a4bbc3;font-size:12px;margin-top:4px;font-weight:400}
 .empty{padding:18px;color:var(--muted)}
-#stage{flex:1;min-width:0;min-height:0;position:relative;display:flex;flex-direction:column;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse 89% 98% at 46% 18%,#194b5a,#0d3142 50%,#061d2d 100%)}
+#stage{container-type:inline-size;flex:1;min-width:0;min-height:0;position:relative;display:flex;flex-direction:column;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse 89% 98% at 46% 18%,#194b5a,#0d3142 50%,#061d2d 100%)}
 #stage:before{content:"";position:absolute;inset:0;background:linear-gradient(117deg,transparent 17%,#81d2d606 25%,transparent 29%,#72dcf008 31%,transparent 48%);pointer-events:none}
 /* Only the buttons intercept input over the full-size orbit surface. */
 .top,.controls,footer{position:relative;z-index:1;pointer-events:none;text-shadow:0 1px 3px #00131f,0 0 8px #00131f66}
@@ -73,6 +73,9 @@ canvas:active{cursor:grabbing}
 .controls{margin-top:auto;justify-content:center;gap:12px;padding:10px 12px 25px}
 .controls .segmented:not([hidden])+.segmented{border-left:1px solid #c9f1ff42;padding-left:12px}
 .controls button[data-icon]{padding:7px 10px}
+#motion{min-width:0}
+#clips{display:flex;gap:1px;min-width:0;max-width:350px;overflow-x:auto;scrollbar-width:thin;pointer-events:auto}
+#motion button{flex:none}
 #play{color:var(--mint)}
 #rate{min-width:52px}
 footer{min-height:56px;gap:18px;padding:0 27px 0 16px;font-size:13px;color:#b8cdd4;font-variant-numeric:tabular-nums}
@@ -97,6 +100,11 @@ body.wide :is(aside,header,footer){display:none}
   #shade{position:fixed;inset:0;background:#0008;z-index:2}
   .filters{padding:10px 16px 14px}
   .search{margin-top:8px}
+}
+@container (max-width:700px){
+  .controls{flex-wrap:wrap;row-gap:5px}
+  #motion:has(#clips:not([hidden])){flex-basis:100%;justify-content:center}
+  .controls #motion:has(#clips:not([hidden]))+.segmented{padding-left:0;border-left:none}
 }
 @media(max-width:600px){
   header{padding:0 9px}

@@ -14,6 +14,7 @@
       "https://aquaria.pro/product/krevetka-amano"
     ],
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-life/amano.lod0.glb",
@@ -49,6 +50,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/auratus.lod0.glb",
@@ -88,6 +90,7 @@
       "https://riverparkaquatics.co.uk/leucistic-axolotl-ambystoma-mexicanum-b-grade/"
     ],
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-life/axolotl.lod0.glb",
@@ -123,6 +126,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/bala-shark.lod0.glb",
@@ -162,6 +166,7 @@
       "https://www.inaturalist.org/taxa/434597-Atyopsis-moluccensis"
     ],
     "motion": "Filter feeding · fan sweeps",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-life/bamboo-shrimp.lod0.glb",
@@ -200,6 +205,7 @@
       "https://commons.wikimedia.org/wiki/File:Apteronotus_albifrons_Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_10_04_2016_1.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/black-ghost.lod0.glb",
@@ -238,6 +244,7 @@
       "https://en.wikipedia.org/wiki/Tetra"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/black-neon.lod0.glb",
@@ -277,6 +284,7 @@
       "https://www.garnelaxia.at/Schwarzer-Phantomsalmler-Hyphessobrycon-megalopterus"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/black-phantom.lod0.glb",
@@ -315,6 +323,7 @@
       "https://herkuleszoo.se/fiskar/tetror/sorgmanteltetra-gymnocorymbus-ternetzi"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/black-skirt.lod0.glb",
@@ -353,6 +362,7 @@
       "https://rybyakwariowe.eu/ryba-akwariowa/bystrzyk-pereza-czerwonoplamy-hyphessobrycon-erythrostigma/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/bleeding-heart.lod0.glb",
@@ -392,6 +402,7 @@
       "https://aquainfo.nl/en/article/aphyocharax-anisitsi-bloodfin-tetra/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/bloodfin.lod0.glb",
@@ -431,6 +442,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/boesemani.lod0.glb",
@@ -469,6 +481,7 @@
       "https://commons.wikimedia.org/wiki/File:Mikrogeophagus_altispinosus4.JPG"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/bolivian-ram.lod0.glb",
@@ -507,6 +520,7 @@
       "https://horgasz.hu/pages/halak/halfajok/lantfarku-bolcsoszaju-hal/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/brichardi.lod0.glb",
@@ -546,6 +560,7 @@
       "https://www.inaturalist.org/taxa/1567644-Osteogaster-aenea"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/bronze-cory.lod0.glb",
@@ -581,6 +596,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/cardinal-minnow.lod0.glb",
@@ -619,6 +635,7 @@
       "https://www.practicalfishkeeping.co.uk/features/chilli-rasbora-care-guide-boraras-brigittae/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/chili-rasbora.lod0.glb",
@@ -654,6 +671,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/clouded-archer.lod0.glb",
@@ -692,6 +710,7 @@
       "https://www.killiclubdefrance.org/killi-fiches/562-pseudepiplatys-annulatus.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/clown-killifish.lod0.glb",
@@ -731,6 +750,7 @@
     ],
     "frequency": 3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/common-goldfish.lod0.glb",
@@ -770,6 +790,7 @@
       "https://www.inaturalist.org/taxa/132342-Amatitlania-nigrofasciata"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/convict.lod0.glb",
@@ -809,6 +830,7 @@
       "https://shrimpybusiness.com/products/coral-red-pencilfish"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/coral-pencilfish.lod0.glb",
@@ -847,6 +869,7 @@
       "https://blog.tetra.net/ru/ru/psevdotrofeus-demasoni-neuzhivchivyj-polosatik"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/demasoni.lod0.glb",
@@ -885,6 +908,7 @@
       "https://www.aqua-planet.at/rotstrichbarbe-sahyadria-denisonii.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/denison.lod0.glb",
@@ -924,6 +948,7 @@
       "https://tropical-fish-pictures.blogspot.com/2011/03/tropical-fish-pictures-diamond-tetra.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/diamond-tetra.lod0.glb",
@@ -959,6 +984,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/duboisi.lod0.glb",
@@ -1034,6 +1060,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/dwarf-rasbora.lod0.glb",
@@ -1072,6 +1099,7 @@
       "https://virtual-aquarium.com/fishes/ember-tetra"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/ember-tetra.lod0.glb",
@@ -1111,6 +1139,7 @@
       "https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_fish_species"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/emerald-cory.lod0.glb",
@@ -1149,6 +1178,7 @@
       "https://cuboidstore.com/products/emperor-tetra"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/emperor-tetra.lod0.glb",
@@ -1188,6 +1218,7 @@
       "https://www.inaturalist.org/taxa/326758-Poecilia-wingei"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/endler.lod0.glb",
@@ -1226,6 +1257,7 @@
       "https://aquariumtidings.com/firemouth-cichlid-care/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/firemouth.lod0.glb",
@@ -1261,6 +1293,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/five-banded-barb.lod0.glb",
@@ -1296,6 +1329,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/flame-tetra.lod0.glb",
@@ -1334,6 +1368,7 @@
       "https://fanfishka.ru/akvariumnye-stati/akvariumnye_rybki/1631-popondetta-furkata.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/forktail.lod0.glb",
@@ -1372,6 +1407,7 @@
       "https://theevolvedfish.com/products/cyphotilapia-frontosa-burundi"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/frontosa.lod0.glb",
@@ -1410,6 +1446,7 @@
       "https://acquariofiliaconsapevole.it/pesci_fundulopanchax_gardneri"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/gardneri.lod0.glb",
@@ -1445,6 +1482,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/glass-bloodfin.lod0.glb",
@@ -1480,6 +1518,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/glowlight-danio.lod0.glb",
@@ -1515,6 +1554,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/golden-julie.lod0.glb",
@@ -1550,6 +1590,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/golden-wonder.lod0.glb",
@@ -1588,6 +1629,7 @@
       "https://www.fischlexikon.eu/fischlexikon/fische-suchen.php?fisch_id=0000002090"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/green-kubotai.lod0.glb",
@@ -1627,6 +1669,7 @@
       "https://roslinyakwariowe.pl/opisy/ryby-krewetki-akwarium/5061-neon-zielony-paracheirodon-simulans.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/green-neon.lod0.glb",
@@ -1666,6 +1709,7 @@
       "https://www.inaturalist.org/taxa/556067-Andinoacara-rivulatus"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/green-terror.lod0.glb",
@@ -1705,6 +1749,7 @@
       "https://aquainfo.nl/en/article/trigonostigma-heteromorpha-harlequin-rasbora/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/harlequin-rasbora.lod0.glb",
@@ -1744,6 +1789,7 @@
       "https://www.akwareks.pl/przylga-siatkowana-sewellia-lineolata-p-736.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/hillstream.lod0.glb",
@@ -1782,6 +1828,7 @@
       "https://aquastatus.ru/viewtopic.php?t=9406"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/honey-gourami.lod0.glb",
@@ -1821,6 +1868,7 @@
       "https://www.predatoryfins.com/products/jack-dempsey-cichlid-rocio-octofasciata"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/jack-dempsey.lod0.glb",
@@ -1860,6 +1908,7 @@
       "https://www.fischlexikon.eu/fischlexikon/fische-suchen.php?fisch_id=0000000377"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/jewel-cichlid.lod0.glb",
@@ -1899,6 +1948,7 @@
       "https://en.wikipedia.org/wiki/Kissing_gourami"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/kissing.lod0.glb",
@@ -1937,6 +1987,7 @@
       "https://commons.wikimedia.org/wiki/File%3APelvicachromis_pulcher_%28female%29_02.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/kribensis.lod0.glb",
@@ -1975,6 +2026,7 @@
       "https://acquariofiliaconsapevole.it/pesci_pangio_semicincta"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/kuhli.lod0.glb",
@@ -2013,6 +2065,7 @@
       "https://realaquatics.co.uk/blogs/news/fish-profiles-lemon-tetra"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/lemon-tetra.lod0.glb",
@@ -2091,6 +2144,7 @@
     ],
     "frequency": 3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/neon-tetra.lod0.glb",
@@ -2129,6 +2183,7 @@
       "https://acquariofiliaconsapevole.it/pesci_pethia_padamya"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/odessa.lod0.glb",
@@ -2167,6 +2222,7 @@
       "https://blog.tetra.net/de-de/panda-panzerwels/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/panda-cory.lod0.glb",
@@ -2205,6 +2261,7 @@
       "https://commons.wikimedia.org/wiki/File:Macropodus_opercularis_-_side_(aka"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/paradise.lod0.glb",
@@ -2243,6 +2300,7 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/105328776/original.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/peacock-gudgeon.lod0.glb",
@@ -2281,6 +2339,7 @@
       "https://fishkeepingfans.com/celestial-pearl-danio/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/pearl-danio.lod0.glb",
@@ -2319,6 +2378,7 @@
       "https://acquariofiliaconsapevole.it/pesci_nannostomus_beckfordi"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/pencilfish.lod0.glb",
@@ -2358,6 +2418,7 @@
       "https://en.wikipedia.org/wiki/Corydoras_paleatus"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/peppered-cory.lod0.glb",
@@ -2397,6 +2458,7 @@
       "https://wildboarfishroom.myshopify.com/products/pictus-catfish-pimelodus-pictus-wild"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/pictus.lod0.glb",
@@ -2436,6 +2498,7 @@
       "https://aquasimple.co/species/southern-platyfish"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/platy.lod0.glb",
@@ -2472,6 +2535,7 @@
       "https://aquariumfish.com/products/pom-pom-crab-freshwater"
     ],
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-life/pom-pom-crab.lod0.glb",
@@ -2510,6 +2574,7 @@
       "https://acquariofiliaconsapevole.it/pesci_pristella_maxillaris"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/pristella.lod0.glb",
@@ -2549,6 +2614,7 @@
       "https://tropicaledu.com/the-pygmy-cory-corydoras-pygmaeus-fish-for-a-small-aquarium/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/pygmy-cory.lod0.glb",
@@ -2588,6 +2654,7 @@
       "https://thefishfarm.com.au/products/rainbow-shark"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/rainbow-shark.lod0.glb",
@@ -2627,6 +2694,7 @@
       "https://acquariofiliaconsapevole.it/pesci_platydoras_armatulus"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/raphael.lod0.glb",
@@ -2666,6 +2734,7 @@
       "https://tropicflow.com/products/red-cherry-neocaridina-freshwater-shrimp"
     ],
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-life/red-cherry-shrimp.lod0.glb",
@@ -2705,6 +2774,7 @@
       "https://commons.wikimedia.org/wiki/File%3ARode_amerikaanse_rivierkreeft%2C_Red_Swamp_Crayfish%2C_Procambarus_clarkii_05.jpg"
     ],
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-life/red-crayfish.lod0.glb",
@@ -2744,6 +2814,7 @@
       "https://q-be.ocnk.net/product/1428"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/red-phantom.lod0.glb",
@@ -2782,6 +2853,7 @@
       "https://commons.wikimedia.org/wiki/File:Melanotaeniidae_-_Glossolepis_incisus.JPG"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/red-rainbow.lod0.glb",
@@ -2820,6 +2892,7 @@
       "https://en.wikipedia.org/wiki/Red-tailed_black_shark"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/red-tail-shark.lod0.glb",
@@ -2855,6 +2928,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/redeye-tetra.lod0.glb",
@@ -2893,6 +2967,7 @@
       "https://www.aquablog.fr/pethia-conchonius/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/rosy-barb.lod0.glb",
@@ -2932,6 +3007,7 @@
       "https://riverparkaquatics.co.uk/black-ruby-barb-pethia-nigrofasciata-3-5-4cm/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/ruby-barb.lod0.glb",
@@ -2970,6 +3046,7 @@
       "https://aquaristik-profi.com/fische/arten/salmler/hemigrammus-bleheri"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/rummy-nose.lod0.glb",
@@ -3009,6 +3086,7 @@
       "https://www.wildfishtanks.com/product/SailfinMolly/85"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/sailfin-molly.lod0.glb",
@@ -3047,6 +3125,7 @@
       "https://tropicaltreasureswyo.com/products/scarlet-badis-dario-dario-for-sale"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/scarlet-badis.lod0.glb",
@@ -3085,6 +3164,7 @@
       "https://waterandgarden.hu/termek/ollofarku-razbora-rasbora-trilineata/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/scissortail.lod0.glb",
@@ -3124,6 +3204,7 @@
       "https://www.thetropicalfishcompany.co.nz/products/serpae-tetra"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/serpae.lod0.glb",
@@ -3163,6 +3244,7 @@
       "https://www.inaturalist.org/taxa/516340-Heros-efasciatus"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/severum.lod0.glb",
@@ -3202,6 +3284,7 @@
       "https://yourlocalfishstore.com/products/siamese-algae-eater-crossocheilus-oblongus"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/siamese-algae.lod0.glb",
@@ -3241,6 +3324,7 @@
       "https://aquainfo.nl/en/article/metynnis-hypsauchen-silver-dollar/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/silver-dollar.lod0.glb",
@@ -3280,6 +3364,7 @@
       "https://viceaquatics.lk/s/gallery/vice-aquatics/tetras/p3f/product/-Oef4R_t3DkNFpyH_5yV"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/silvertip.lod0.glb",
@@ -3315,6 +3400,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/spanner-barb.lod0.glb",
@@ -3354,6 +3440,7 @@
       "https://en.wikipedia.org/wiki/Pygmy_gourami"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/sparkling.lod0.glb",
@@ -3392,6 +3479,7 @@
       "https://shrimpybusiness.com/products/threadfin-rainbow"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/threadfin.lod0.glb",
@@ -3431,6 +3519,7 @@
       "https://aquainfo.nl/en/article/trichopodus-trichopterus-three-spot-gourami/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/three-spot.lod0.glb",
@@ -3466,6 +3555,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/tinfoil-barb.lod0.glb",
@@ -3544,6 +3634,7 @@
       "https://simplyfish.store/products/upside-down-catfish"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/upside-down.lod0.glb",
@@ -3618,6 +3709,7 @@
       "https://aquadiction.world/species-spotlight/zebra-plecostomus-l046/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-life/zebra-pleco.lod0.glb",
@@ -4751,6 +4843,7 @@
       "https://oceanreefsmarine.com.au/products/achilles-tang"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/achilles.lod0.glb",
@@ -4790,6 +4883,7 @@
       "https://commons.wikimedia.org/wiki/File%3AAmerican_lobster%2C_Homarus_americanus_in_Newfoundland%2C_Canada_%2820563012093%29.jpg"
     ],
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-sea/american-lobster.lod0.glb",
@@ -4829,6 +4923,7 @@
       "https://littleshopofcoral.ca/collections/shrimp"
     ],
     "motion": "Abdominal sway and walking",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-sea/anemone-shrimp.lod0.glb",
@@ -4867,6 +4962,7 @@
       "https://www.oceanlight.com/spotlight.php?img=11798"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/anthias.lod0.glb",
@@ -4905,6 +5001,7 @@
       "https://fishesofaustralia.net.au/home/species/2375"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/auriga.lod0.glb",
@@ -4940,6 +5037,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/azure-damsel.lod0.glb",
@@ -5017,6 +5115,7 @@
       "https://fish-square.com/shop/live-stock/fishs/cardinal/banggai-cardinal-fish-pterapogon-kauderni/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/banggai.lod0.glb",
@@ -5095,6 +5194,7 @@
       "https://reefguide.org/hawaii/barredmorayeel.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/barred-moray.lod0.glb",
@@ -5133,6 +5233,7 @@
       "https://savethewhales.org/wp-content/uploads/2025/01/Beluga-Whale.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/beluga.lod0.glb",
@@ -5172,6 +5273,7 @@
       "https://www.aquariumgallery.com.au/products/blenny-bicolour"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/bicolor-blenny.lod0.glb",
@@ -5249,6 +5351,7 @@
       "https://commons.wikimedia.org/wiki/File:Carcharhinus_melanopterus_mirihi.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/blacktip.lod0.glb",
@@ -5365,6 +5468,7 @@
       "https://www.seaquarium.fr/app/uploads/2024/06/shutterstock_756120799-2048x1365.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/blue-shark.lod0.glb",
@@ -5403,6 +5507,7 @@
       "https://www.oceanlight.com/spotlight.php?img=27308"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/blue-whale.lod0.glb",
@@ -5438,6 +5543,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/bluecheek.lod0.glb",
@@ -5473,6 +5579,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/blueface-angel.lod0.glb",
@@ -5511,6 +5618,7 @@
       "https://www.marlin.ac.uk/species/detail/1674"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/bottlenose.lod0.glb",
@@ -5588,6 +5696,7 @@
       "https://reefguide.org/carib/pixhtml/chainmoray5.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/chain-moray.lod0.glb",
@@ -5627,6 +5736,7 @@
       "https://www.aquarium.co.za/animals/clarkes-clownfish"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/clarkii.lod0.glb",
@@ -5666,6 +5776,7 @@
       "https://seahorsesavvy.com/products/skunk-cleaner-shrimp"
     ],
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-sea/cleaner-shrimp.lod0.glb",
@@ -5705,6 +5816,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/clown-trigger.lod0.glb",
@@ -5780,6 +5892,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/convict-tang.lod0.glb",
@@ -5819,6 +5932,7 @@
       "https://en.wikipedia.org/wiki/Copperband_butterflyfish"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/copperband-butterflyfish.lod0.glb",
@@ -5858,6 +5972,7 @@
       "https://www.asap-aquarium.com/blogs/news/107272391-friday-fish-facts-the-coral-beauty"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/coral-beauty.lod0.glb",
@@ -5897,6 +6012,7 @@
       "https://korallifarmi.fi/products/stenopus-hispidus"
     ],
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-sea/coral-shrimp.lod0.glb",
@@ -6012,6 +6128,7 @@
       "https://aquariumartsonline.com/products/diamond-goby-valenciennea-puellaris"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/diamond-goby.lod0.glb",
@@ -6047,6 +6164,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/domino-damsel.lod0.glb",
@@ -6085,6 +6203,7 @@
       "https://fishesofaustralia.net.au/home/species/4926"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/dragon-moray.lod0.glb",
@@ -6125,6 +6244,7 @@
       "https://cdn-imgix.headout.com/media/images/3fbb4342-94ec-4be2-aa27-805d4d577821-1755691045363-304557.jpg?auto=compress%2Cformat&crop=faces&fit=crop&q=90"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/dugong.lod0.glb",
@@ -6283,6 +6403,7 @@
     ],
     "polar": 0.87,
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-sea/emerald-crab.lod0.glb",
@@ -6322,6 +6443,7 @@
       "https://xray-mag.com/sites/default/files/public/2020-12/INMERSION_INEDULIBLE_CUEVA%20D%20E%20LAS%20MORENAS_02.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/fangtooth.lod0.glb",
@@ -6360,6 +6482,7 @@
       "https://fishesofaustralia.net.au/Images/Image/GymnothoraxFimbriatusBernardDupont3.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/fimbriated.lod0.glb",
@@ -6399,6 +6522,7 @@
       "https://coralsanonymous.com/products/blood-red-fire-shrimp"
     ],
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-sea/fire-shrimp.lod0.glb",
@@ -6477,6 +6601,7 @@
       "https://www.aquaryus.com/poissons-aquarium/nemateleotris-magnifica.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/firefish.lod0.glb",
@@ -6515,6 +6640,7 @@
       "https://gb.readly.com/magazines/practical-fishkeeping/2021-05-18/609e869f13bfc10001e11bbb"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/flame-angel.lod0.glb",
@@ -6554,6 +6680,7 @@
       "https://www.aquariumbiarritz.com/en/flame-hawkfish/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/flame-hawk.lod0.glb",
@@ -6669,6 +6796,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/foureye.lod0.glb",
@@ -6707,6 +6835,7 @@
       "https://commons.wikimedia.org/wiki/File:Siganus_vulpinus_1_edit.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/foxface.lod0.glb",
@@ -6746,6 +6875,7 @@
       "https://www.thereefexperience.com/products/french-angel-pomacanthus-paru"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/french-angel.lod0.glb",
@@ -6784,6 +6914,7 @@
       "https://commons.wikimedia.org/wiki/File%3AMorena_pimienta_%28Gymnothorax_griseus%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-19%2C_DD_54.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/geometric.lod0.glb",
@@ -6861,6 +6992,7 @@
       "https://reefguide.org/hawaii/pixhtml/giantmoray2.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/giant-moray.lod0.glb",
@@ -6899,6 +7031,7 @@
       "https://reefguide.org/pixhtml/dwarfmoray1.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/golden-dwarf.lod0.glb",
@@ -6937,6 +7070,7 @@
       "https://reefguide.org/carib/pixhtml/goldentailmoray12.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/goldentail.lod0.glb",
@@ -7015,6 +7149,7 @@
       "https://www.wired.com/story/dun-dun-duun-duuun-the-great-white-shark-genome-is-here/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/great-white.lod0.glb",
@@ -7053,6 +7188,7 @@
       "https://flowergarden.noaa.gov/image_library/fish/greenmoray3gps.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/green-moray.lod0.glb",
@@ -7130,6 +7266,7 @@
       "https://www.picture-worl.org/_media/img/large/20150405-aiguille-prony-255.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/greyface.lod0.glb",
@@ -7169,6 +7306,7 @@
       "https://doris.ffessm.fr/Especes/Sphyrna-mokarran-Grand-requin-marteau-3902"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/hammerhead.lod0.glb",
@@ -7209,6 +7347,7 @@
       "https://upload.wikimedia.org/wikipedia/commons/4/4e/Aquarium_Finisterrae_-_Foca_comun_-_Phoca_vitulina_-_10.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/harbor-seal.lod0.glb",
@@ -7244,6 +7383,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/harlequin-tusk.lod0.glb",
@@ -7284,6 +7424,7 @@
     ],
     "polar": 1.12,
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-sea/hermit-crab.lod0.glb",
@@ -7322,6 +7463,7 @@
       "https://www.oceanlight.com/spotlight.php?img=12920"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/honeycomb.lod0.glb",
@@ -7360,6 +7502,7 @@
       "https://bobo.grid.id/read/08679031/paus-bungkuk-hewan-yang-memiliki-sirip-terpanjang-di-dunia"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/humpback.lod0.glb",
@@ -7395,6 +7538,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/klein-butterfly.lod0.glb",
@@ -7430,6 +7574,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/kole-tang.lod0.glb",
@@ -7507,6 +7652,7 @@
       "https://www.thepetstep.com/lawnmower-blenny.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/lawnmower.lod0.glb",
@@ -7546,6 +7692,7 @@
       "https://aquarium-pro.com/species/lemon-peel"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/lemonpeel.lod0.glb",
@@ -7701,6 +7848,7 @@
       "https://www.thatpetplace.com/Oxycirrhites-typus-longnose-hawkfish-245073"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/longnose-hawk.lod0.glb",
@@ -7736,6 +7884,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/majestic-angel.lod0.glb",
@@ -7776,6 +7925,7 @@
       "https://npr-brightspot.s3.amazonaws.com/f7/b1/0537e3ef480db78571fe0e39baff/manatee-and-sea-grass.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/manatee.lod0.glb",
@@ -7853,6 +8003,7 @@
       "https://www.violetaquarium.com/products/gold-bar-maroon-clownfish-bali-grade-a-wild-caught-size-xxl-show-5-and-above"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/maroon-clown.lod0.glb",
@@ -7932,6 +8083,7 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/60018095/original.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/mediterranean.lod0.glb",
@@ -7971,6 +8123,7 @@
       "https://www.seaboxaquarium.it/shop/labridi/1919-halichoeres-melanurus.html"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/melanurus.lod0.glb",
@@ -8010,6 +8163,7 @@
       "https://aquariumreefers.com/product/midas-blenny/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/midas-blenny.lod0.glb",
@@ -8087,6 +8241,7 @@
       "https://www.arcticwwf.org/the-circle/stories/the-future-of-greenlands-narwhals/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/narwhal.lod0.glb",
@@ -8126,6 +8281,7 @@
       "https://www.violetaquarium.com/products/naso-tang-size-l-5-to-6"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/naso-tang.lod0.glb",
@@ -8205,6 +8361,7 @@
       "https://aquariumprime.com/products/elacatinus-oceanops-l"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/neon-goby.lod0.glb",
@@ -8321,6 +8478,7 @@
       "https://www.nationalgeographic.com/animals/article/killer-whales-orcas-eat-great-white-sharks"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/orca.lod0.glb",
@@ -8359,6 +8517,7 @@
       "https://a-z-animals.com/animals/orchid-dottyback/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/orchid.lod0.glb",
@@ -8397,6 +8556,7 @@
       "https://reefloungecoral.com/products/pajama-cardinal"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/pajama.lod0.glb",
@@ -8435,6 +8595,7 @@
       "https://commons.wikimedia.org/wiki/File:Reef_trigger_fish._%2811111536093%29.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/picasso-trigger.lod0.glb",
@@ -8510,6 +8671,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/pink-skunk.lod0.glb",
@@ -8587,6 +8749,7 @@
       "https://commons.wikimedia.org/wiki/File:Acanthurus_leucosternon_-_5310.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/powder-blue.lod0.glb",
@@ -8622,6 +8785,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/powder-brown.lod0.glb",
@@ -8661,6 +8825,7 @@
       "https://en.wikipedia.org/wiki/List_of_marine_aquarium_fish_species"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/purple-firefish.lod0.glb",
@@ -8700,6 +8865,7 @@
       "https://reef-licious.com/purple-tang/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/purple-tang.lod0.glb",
@@ -8738,6 +8904,7 @@
       "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=834&genusname=Chaetodon&speciesname=lunula"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/raccoon.lod0.glb",
@@ -8857,6 +9024,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/regal-angel.lod0.glb",
@@ -8896,6 +9064,7 @@
       "https://w.underwaterkwaj.com/bali/fish/eel/Rhinomuraena-quaesita-251104-1837.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/ribbon-eel.lod0.glb",
@@ -8931,6 +9100,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/rock-beauty.lod0.glb",
@@ -8966,6 +9136,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/saddle-butterfly.lod0.glb",
@@ -9001,6 +9172,7 @@
     "credit": "Aqua · Henry Luo · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/saddle-clown.lod0.glb",
@@ -9040,6 +9212,7 @@
       "https://commons.wikimedia.org/wiki/File%3AZebrasoma_veliferum_Prague_2011_1.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/sailfin-tang.lod0.glb",
@@ -9080,6 +9253,7 @@
       "https://www.scientificlib.com/en/Biology/Animalia/Chordata/Mammalia/images/ZalophusCalifornianus1.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/sea-lion.lod0.glb",
@@ -9159,6 +9333,7 @@
       "https://aquarium.co.jp/seaotter/assets/images/sections/ecology/web/photo16b.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/sea-otter.lod0.glb",
@@ -9314,6 +9489,7 @@
       "https://redseacreatures.com/taxon/fishes/bony-fishes/wrasse/sixline-wrasse"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/six-line.lod0.glb",
@@ -9392,6 +9568,7 @@
       "https://www.picture-worl.org/_media/img/xlarge/20220325-ouemo-echidna-nebulosa-ad.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/snowflake.lod0.glb",
@@ -9431,6 +9608,7 @@
       "https://www.dmitrykokh.com/blog/mauritius-island-the-sea-of-giants"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/sperm-whale.lod0.glb",
@@ -9510,6 +9688,7 @@
       "https://images.reeflifesurvey.com/1/species_e0_636ae0b3e7a69.w1000.h666.jpg"
     ],
     "motion": "Crawl",
+    "alternateMotion": "Idle",
     "levels": [
       {
         "path": "models/aqua-sea/spiny-lobster.lod0.glb",
@@ -9548,6 +9727,7 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/254186147/large.jpeg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/spotted-moray.lod0.glb",
@@ -9625,6 +9805,7 @@
       "https://reefapp.net/en/lex/details/dascyllus-aruanus"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/three-bar-damsel.lod0.glb",
@@ -9663,6 +9844,7 @@
       "https://www.oceanlight.com/spotlight.php?img=31887"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/tiger-shark.lod0.glb",
@@ -9740,6 +9922,7 @@
       "https://petstore.ae/products/amphiprion-frenatus-red-tomato-clown"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/tomato-clown.lod0.glb",
@@ -9818,6 +10001,7 @@
       "https://commons.wikimedia.org/wiki/File%3AMorena_ondulada_%28Gymnothorax_undulatus%29%2C_islas_Ad_Dimaniyat%2C_Om%C3%A1n%2C_2024-08-16%2C_DD_08.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/undulated.lod0.glb",
@@ -9858,6 +10042,7 @@
       "https://coralscoral.com/products/colored-watchman-goby-aquacultured"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/watchman.lod0.glb",
@@ -9935,6 +10120,7 @@
       "https://media.fisheries.noaa.gov/dam-migration/whale_shark.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/whale-shark.lod0.glb",
@@ -9973,6 +10159,7 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/601643112/original.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/whitemouth.lod0.glb",
@@ -10127,6 +10314,7 @@
       "https://reefbay.com/fish/yellow-chrysus-wrasse"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/yellow-wrasse.lod0.glb",
@@ -10165,6 +10353,7 @@
       "https://fishesofaustralia.net.au/Images/Image/gymnothoraxflavimarginatusbernarddupont2.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/yellowmargin.lod0.glb",
@@ -10203,6 +10392,7 @@
       "https://seadwelling.com/products/fdaye550aa"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/yellowtail-damsel.lod0.glb",
@@ -10241,6 +10431,7 @@
       "https://www.ryanphotographic.com/images/JPEGS/Gymnomuraena%20zebra%20Zebra%20moray%2C%20Puerto%20Galera%2C%20Philippines%20IMG_5024.jpg"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/zebra-moray.lod0.glb",
@@ -10279,6 +10470,7 @@
       "https://baliwildlife.com/encyclopedia/marine-life/sharks/zebra-shark-stegostoma-tigrinum/"
     ],
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/aqua-sea/zebra-shark.lod0.glb",
@@ -13133,6 +13325,7 @@
     "credit": "Kelp · mrdoob · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/kelp-fish/blacksmith.lod0.glb",
@@ -13167,6 +13360,7 @@
     "credit": "Kelp · mrdoob · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/kelp-fish/garibaldi.lod0.glb",
@@ -13201,6 +13395,7 @@
     "credit": "Kelp · mrdoob · MIT",
     "sourceTextureBytes": 0,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/kelp-fish/senorita.lod0.glb",
@@ -13237,6 +13432,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/abeny.lod0.glb",
@@ -13273,6 +13469,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/aigo.lod0.glb",
@@ -13309,6 +13506,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/aji.lod0.glb",
@@ -13346,6 +13544,7 @@
     "flat": true,
     "frequency": 0.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/akaei.lod0.glb",
@@ -13382,6 +13581,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/akahata.lod0.glb",
@@ -13418,6 +13618,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/akahire.lod0.glb",
@@ -13454,6 +13655,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/akanehanagoi.lod0.glb",
@@ -13490,6 +13692,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/amadai.lod0.glb",
@@ -13526,6 +13729,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/amago.lod0.glb",
@@ -13562,6 +13766,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/angelfish.lod0.glb",
@@ -13598,6 +13803,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/apisto.lod0.glb",
@@ -13634,6 +13840,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/asianarowana.lod0.glb",
@@ -13670,6 +13877,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/azumanishiki.lod0.glb",
@@ -13706,6 +13914,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/baratanago.lod0.glb",
@@ -13742,6 +13951,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/betta.lod0.glb",
@@ -13778,6 +13988,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/blackmolly.lod0.glb",
@@ -13814,6 +14025,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/bluegill.lod0.glb",
@@ -13850,6 +14062,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/bora.lod0.glb",
@@ -13886,6 +14099,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/bristlenose.lod0.glb",
@@ -13922,6 +14136,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/budai.lod0.glb",
@@ -13958,6 +14173,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/buri.lod0.glb",
@@ -13994,6 +14210,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/cardinal.lod0.glb",
@@ -14030,6 +14247,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/cherrybarb.lod0.glb",
@@ -14066,6 +14284,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/chibidai.lod0.glb",
@@ -14102,6 +14321,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/chinanago.lod0.glb",
@@ -14138,6 +14358,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/clownloach.lod0.glb",
@@ -14174,6 +14395,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/comet.lod0.glb",
@@ -14210,6 +14432,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/congotetra.lod0.glb",
@@ -14246,6 +14469,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/debasuzume.lod0.glb",
@@ -14282,6 +14506,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/demekin.lod0.glb",
@@ -14318,6 +14543,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/discus_blue.lod0.glb",
@@ -14354,6 +14580,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/discus_pigeon.lod0.glb",
@@ -14390,6 +14617,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/discus_red.lod0.glb",
@@ -14426,6 +14654,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/discus_turq.lod0.glb",
@@ -14462,6 +14691,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/donko.lod0.glb",
@@ -14498,6 +14728,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/dwarfgourami.lod0.glb",
@@ -14534,6 +14765,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/electricyellow.lod0.glb",
@@ -14570,6 +14802,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/espei.lod0.glb",
@@ -14606,6 +14839,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/fueyakko.lod0.glb",
@@ -14642,6 +14876,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/gamingchinanago.lod0.glb",
@@ -14678,6 +14913,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/gar.lod0.glb",
@@ -14714,6 +14950,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/garra.lod0.glb",
@@ -14750,6 +14987,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/germanram.lod0.glb",
@@ -14786,6 +15024,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/glasscat.lod0.glb",
@@ -14822,6 +15061,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/glowlight.lod0.glb",
@@ -14858,6 +15098,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/gonzui.lod0.glb",
@@ -14894,6 +15135,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/guppy.lod0.glb",
@@ -14930,6 +15172,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/hakofugu.lod0.glb",
@@ -14966,6 +15209,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/harisenbon.lod0.glb",
@@ -15002,6 +15246,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/hatahata.lod0.glb",
@@ -15038,6 +15283,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/hatatate.lod0.glb",
@@ -15074,6 +15320,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/hatchet.lod0.glb",
@@ -15110,6 +15357,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/herabuna.lod0.glb",
@@ -15146,6 +15394,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/hiramasa.lod0.glb",
@@ -15183,6 +15432,7 @@
     "flat": true,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/hirame.lod0.glb",
@@ -15219,6 +15469,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/hokke.lod0.glb",
@@ -15255,6 +15506,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/honsomewake.lod0.glb",
@@ -15291,6 +15543,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/houbou.lod0.glb",
@@ -15327,6 +15580,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/ikanago.lod0.glb",
@@ -15363,6 +15617,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/isaki.lod0.glb",
@@ -15399,6 +15654,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/isaki_young.lod0.glb",
@@ -15435,6 +15691,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/ishigakidai.lod0.glb",
@@ -15471,6 +15728,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/itou.lod0.glb",
@@ -15507,6 +15765,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/itoyori.lod0.glb",
@@ -15543,6 +15802,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/iwana.lod0.glb",
@@ -15579,6 +15839,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kagokakidai.lod0.glb",
@@ -15615,6 +15876,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kakurekumanomi.lod0.glb",
@@ -15651,6 +15913,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kamasu.lod0.glb",
@@ -15687,6 +15950,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kamatsuka.lod0.glb",
@@ -15726,6 +15990,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kamuruchi.lod0.glb",
@@ -15762,6 +16027,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kanpachi.lod0.glb",
@@ -15798,6 +16064,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kasago.lod0.glb",
@@ -15834,6 +16101,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/katakuchi.lod0.glb",
@@ -15870,6 +16138,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kawamutsu.lod0.glb",
@@ -15906,6 +16175,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kihada.lod0.glb",
@@ -15942,6 +16212,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kiirohagi.lod0.glb",
@@ -15978,6 +16249,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kinki.lod0.glb",
@@ -16014,6 +16286,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kinmedai.lod0.glb",
@@ -16050,6 +16323,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kobudai.lod0.glb",
@@ -16086,6 +16360,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/koi_kohaku.lod0.glb",
@@ -16122,6 +16397,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/koi_ogon.lod0.glb",
@@ -16158,6 +16434,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/koi_showa.lod0.glb",
@@ -16194,6 +16471,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/konoshiro.lod0.glb",
@@ -16230,6 +16508,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kuchibuto.lod0.glb",
@@ -16266,6 +16545,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kue.lod0.glb",
@@ -16302,6 +16582,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kurodai.lod0.glb",
@@ -16338,6 +16619,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kuromaguro.lod0.glb",
@@ -16374,6 +16656,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kuromutsu.lod0.glb",
@@ -16410,6 +16693,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kusafugu.lod0.glb",
@@ -16446,6 +16730,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/kyusen.lod0.glb",
@@ -16482,6 +16767,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/maanago.lod0.glb",
@@ -16518,6 +16804,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/madai.lod0.glb",
@@ -16554,6 +16841,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/madara.lod0.glb",
@@ -16590,6 +16878,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/magochi.lod0.glb",
@@ -16626,6 +16915,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/magoi.lod0.glb",
@@ -16662,6 +16952,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/mahata.lod0.glb",
@@ -16699,6 +16990,7 @@
     "flat": true,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/makogarei.lod0.glb",
@@ -16735,6 +17027,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/managatsuo.lod0.glb",
@@ -16771,6 +17064,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/mandarin.lod0.glb",
@@ -16807,6 +17101,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/matoudai.lod0.glb",
@@ -16843,6 +17138,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/mebaru.lod0.glb",
@@ -16879,6 +17175,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/minokasago.lod0.glb",
@@ -16915,6 +17212,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/miyuki.lod0.glb",
@@ -16951,6 +17249,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/mongara.lod0.glb",
@@ -16990,6 +17289,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/nanyouhagi.lod0.glb",
@@ -17026,6 +17326,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/napoleon.lod0.glb",
@@ -17062,6 +17363,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/nenbutsu.lod0.glb",
@@ -17098,6 +17400,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/neonrainbow.lod0.glb",
@@ -17134,6 +17437,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/nijimasu.lod0.glb",
@@ -17170,6 +17474,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/nishikianago.lod0.glb",
@@ -17206,6 +17511,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/nishin.lod0.glb",
@@ -17242,6 +17548,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/oikawa_female.lod0.glb",
@@ -17278,6 +17585,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/oikawa_male.lod0.glb",
@@ -17314,6 +17622,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/oikawa_male2.lod0.glb",
@@ -17350,6 +17659,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/onagagure.lod0.glb",
@@ -17386,6 +17696,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/oranda.lod0.glb",
@@ -17422,6 +17733,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/oscar.lod0.glb",
@@ -17458,6 +17770,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/otocinclus.lod0.glb",
@@ -17494,6 +17807,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/oyanirami.lod0.glb",
@@ -17530,6 +17844,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/pearlgourami.lod0.glb",
@@ -17566,6 +17881,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/penguintetra.lod0.glb",
@@ -17605,6 +17921,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/piranha.lod0.glb",
@@ -17641,6 +17958,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/polypterus.lod0.glb",
@@ -17677,6 +17995,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/rakugaki.lod0.glb",
@@ -17713,6 +18032,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/ranchu.lod0.glb",
@@ -17749,6 +18069,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/royalgramma.lod0.glb",
@@ -17785,6 +18106,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/rurisuzume.lod0.glb",
@@ -17821,6 +18143,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/ryukin.lod0.glb",
@@ -17857,6 +18180,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/saba.lod0.glb",
@@ -17893,6 +18217,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/sanma.lod0.glb",
@@ -17929,6 +18254,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.5,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/sawara.lod0.glb",
@@ -17965,6 +18291,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/sayori.lod0.glb",
@@ -18001,6 +18328,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/seabass.lod0.glb",
@@ -18037,6 +18365,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/shibudai.lod0.glb",
@@ -18073,6 +18402,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/shiira.lod0.glb",
@@ -18109,6 +18439,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/shimaaji.lod0.glb",
@@ -18145,6 +18476,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/shimadojou.lod0.glb",
@@ -18181,6 +18513,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/shiroguchi.lod0.glb",
@@ -18217,6 +18550,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/shirozake.lod0.glb",
@@ -18253,6 +18587,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/shishamo.lod0.glb",
@@ -18289,6 +18624,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/shubunkin.lod0.glb",
@@ -18325,6 +18661,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/silverarowana.lod0.glb",
@@ -18361,6 +18698,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/somewake.lod0.glb",
@@ -18397,6 +18735,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/sterbai.lod0.glb",
@@ -18433,6 +18772,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/suketoudara.lod0.glb",
@@ -18469,6 +18809,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/sumatra.lod0.glb",
@@ -18505,6 +18846,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/suzumedai.lod0.glb",
@@ -18541,6 +18883,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/swordtail.lod0.glb",
@@ -18577,6 +18920,7 @@
     "sourceTextureBytes": 2621440,
     "frequency": 1.1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/tachiuo.lod0.glb",
@@ -18650,6 +18994,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/tatejima.lod0.glb",
@@ -18686,6 +19031,7 @@
     "sourceTextureBytes": 1755920,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/tatsunootoshigo.lod0.glb",
@@ -18722,6 +19068,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/tobiuo.lod0.glb",
@@ -18758,6 +19105,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/togecho.lod0.glb",
@@ -18797,6 +19145,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/tsubameuo.lod0.glb",
@@ -18833,6 +19182,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/tsunodashi.lod0.glb",
@@ -18869,6 +19219,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/ugui.lod0.glb",
@@ -18905,6 +19256,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/umazurahagi.lod0.glb",
@@ -18941,6 +19293,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/unagi.lod0.glb",
@@ -18977,6 +19330,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/urumeiwashi.lod0.glb",
@@ -19013,6 +19367,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/utsubo.lod0.glb",
@@ -19049,6 +19404,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/wakasagi.lod0.glb",
@@ -19085,6 +19441,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/youkihi.lod0.glb",
@@ -19121,6 +19478,7 @@
     "sourceTextureBytes": 10485760,
     "frequency": 2.4,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/nachat-fish/zebradanio.lod0.glb",
@@ -20557,6 +20915,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/abyssobrotula-galatheae.lod0.glb",
@@ -20596,6 +20955,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/alepisaurus-ferox.lod0.glb",
@@ -20635,6 +20995,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/amia-calva.lod0.glb",
@@ -20674,6 +21035,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/anabas-testudineus.lod0.glb",
@@ -20713,6 +21075,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/anarhichas-lupus.lod0.glb",
@@ -20752,6 +21115,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/anoplogaster-cornuta.lod0.glb",
@@ -20791,6 +21155,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/argyropelecus-aculeatus.lod0.glb",
@@ -20830,6 +21195,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/arothron-hispidus.lod0.glb",
@@ -20869,6 +21235,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/bathypterois-grallator.lod0.glb",
@@ -20908,6 +21275,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/beryx-decadactylus.lod0.glb",
@@ -20947,6 +21315,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/boreogadus-saida.lod0.glb",
@@ -20986,6 +21355,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/caranx-ignobilis.lod0.glb",
@@ -21025,6 +21395,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/chaenocephalus-aceratus.lod0.glb",
@@ -21064,6 +21435,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/chauliodus-sloani.lod0.glb",
@@ -21103,6 +21475,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/chimaera-monstrosa.lod0.glb",
@@ -21142,6 +21515,7 @@
     ],
     "frequency": 0.9,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/chlamydoselachus-anguineus.lod0.glb",
@@ -21181,6 +21555,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/clupea-harengus.lod0.glb",
@@ -21220,6 +21595,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/coryphaenoides-armatus.lod0.glb",
@@ -21259,6 +21635,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/dicentrarchus-labrax.lod0.glb",
@@ -21298,6 +21675,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/dissostichus-eleginoides.lod0.glb",
@@ -21337,6 +21715,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/epinephelus-lanceolatus.lod0.glb",
@@ -21376,6 +21755,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/esox-lucius.lod0.glb",
@@ -21415,6 +21795,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/exocoetus-volitans.lod0.glb",
@@ -21454,6 +21835,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/gadus-morhua.lod0.glb",
@@ -21493,6 +21875,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/gnathonemus-petersii.lod0.glb",
@@ -21532,6 +21915,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/heterodontus-portusjacksoni.lod0.glb",
@@ -21571,6 +21955,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/himantolophus-groenlandicus.lod0.glb",
@@ -21611,6 +21996,7 @@
     "flat": true,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/hippoglossus-hippoglossus.lod0.glb",
@@ -21650,6 +22036,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/hoplostethus-atlanticus.lod0.glb",
@@ -21689,6 +22076,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/hucho-hucho.lod0.glb",
@@ -21728,6 +22116,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/huso-huso.lod0.glb",
@@ -21767,6 +22156,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/ipnops-murrayi.lod0.glb",
@@ -21806,6 +22196,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/istiophorus-platypterus.lod0.glb",
@@ -21845,6 +22236,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/katsuwonus-pelamis.lod0.glb",
@@ -21884,6 +22276,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/lampris-guttatus.lod0.glb",
@@ -21923,6 +22316,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/lates-niloticus.lod0.glb",
@@ -21962,6 +22356,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/latimeria-chalumnae.lod0.glb",
@@ -22001,6 +22396,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/lepisosteus-osseus.lod0.glb",
@@ -22041,6 +22437,7 @@
     "flat": true,
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/lophius-piscatorius.lod0.glb",
@@ -22080,6 +22477,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/lutjanus-kasmira.lod0.glb",
@@ -22119,6 +22517,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/maccullochella-peelii.lod0.glb",
@@ -22158,6 +22557,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/macropinna-microstoma.lod0.glb",
@@ -22197,6 +22597,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/makaira-nigricans.lod0.glb",
@@ -22236,6 +22637,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/malacosteus-niger.lod0.glb",
@@ -22275,6 +22677,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/maylandia-zebra.lod0.glb",
@@ -22314,6 +22717,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/micropterus-salmoides.lod0.glb",
@@ -22353,6 +22757,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/mitsukurina-owstoni.lod0.glb",
@@ -22393,6 +22798,7 @@
     "flat": true,
     "frequency": 0.5,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/mobula-birostris.lod0.glb",
@@ -22432,6 +22838,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/mustelus-mustelus.lod0.glb",
@@ -22471,6 +22878,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/myctophum-punctatum.lod0.glb",
@@ -22510,6 +22918,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/neoceratodus-forsteri.lod0.glb",
@@ -22549,6 +22958,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/odonus-niger.lod0.glb",
@@ -22588,6 +22998,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/oncorhynchus-nerka.lod0.glb",
@@ -22627,6 +23038,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/opisthoproctus-soleatus.lod0.glb",
@@ -22666,6 +23078,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/oreochromis-niloticus.lod0.glb",
@@ -22705,6 +23118,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/osphronemus-goramy.lod0.glb",
@@ -22744,6 +23158,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/ostracion-cubicum.lod0.glb",
@@ -22783,6 +23198,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/pagothenia-borchgrevinki.lod0.glb",
@@ -22822,6 +23238,7 @@
     ],
     "frequency": 0.75,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/pangasianodon-gigas.lod0.glb",
@@ -22861,6 +23278,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/perca-fluviatilis.lod0.glb",
@@ -22900,6 +23318,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/polyodon-spathula.lod0.glb",
@@ -22939,6 +23358,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/polypterus-senegalus.lod0.glb",
@@ -22978,6 +23398,7 @@
     ],
     "frequency": 0.9,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/protopterus-annectens.lod0.glb",
@@ -23017,6 +23438,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/psychrolutes-marcidus.lod0.glb",
@@ -23056,6 +23478,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/pterois-volitans.lod0.glb",
@@ -23095,6 +23518,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/rachycentron-canadum.lod0.glb",
@@ -23135,6 +23559,7 @@
     "flat": true,
     "frequency": 0.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/raja-clavata.lod0.glb",
@@ -23174,6 +23599,7 @@
     ],
     "frequency": 0.9,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/regalecus-glesne.lod0.glb",
@@ -23213,6 +23639,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/rutilus-rutilus.lod0.glb",
@@ -23252,6 +23679,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/salmo-salar.lod0.glb",
@@ -23291,6 +23719,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/salmo-trutta.lod0.glb",
@@ -23330,6 +23759,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/salvelinus-alpinus.lod0.glb",
@@ -23369,6 +23799,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/sardina-pilchardus.lod0.glb",
@@ -23408,6 +23839,7 @@
     ],
     "frequency": 1.6,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/scomber-scombrus.lod0.glb",
@@ -23448,6 +23880,7 @@
     "flat": true,
     "frequency": 1,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/scophthalmus-maximus.lod0.glb",
@@ -23487,6 +23920,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/sebastes-norvegicus.lod0.glb",
@@ -23526,6 +23960,7 @@
     ],
     "frequency": 0.95,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/silurus-glanis.lod0.glb",
@@ -23565,6 +24000,7 @@
     ],
     "frequency": 0.75,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/somniosus-microcephalus.lod0.glb",
@@ -23604,6 +24040,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/sparus-aurata.lod0.glb",
@@ -23643,6 +24080,7 @@
     ],
     "frequency": 1.3,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/sphyraena-barracuda.lod0.glb",
@@ -23682,6 +24120,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/stomias-boa.lod0.glb",
@@ -23721,6 +24160,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/symphysodon-aequifasciatus.lod0.glb",
@@ -23760,6 +24200,7 @@
     ],
     "frequency": 1.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/takifugu-rubripes.lod0.glb",
@@ -23799,6 +24240,7 @@
     ],
     "frequency": 1.7,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/thymallus-thymallus.lod0.glb",
@@ -23839,6 +24281,7 @@
     "flat": true,
     "frequency": 0.8,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/torpedo-marmorata.lod0.glb",
@@ -23878,6 +24321,7 @@
     ],
     "frequency": 2.2,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/toxotes-jaculatrix.lod0.glb",
@@ -23917,6 +24361,7 @@
     ],
     "frequency": 0.75,
     "motion": "Swim",
+    "alternateMotion": "Glide",
     "levels": [
       {
         "path": "models/world-fish/xiphias-gladius.lod0.glb",

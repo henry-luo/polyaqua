@@ -4,7 +4,7 @@ import {vertex, fragment} from './shaders.js';
 
 let gl;
 const unit = new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]);
-export async function sample({streams, widths, shader, values, textures={}, phases}) {
+export async function sample({streams, widths, shader, values, textures={}, phases, effort=1}) {
   const n=streams.position.length/3, w=Math.min(n,1024), h=Math.ceil(n/w);
   if (!gl || gl.isContextLost()) gl=document.createElement('canvas').getContext('webgl2');
   if (!gl || (phases && !gl.getExtension('EXT_color_buffer_float'))) throw Error('WebGL 2 sampling unavailable');
@@ -74,7 +74,7 @@ void main(){
     gl.viewport(0,0,w,h);
     gl.disable(gl.DITHER);
     return (phases||[0]).map(phase=>{
-      gl.uniform4f(locate('motor'),phase,1,0,1);
+      gl.uniform4f(locate('motor'),phase,effort,0,1);
       gl.clear(gl.COLOR_BUFFER_BIT);
       gl.drawArrays(gl.POINTS,0,n);
       const out=phases?new Float32Array(w*h*4):new Uint8Array(w*h*4);

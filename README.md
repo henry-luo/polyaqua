@@ -4,7 +4,7 @@ Explore **650 aquatic models** in your browser and download any one as a GLB. Ro
 
 **[Open PolyAqua](https://henry-luo.github.io/polyaqua/)** · [Clownfish](https://henry-luo.github.io/polyaqua/#nachat-fish/kakurekumanomi) · [Axolotl](https://henry-luo.github.io/polyaqua/#aqua-life/axolotl) · [Red lionfish](https://henry-luo.github.io/polyaqua/#world-fish/pterois-volitans) · [Anchor hammer](https://henry-luo.github.io/polyaqua/#homer-coral/hammer)
 
-[![PolyAqua showing a flame angelfish and its model details](docs/viewer.png)](https://henry-luo.github.io/polyaqua/)
+[![PolyAqua showing a flame angelfish with Swim and Glide controls](docs/viewer.png)](https://henry-luo.github.io/polyaqua/)
 
 PolyAqua publishes the model library from Aqua, developed in [Lambda Script](https://github.com/henry-luo/lambda). It joins [PolyPlant](https://github.com/henry-luo/polyplant) and [PolyFlora](https://github.com/henry-luo/polyflora) in the [PolyWorld](https://github.com/henry-luo/polyworld) family. The browser viewer uses [three.js](https://threejs.org). The models are ready to use independently of the original aquarium editor.
 
@@ -32,13 +32,14 @@ The counts follow Aqua's library categories and include variants. One entry can 
 ## View and download
 
 - Drag to orbit and scroll or pinch to zoom. Choose **Front**, **Side** or **¾** for fixed views. Use the orbit, wireframe and expand controls to inspect a surface.
-- Pick **L0 Full**, **L1 Game** or **L2 Mobile**. The viewer keeps the camera and animation time across level changes. **Share** copies a link to the model and level.
+- When several animations are available, choose one beside the play button in the bottom toolbar. Try **Swim** and **Glide** on the [flame angelfish](https://henry-luo.github.io/polyaqua/#aqua-sea/flame-angel) or **Crawl** and **Idle** on the [axolotl](https://henry-luo.github.io/polyaqua/#aqua-life/axolotl). The underline marks the active animation.
+- Pick **L0 Full**, **L1 Game** or **L2 Mobile**. The viewer keeps the camera, selected animation and playback time across level changes. **Share** copies a link to the model and level.
 - **Download GLB** saves the selected level as a static glTF 2.0 model with embedded materials. The menu also offers a transparent PNG, a three-view image and, for 487 moving animals, an **Animated GLB**.
-- The live viewer animates 580 entries. The animated animal download samples a motor cycle into 12 position morph targets. Longer secondary movements, procedural lighting, current effects and tank behavior stay in the viewer or the original simulation. The GLB uses vertex colors and PBR maps, so fine markings can look different in another renderer.
+- The live viewer animates 580 entries. Of these, 445 have a second procedural motion. **Animated GLB** exports one cycle of the selected motion as 12 position morph targets. Longer secondary movements, procedural lighting, current effects and tank behavior stay in the viewer or the original simulation. The GLB uses vertex colors and PBR maps, so fine markings can look different in another renderer.
 
 ## Use the files directly
 
-[Browse the GLBs](models/) or read [the JSON catalog](data/models.json). Each record has a stable ID, category, credit and three level records with a path, triangle count, file size, estimated decoded texture bytes and SHA-256 digest. Texture estimates use RGBA8 before mipmaps. The `catalogId` field identifies replacements and shared models. Use `family` for display categories. The internal `kind` field groups all moving animals under the same rendering route.
+[Browse the GLBs](models/) or read [the JSON catalog](data/models.json). Each record has a stable ID, category, credit and three level records with a path, triangle count, file size, estimated decoded texture bytes and SHA-256 digest. Texture estimates use RGBA8 before mipmaps. The `catalogId` field identifies replacements and shared models. Use `family` for display categories. The optional `motion` and `alternateMotion` fields describe the viewer’s procedural animations. The internal `kind` field groups all moving animals under the same rendering route.
 
 | Level | Example | Highest triangle count | Combined GLB size |
 |---|---|---:|---:|
