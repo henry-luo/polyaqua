@@ -10343,31 +10343,37 @@
     "id": "aquaria/acropora",
     "catalogId": "aquaria/acropora",
     "name": "Acropora",
+    "scientific": "Acropora tenuis",
     "kind": "object",
     "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
+    "credit": "Aqua · Henry Luo · MIT",
     "variant": 2,
     "sourceTextureBytes": 1048576,
+    "references": [
+      "https://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/acropora-tenuis/",
+      "https://www.coralsoftheworld.org/image/0074_C04_04/",
+      "https://waltsmith.com/PhotoGallery/CulturedCorals/S_Farm_A_tenuis.jpg"
+    ],
     "levels": [
       {
         "path": "models/aquaria/acropora.lod0.glb",
-        "triangles": 10460,
-        "bytes": 351180,
-        "sha256": "e10bf7c8215a155b9e2c3d7dfd47823def8e61415907ca70151a3ecffd14356d",
+        "triangles": 74000,
+        "bytes": 3852964,
+        "sha256": "9534c651538fd57179cc922c14247fd2e1ad7a2884a8bf72d13b7d67039fbd5b",
         "textureBytes": 1048576
       },
       {
         "path": "models/aquaria/acropora.lod1.glb",
-        "triangles": 1255,
-        "bytes": 122592,
-        "sha256": "4d66f37fa5b0d761ab6c22bebd27ca611d2393806d53a9264f8e6bf15fd958f9",
+        "triangles": 16100,
+        "bytes": 934968,
+        "sha256": "bb560a74569ce7344bb1e97c9c8cc6c291c9da13c712133a8e2771f490a7e258",
         "textureBytes": 1048576
       },
       {
         "path": "models/aquaria/acropora.lod2.glb",
-        "triangles": 282,
-        "bytes": 91416,
-        "sha256": "d827d79efdf1926a03c924b8f43466b96514652941e3893ba4961cfc97e324c9",
+        "triangles": 7200,
+        "bytes": 632332,
+        "sha256": "c69c7dcc724d8d293530800ee4bc196f0afafbfb018ad4c5662d45c96743f22f",
         "textureBytes": 1048576
       }
     ]

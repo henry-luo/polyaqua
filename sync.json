@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "inventory": "7cead12e019867f05a3ffe0b278e71e34b7904af64eb2a560ddb5385ac572187",
+  "inventory": "daa44f19db6278572a8b7b6a2962fce14ab8cba75ea479dd5893d101d27ff408",
   "models": 650,
   "files": 1950,
   "worldFish": "d611224be0f7b357a1ff957eb4bd742e5017fab6",
@@ -277,7 +277,7 @@
     "aqua-sea/zebra-moray": "sha256:ceabba9adea99803bad941ea4416c5d7ec413e601a2e3585bd52a54cc34b465f",
     "aqua-sea/zebra-shark": "sha256:45e3b259e55c88b661ba1925decaffe50dffa963482d64534c6877c187dcdc5a",
     "aqua-shell/cowrie": "sha256:ad491470ba8b925089e71821ac3b36a513c24f9772b19f40a042a1760c29a81b",
-    "aquaria/acropora": "sha256:93f81da21bfc75f10041a73483b05394b8d19e4dd3442f9a53c8050991a1be4e",
+    "aquaria/acropora": "sha256:1df53f68a1272cdcc2f6a41b9cd533e16002998b8bc5234550132786f4ca55e3",
     "aquaria/anubias": "sha256:60647760e883154a97a5ba53645dd3a495e41bfecc795b7cb4ee5c1d605b1eab",
     "aquaria/branching-driftwood": "sha256:66a312e8c0b862372147033c06f98d238aa616e98b4ed07100c7df6d0828aa54",
     "aquaria/bubble-tip-anemone": "sha256:298d2070a29ec5441bef47e04f975a032b34b8055f5a34a4d469420515c81e4e",

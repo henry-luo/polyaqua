@@ -23,6 +23,12 @@ await chrome(async(page,url)=>{
   }
   for (const b of ['#wire','#wire','#spin','#spin','[data-angle=quarter]','#home','#info','dialog button']) await page.click(b);
   await page.setViewport({width:390,height:820,isMobile:true,hasTouch:true});
+  await page.goto(url+'#aquaria/acropora&lod=2');
+  await ready('aquaria/acropora',2);
+  for(const level of [0,1,2]) {
+    await page.click('[data-level="'+level+'"]');
+    await ready('aquaria/acropora',level);
+  }
   await page.goto(url+'#aqua-sea/sea-turtle&lod=1');
   await ready('aqua-sea/sea-turtle',1);
   await page.click('#browse');

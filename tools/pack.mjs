@@ -29,13 +29,18 @@ function credit(id,key) {
   if (key.startsWith('world-fish/')) return 'World Fish GLB · codepawl · CC0 1.0';
   if (id.startsWith('nachat-') || /^aquascaping\/[kr]\d$/.test(id)) return 'Aquarium gallery · Nachat · CC0 1.0';
   if (id==='aqua-sea/bigfin-squid') return 'Aqua · MIT · measurements and maps from Nachat · CC0 1.0';
+  if (id==='aquaria/acropora') return 'Aqua · Henry Luo · MIT';
   if (id.startsWith('aquaria/') || id.startsWith('aquascaping/seiryu')) return 'Aquaria · MIT · object assets CC0 1.0';
   if (id.startsWith('aquascaping/')) return 'Rock · MIT · Poly Haven textures CC0 1.0';
   if (/^(kelp-fish|serenity)\//.test(id) && !id.endsWith('/vent')) return 'Kelp · mrdoob · MIT';
   if (/^(treegen-shell|homer-coral|plant2)\//.test(id)) return 'Aqua · MIT · includes ProcThreeTree adaptations';
   return 'Aqua · Henry Luo · MIT';
 }
-const references=new Map();
+const references=new Map([['aquaria/acropora',[
+  'https://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/acropora-tenuis/',
+  'https://www.coralsoftheworld.org/image/0074_C04_04/',
+  'https://waltsmith.com/PhotoGallery/CulturedCorals/S_Farm_A_tenuis.jpg'
+]]]);
 for(const doc of ['AQUATIC','COMMUNITY','SWIMMERS','NEW-ANIMALS','ORNAMENTALS',
     'TROPICALS','SEAWATER','SCENERY','WORLD_FISH_REVIEW']) {
   for(const line of readFileSync(join(source,'aqua',doc+'.md'),'utf8').split('\n')) {
@@ -119,7 +124,8 @@ function pack(info,r,start,count,level,file) {
     if(!t) throw Error('Missing texture '+id);
     const path=realpathSync(t.src.startsWith('file:')?fileURLToPath(t.src):resolve(source,'aquaria',t.src));
     const rel=path.slice(source.length+1);
-    if(!path.startsWith(source+'/') || !/^(asset\/(models\/(nachat|world-fish)|creature\/squid)|rock\/assets\/(rockery|aquascaping)|aquaria\/assets\/models\/textures|serenity\/assets\/kelp)\/[\w./-]+\.(png|webp|jpg)$/.test(rel)) throw Error('Unexpected image '+rel);
+    const tissue=info.id==='aquaria/acropora' && rel==='aqua/assets/acropora/tissue.png';
+    if(!path.startsWith(source+'/') || (!tissue && !/^(asset\/(models\/(nachat|world-fish)|creature\/squid)|rock\/assets\/(rockery|aquascaping)|aquaria\/assets\/models\/textures|serenity\/assets\/kelp)\/[\w./-]+\.(png|webp|jpg)$/.test(rel))) throw Error('Unexpected image '+rel);
     let data=readFileSync(path),ext=extname(path).slice(1);
     if (level && rel.startsWith('rock/assets/rockery/')) {
       data=execFileSync('cwebp',['-quiet','-q','93','-resize',level===1?'1024':'512','0',path,'-o','-'],{maxBuffer:10000000});
@@ -240,7 +246,7 @@ for(const row of rows) {
   for(const [level,count] of counts.entries()) {
     const item=pack(info,r,start,count,level,file);
     const expected=+row['L'+level+'_triangles'];
-    if(item.triangles!==expected && !(id.startsWith('aquaria/') && item.triangles<expected)) throw Error('Unexpected triangles '+id);
+    if(item.triangles!==expected && !(id.startsWith('aquaria/') && id!=='aquaria/acropora' && item.triangles<expected)) throw Error('Unexpected triangles '+id);
     info.levels.push(item);
     start+=count;
   }

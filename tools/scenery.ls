@@ -3,6 +3,7 @@ import cat: ~~.catalog
 import gallery: ~~.gallery
 import project: ~~.project
 import lod: ~~.levels
+import device: ~~.native_levels
 import models: ~~.~~.aquaria.mod_models
 import props: ~~.~~.aquaria.mod_procedural_scenery
 import terrain: ~~.~~.aquaria.mod_terrain
@@ -17,18 +18,21 @@ fn native(m) any^ {
  let sets=if (simple) [for (i,g in props.geometries(key)^)
    [{geo:g,index:i,mat:{color:if (key=="shell") "#e8d6bc" else "#83786c"},maps:[]}]]
  else {
-  let assets=[for (i,v in models.SOURCE_VARIANTS[key]) models.source_asset(key,i,true,false,m.kind=="plant")^];
+  let assets=[for (i,v in models.SOURCE_VARIANTS[key]) device.object_asset(key,i,0)^];
   [for (group in models.source_groups(key)^) [for (part in group.parts,let n=assets[part.index],
    let mats=materials(n)^,let maps=models.source_textures(n)^)
    for (j,g in models.source_geometries(n)^)
     {geo:g,index:part.index,transform:part.matrix,mat:mats[j] or mats[0],maps:[for (t in maps) {*:t}]}]]
  }
  let counts=[for (group in sets) sum([for (p in group) len(p.geo.indices)^])^]
- let index=index_of(counts,max(counts)^)
+ // Preserve the published Acropora variant when all three have the same budget.
+ let index=if (key=="acropora") 2 else index_of(counts,max(counts)^)
  let parts=sets[index]
  let charts=if (simple) stones else objects
  let geo=[for (i in 0 to 2,p in parts,
-  let g=if (i==0) p.geo else lod.reduce_mesh(p.geo,charts[i-1],key++"-"++string(p.index)^,null)^)
+  let g=if (i==0) p.geo
+    else if (key=="acropora") models.source_geometries(device.object_asset(key,p.index,i)^)^[0]
+    else lod.reduce_mesh(p.geo,charts[i-1],key++"-"++string(p.index)^,null)^)
     {*:g,transform:p.transform}];
  {geometry:geo,variant:index,materials:[for (p in parts) p.mat],textures:[for (p in parts) *p.maps]}
 }

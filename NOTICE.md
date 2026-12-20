@@ -6,6 +6,10 @@ The [MIT license](LICENSE) covers original PolyAqua code, models and shaders by 
 
 [Sea Turtle](https://sketchfab.com/3d-models/sea-turtle-23dcb315dea44f5082b020b04710bd31) by [Eloi](https://sketchfab.com/Eloiart), licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/), via Aquaria. Aqua reoriented the bind pose, converted bone influences to flipper weights, adapted the material and texture bindings, simplified the mesh and added procedural swimming. Keep this attribution, license link and description of changes with the three `aqua-sea/sea-turtle` files and their derivatives.
 
+## Blue-tipped Acropora
+
+The [Acropora model](https://henry-luo.github.io/polyaqua/#aquaria/acropora) retains the original catalog ID and placement. Henry Luo’s new *Acropora tenuis* geometry and tissue texture use the [MIT license](LICENSE). The Acropora entry in the historical Aquaria credits refers to the previous model. The new colony uses [Corals of the World](https://www.coralsoftheworld.org/image/0074_C04_04/) and [Walt Smith International](https://waltsmith.com/PhotoGallery/CulturedCorals/S_Farm_A_tenuis.jpg) as visual references only.
+
 ## Aquarium gallery
 
 [Nachat's Aquarium gallery](https://cda-social.github.io/aquarium/models-gallery.html) identifies the models and textures as [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). This covers the gallery fish, plants, driftwood, sand maps, the bigfin reef squid measurements and texture views and the nine `aquascaping/k*` and `aquascaping/r*` stones. Aqua adapted motion attributes, shape samples, topology and level selection. Some gallery IDs now display a World Fish replacement. The catalog ID identifies the published version.
