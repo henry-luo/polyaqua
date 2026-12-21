@@ -7,7 +7,7 @@ const $=selector=>document.querySelector(selector);
 const $$=selector=>document.querySelectorAll(selector);
 const first=['aqua-sea/flame-angel','aqua-sea/sea-turtle','nachat-fish/kakurekumanomi','aqua-life/axolotl',
   'aqua-sea/blueface-angel','aqua-sea/bottlenose','aqua-sea/seahorse','aqua-sea/cleaner-shrimp',
-  'homer-coral/hammer','aqua-sea/whale-shark','plant2/white-lily','aqua-sea/octopus',
+  'coral/hammer','aqua-sea/whale-shark','plant/white-lily','aqua-sea/octopus',
   'aqua-sea/copperband-butterflyfish','aqua-sea/moon-jelly','world-fish/pterois-volitans','aquascaping/rock-arch'];
 const canvas=$('canvas');
 // A wiki page frames the viewer with ?embed: no library, header or downloads.

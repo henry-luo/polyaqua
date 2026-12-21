@@ -11532,7 +11532,7 @@
     ]
   },
   {
-    "id": "homer-coral/birds-nest",
+    "id": "coral/birds-nest",
     "catalogId": "aqua-coral/birds-nest",
     "name": "Bird’s nest",
     "scientific": "Seriatopora hystrix",
@@ -11543,30 +11543,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/birds-nest.lod0.glb",
+        "path": "models/coral/birds-nest.lod0.glb",
         "triangles": 4427256,
-        "bytes": 1490136,
-        "sha256": "5229788d0e920611dc2a589edd7e8eeb1e517996d44fcb79d592abb4c7a4474f",
+        "bytes": 1490128,
+        "sha256": "1c2b54020dd04cd3c9869d776bb6fcd267cceb20ec2075ac00ceffe842b7291d",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/birds-nest.lod1.glb",
+        "path": "models/coral/birds-nest.lod1.glb",
         "triangles": 15849,
-        "bytes": 77748,
-        "sha256": "9cb38530bf93e46d86f8c62668da4d5efa677dc3f74ff9049302cf58fa4ff27d",
+        "bytes": 77744,
+        "sha256": "fc94d1656e5f00aba67498bf4dfa024c153060a3a26d314ae555f63fb1ec42db",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/birds-nest.lod2.glb",
+        "path": "models/coral/birds-nest.lod2.glb",
         "triangles": 7393,
-        "bytes": 64108,
-        "sha256": "0217e522eaada3279e4eb981d818724e19b6fe045f1ea8fc7673ed1603ae3f00",
+        "bytes": 64100,
+        "sha256": "385ab3dd43694364657b08999fe5542f078360ee22fa50349aa0e2e36b20d8c1",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/blue-tube-sponge",
+    "id": "coral/blue-tube-sponge",
     "catalogId": "aqua-coral/blue-tube-sponge",
     "name": "Blue tube sponge",
     "scientific": "Callyspongia • tubes",
@@ -11576,30 +11576,30 @@
     "sourceTextureBytes": 0,
     "levels": [
       {
-        "path": "models/homer-coral/blue-tube-sponge.lod0.glb",
+        "path": "models/coral/blue-tube-sponge.lod0.glb",
         "triangles": 41360,
-        "bytes": 841940,
-        "sha256": "78dd4e4b391e0dabca77e346341a0cf88505e388458a4ca9a037ec2d77466972",
+        "bytes": 841932,
+        "sha256": "d3e0d2727f7f3982dc7151559a1b7560c63bf7db30416219c304e5f7d2db3744",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/blue-tube-sponge.lod1.glb",
+        "path": "models/coral/blue-tube-sponge.lod1.glb",
         "triangles": 9614,
-        "bytes": 200544,
-        "sha256": "fce7298e569c60c3e1de140311371ba8ec02d364e228b17ffb829f696958a224",
+        "bytes": 200536,
+        "sha256": "d565c6c91d0fa2d9837ebb25353053199d62cea568fb9221c942edaf1f73eef3",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/blue-tube-sponge.lod2.glb",
+        "path": "models/coral/blue-tube-sponge.lod2.glb",
         "triangles": 2860,
-        "bytes": 62684,
-        "sha256": "a46b5d3682819a8af349437adee74457d2285ada23ce9e66f6c1d04a5c6ec8bc",
+        "bytes": 62676,
+        "sha256": "5bca5a679a84a9190b6a4c844601e3c73c01e7f5015bce070850c88640b72518",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/bubble",
+    "id": "coral/bubble",
     "catalogId": "aqua-coral/bubble",
     "name": "Pearl bubble",
     "scientific": "Plerogyra sinuosa",
@@ -11610,30 +11610,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/bubble.lod0.glb",
+        "path": "models/coral/bubble.lod0.glb",
         "triangles": 402512,
-        "bytes": 350592,
-        "sha256": "cd23690fd61d5adaae8f177b05c8bba48ebd68e0ac57105f2c62341b5efe7bd6",
+        "bytes": 350588,
+        "sha256": "02f0b801901020ec90cc0bb14c3d7157623922bbcd58509fbd59ca31d8695be0",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/bubble.lod1.glb",
+        "path": "models/coral/bubble.lod1.glb",
         "triangles": 14436,
-        "bytes": 58868,
-        "sha256": "7ababccb5a5283ff80673c7215a6bfdfbe1db97108f7c76359125e2bdb13decf",
+        "bytes": 58860,
+        "sha256": "f252f3a3d2822a390355a0d097794dfbf552735b16f62dc4e742d6d1cc119a40",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/bubble.lod2.glb",
+        "path": "models/coral/bubble.lod2.glb",
         "triangles": 7216,
-        "bytes": 31084,
-        "sha256": "f741b3fa57c79009d77014e690e887c7278fce3adceeb1382a2c8f3e7c89365b",
+        "bytes": 31080,
+        "sha256": "bb4255e17b4f34a4ef54ed858fa0b630ed3f53e9baab5aff8295de558d956d85",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/candy-cane",
+    "id": "coral/candy-cane",
     "catalogId": "aqua-coral/candy-cane",
     "name": "Candy cane",
     "scientific": "Caulastrea furcata",
@@ -11644,30 +11644,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/candy-cane.lod0.glb",
+        "path": "models/coral/candy-cane.lod0.glb",
         "triangles": 81360,
-        "bytes": 322716,
-        "sha256": "02cce661bc1507cb5f0da9e4d2ddb82c88a70c0fb345bfb35f690c354d95d51a",
+        "bytes": 322712,
+        "sha256": "eaef876160ca3c5a2fd9f156ac8ceee5fdc49b83fddb81dc3f7ec1fb12c736e2",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/candy-cane.lod1.glb",
+        "path": "models/coral/candy-cane.lod1.glb",
         "triangles": 16012,
-        "bytes": 78064,
-        "sha256": "ceee60d75a0ff730f8c040e61af3128d9b4056806f5082a0e2e2027eba0376f5",
+        "bytes": 78060,
+        "sha256": "f7f9e66f80ebc6be7478a9e0b3fef99677b55da2f6bd5a6e89c76e2ddd1209f6",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/candy-cane.lod2.glb",
+        "path": "models/coral/candy-cane.lod2.glb",
         "triangles": 7104,
-        "bytes": 36248,
-        "sha256": "49b5f27a4a3ba013ebc6934bef0ed2a1ea4a9899075efd6126eed74a3d797106",
+        "bytes": 36244,
+        "sha256": "7ccc477f3c92b3642fcfc21f4af067c611af3855e52f43766ce6d2a81cb7b2e0",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/cats-paw",
+    "id": "coral/cats-paw",
     "catalogId": "aqua-coral/cats-paw",
     "name": "Cat’s paw",
     "scientific": "Stylophora pistillata",
@@ -11678,30 +11678,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/cats-paw.lod0.glb",
+        "path": "models/coral/cats-paw.lod0.glb",
         "triangles": 1523904,
-        "bytes": 833212,
-        "sha256": "7b594fba5de411d65f9b5eec1a6750bf8b023c66a97b2e57bb0d51689d6ecdbf",
+        "bytes": 833204,
+        "sha256": "0b0714248c62614bd99a49900da70e87c75efad6a67f8e000221a8992ba2bdb0",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/cats-paw.lod1.glb",
+        "path": "models/coral/cats-paw.lod1.glb",
         "triangles": 7344,
-        "bytes": 215988,
-        "sha256": "50cb0c7629e50f65d41f175e8fb9a9b8344fb3102d047ec1664bf28d9ac061f2",
+        "bytes": 215980,
+        "sha256": "980bd4e2aa3377392fdcc2e55fa03e61e64a6b0725359d83de35ec0e8de227ef",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/cats-paw.lod2.glb",
+        "path": "models/coral/cats-paw.lod2.glb",
         "triangles": 1664,
-        "bytes": 62012,
-        "sha256": "1119ad36d935f59ff17ea431ff8bcdc29d8a569731b0f2c735b321adb2f56587",
+        "bytes": 62004,
+        "sha256": "d59ac1ea1ed66712de3cca39692a3ee0f91a0bc2422d91e53db42148fd7ec44c",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/cauliflower",
+    "id": "coral/cauliflower",
     "catalogId": "aqua-coral/cauliflower",
     "name": "Cauliflower",
     "scientific": "Pocillopora verrucosa",
@@ -11712,30 +11712,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/cauliflower.lod0.glb",
+        "path": "models/coral/cauliflower.lod0.glb",
         "triangles": 2555664,
-        "bytes": 3030232,
-        "sha256": "f5913da25b8b54feb18787febcbc32dec96bf676bda345fd8d570aadcc3a2396",
+        "bytes": 3030228,
+        "sha256": "dabf354c81d7ac754bf580ff55027663535a69c6fc0820894eccd69c988c9640",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/cauliflower.lod1.glb",
+        "path": "models/coral/cauliflower.lod1.glb",
         "triangles": 14532,
-        "bytes": 48968,
-        "sha256": "2d83687db870db27fcdf4a1249bcef5cf531a784c0428669c573c629f23d87b5",
+        "bytes": 48964,
+        "sha256": "fb2c90de37e3b59b7d04a92354a7a5ca48ce33a8148b6d0eff06b4da0fc47f5c",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/cauliflower.lod2.glb",
+        "path": "models/coral/cauliflower.lod2.glb",
         "triangles": 6744,
-        "bytes": 38428,
-        "sha256": "3df8d50406390e43c5df55341a68f40f4713a783b69ec4fb0047c47685a5ea92",
+        "bytes": 38424,
+        "sha256": "73f7482918d2de92ecdd0230123f376364400e1185503c6b5abd203b206ccfdf",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/coral-rubble",
+    "id": "coral/coral-rubble",
     "catalogId": "aqua-coral/coral-rubble",
     "name": "Reef rubble",
     "scientific": "Worn coral skeletons",
@@ -11745,30 +11745,30 @@
     "sourceTextureBytes": 0,
     "levels": [
       {
-        "path": "models/homer-coral/coral-rubble.lod0.glb",
+        "path": "models/coral/coral-rubble.lod0.glb",
         "triangles": 5504,
-        "bytes": 147656,
-        "sha256": "c3268f93afd63b59f99ed317d96e8c97ecbe0a57f47815744d7949c9ee47025a",
+        "bytes": 147652,
+        "sha256": "fa1c0dd337f1ae01ed60bf6ffdef4c5e3c68a1cc06fc1f00da2c2b94ff1d6402",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/coral-rubble.lod1.glb",
+        "path": "models/coral/coral-rubble.lod1.glb",
         "triangles": 3520,
-        "bytes": 98784,
-        "sha256": "e5439cc3b2a54df512043a39196998c25a440b383b16639d9eca6f13d9dcb009",
+        "bytes": 98780,
+        "sha256": "ed994ca90e8c6e4d76f6e023428d305ebc2f5dc6e2c691976fa1f8750b31face",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/coral-rubble.lod2.glb",
+        "path": "models/coral/coral-rubble.lod2.glb",
         "triangles": 2144,
-        "bytes": 64772,
-        "sha256": "b924670a795f6a54a96962d7559d52ff6aede3cd1ad6cb10c0cd3b3dce015438",
+        "bytes": 64764,
+        "sha256": "ccf88a144b7e4ebf47124b1a1e415fa1621e815e1ed5e4575da57f439b51d644",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/encrusting-montipora",
+    "id": "coral/encrusting-montipora",
     "catalogId": "aqua-coral/encrusting-montipora",
     "name": "Encrusting Montipora",
     "scientific": "Montipora • encrusting",
@@ -11779,30 +11779,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/encrusting-montipora.lod0.glb",
+        "path": "models/coral/encrusting-montipora.lod0.glb",
         "triangles": 110208,
-        "bytes": 191848,
-        "sha256": "ec4e49bb47b2207a6d8b4bd5b4e98325ed20b5b55450b22ea42545f1e9c2dd61",
+        "bytes": 191844,
+        "sha256": "cc7cbe48793309d74b75898b0f13c093516be90b9ea223725ac17fe6d00cdf29",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/encrusting-montipora.lod1.glb",
+        "path": "models/coral/encrusting-montipora.lod1.glb",
         "triangles": 16368,
-        "bytes": 78776,
-        "sha256": "21e7b4f8376e6ca5a314867e2823340b74f06253942141b60094029f84f656ba",
+        "bytes": 78768,
+        "sha256": "9323403e56e1c5e9663f966cc034f8925e1e9b35160ba205bafdb4dbda3d9fa4",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/encrusting-montipora.lod2.glb",
+        "path": "models/coral/encrusting-montipora.lod2.glb",
         "triangles": 6176,
-        "bytes": 37772,
-        "sha256": "f080fc6b2c268ce188b722c0383ea4297bfb9d1d0e5150d60b73bdd1090fc22d",
+        "bytes": 37764,
+        "sha256": "f583f7020bc693cfc2f29ba2eb44cc3136b0cb67faa6c1fbc32ced1834f5efbb",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/finger-montipora",
+    "id": "coral/finger-montipora",
     "catalogId": "aqua-coral/finger-montipora",
     "name": "Finger Montipora",
     "scientific": "Montipora • digitate",
@@ -11813,30 +11813,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/finger-montipora.lod0.glb",
+        "path": "models/coral/finger-montipora.lod0.glb",
         "triangles": 17600,
-        "bytes": 419948,
-        "sha256": "c0627a5cbee1089597a15f09b7b7c442210f07529003b03e3feb4da75e5ee659",
+        "bytes": 419944,
+        "sha256": "14a66b4fc1f50ea67e34c02012a5f426ac1efebaddc5e05a05a7236c003f3d95",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/finger-montipora.lod1.glb",
+        "path": "models/coral/finger-montipora.lod1.glb",
         "triangles": 8800,
-        "bytes": 226356,
-        "sha256": "52c76a3843ad4a086367627c5ce21b65036b2ee18ea961f2e27c09dfb221a399",
+        "bytes": 226348,
+        "sha256": "7a3cb2004741f369b6903ffccd0b9061b7d354db114d48ab4b2e02a2dcc4ce88",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/finger-montipora.lod2.glb",
+        "path": "models/coral/finger-montipora.lod2.glb",
         "triangles": 4432,
-        "bytes": 126560,
-        "sha256": "539d23ec6386362b798ddd61038b0a1dd335b9cc1b7462445e9b31e8bf83560e",
+        "bytes": 126556,
+        "sha256": "12c13c6f105d0227e2d57b456929f84e1970be86f5b0b7a8c6901af7cb069744",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/flowerpot",
+    "id": "coral/flowerpot",
     "catalogId": "aqua-coral/flowerpot",
     "name": "Flowerpot",
     "scientific": "Goniopora lobata",
@@ -11847,30 +11847,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/flowerpot.lod0.glb",
+        "path": "models/coral/flowerpot.lod0.glb",
         "triangles": 655344,
-        "bytes": 784060,
-        "sha256": "5e756a50b02c22d226d18a9a04ea55dc3562a7a32d42c05fd22f7016d81510e6",
+        "bytes": 784052,
+        "sha256": "ac47b7dc73cd08926286445b1735d4821f113d746b4f08269763f603af42268f",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/flowerpot.lod1.glb",
+        "path": "models/coral/flowerpot.lod1.glb",
         "triangles": 16072,
-        "bytes": 70852,
-        "sha256": "c8df6be4a28c0d16349a37cf7467ec6405986eb09f80445fc15cde8d4a656398",
+        "bytes": 70848,
+        "sha256": "3defe320770ac75dc0886dab2273e9523c6501bd7d4ff3f0ba6413976ef87750",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/flowerpot.lod2.glb",
+        "path": "models/coral/flowerpot.lod2.glb",
         "triangles": 7288,
-        "bytes": 37520,
-        "sha256": "c00c267982f18fdd1ec508d3bcad7313da3ee9af44247987ce0a85f206fb1a9c",
+        "bytes": 37512,
+        "sha256": "8ef344f1c57c8b240900995dd191b0bf916758555dd9d4cd8fec76edeb3cf1cb",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/giant-barrel-sponge",
+    "id": "coral/giant-barrel-sponge",
     "catalogId": "aqua-coral/giant-barrel-sponge",
     "name": "Giant barrel sponge",
     "scientific": "Xestospongia • barrel",
@@ -11880,30 +11880,30 @@
     "sourceTextureBytes": 0,
     "levels": [
       {
-        "path": "models/homer-coral/giant-barrel-sponge.lod0.glb",
+        "path": "models/coral/giant-barrel-sponge.lod0.glb",
         "triangles": 12784,
-        "bytes": 261912,
-        "sha256": "5767c23fc0829a73fc444d7e9dad8a35fd491e27dc8c3cb977729e61bc2f2c7c",
+        "bytes": 261904,
+        "sha256": "771e0eacfbaeb784456c40e7f3878ca294b023e10142eb1af0d01fa4bef510bb",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/giant-barrel-sponge.lod1.glb",
+        "path": "models/coral/giant-barrel-sponge.lod1.glb",
         "triangles": 3910,
-        "bytes": 82992,
-        "sha256": "33b471d4f0447ec0b5fded15d7003ea87ee1ed3fdbfd65c67f6c62b4f66552f1",
+        "bytes": 82988,
+        "sha256": "fb1e5c05523b2ace863e6619a688e2fa3e637ba20906945d709020cdc36d3500",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/giant-barrel-sponge.lod2.glb",
+        "path": "models/coral/giant-barrel-sponge.lod2.glb",
         "triangles": 1326,
-        "bytes": 30356,
-        "sha256": "81df90193bc608cb7d0524188f702c5c0aeb4bb330d6c0faee6749c227af8d0c",
+        "bytes": 30348,
+        "sha256": "2a466f04fe2358d7c533614246bca8acc846271c45214dbdaa8e23db9dcbc652",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/grooved",
+    "id": "coral/grooved",
     "catalogId": "aqua-coral/grooved",
     "name": "Grooved brain",
     "scientific": "Diploria labyrinthiformis",
@@ -11914,30 +11914,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/grooved.lod0.glb",
+        "path": "models/coral/grooved.lod0.glb",
         "triangles": 155648,
-        "bytes": 4690612,
-        "sha256": "fcd6578f53643ec798cd8c4e934d79755d3de27ed0bdb556171d66a51484584e",
+        "bytes": 4690608,
+        "sha256": "ac5eefcf463db9aa75c492edd1cc90225be5e6e10e1f4f8353d8700431570856",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/grooved.lod1.glb",
+        "path": "models/coral/grooved.lod1.glb",
         "triangles": 16320,
-        "bytes": 400520,
-        "sha256": "e2d2fd06d94778784f403648877db2d8a0d9ab15d1357a03b6177020f6b27f14",
+        "bytes": 400516,
+        "sha256": "af2f9f714861ed05c86ded77ab305ce9811c9fb7e7c89bb90c150f3e6e50099a",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/grooved.lod2.glb",
+        "path": "models/coral/grooved.lod2.glb",
         "triangles": 7440,
-        "bytes": 185600,
-        "sha256": "43017a99ebc0a25eead95616a0a1c368fb8e32c24e2fb0939fe6b1ef0f2d2f23",
+        "bytes": 185596,
+        "sha256": "63df431917a75d58e2baacf389655d0abd66eeb1da113833729136bac1fed395",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/hammer",
+    "id": "coral/hammer",
     "catalogId": "aqua-coral/hammer",
     "name": "Anchor hammer",
     "scientific": "Euphyllia ancora",
@@ -11948,30 +11948,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/hammer.lod0.glb",
+        "path": "models/coral/hammer.lod0.glb",
         "triangles": 300240,
-        "bytes": 1435484,
-        "sha256": "69a145003144668247818e25c412b69f6c2af26c0c8b5e719626e0cd4a87d9f6",
+        "bytes": 1435480,
+        "sha256": "2f9367e1bd0bfa3b45fd7d10d288d34c124e2e30c7a28a801bead0b48be8f690",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/hammer.lod1.glb",
+        "path": "models/coral/hammer.lod1.glb",
         "triangles": 16320,
-        "bytes": 133768,
-        "sha256": "76a2e1bfd5f7923dd583b4def12c8ae087ca25298b6ada482a0e43dea95c498c",
+        "bytes": 133764,
+        "sha256": "d9b3fa5fdeeb4b3110a1616086cad6aa01f1c8be16e135e46f85369c4f09c8e5",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/hammer.lod2.glb",
+        "path": "models/coral/hammer.lod2.glb",
         "triangles": 7280,
-        "bytes": 67072,
-        "sha256": "800fb4cb373ae06b9fed113942eaf13c496f211ab2b4c1dd1d258018c1ebe4f0",
+        "bytes": 67064,
+        "sha256": "9c9cbabe00c6607681d5e460527db01733d206022e1791e75966c9ce7352f30d",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/hedgehog",
+    "id": "coral/hedgehog",
     "catalogId": "aqua-coral/hedgehog",
     "name": "Hedgehog plates",
     "scientific": "Echinopora lamellosa",
@@ -11982,30 +11982,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/hedgehog.lod0.glb",
+        "path": "models/coral/hedgehog.lod0.glb",
         "triangles": 414404,
-        "bytes": 4530676,
-        "sha256": "d4c7c19b3e3f5bc62c5cdb69e6daa3d2ceb415863c0fff698c7977069309c8d8",
+        "bytes": 4530672,
+        "sha256": "79f4dd6d54108f1c1063ca8cac797f2fe59f1a6a1ce306d593ec1f5e85606b55",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/hedgehog.lod1.glb",
+        "path": "models/coral/hedgehog.lod1.glb",
         "triangles": 16412,
-        "bytes": 419264,
-        "sha256": "7aa7bd356651e89257ea7138162dd9b08088777cb0c20bc00487b55882a6fbc6",
+        "bytes": 419256,
+        "sha256": "f1da0a4ecd340a8c5c37ba887a6c0d5c09b18945c966642b1480a4390036bf5f",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/hedgehog.lod2.glb",
+        "path": "models/coral/hedgehog.lod2.glb",
         "triangles": 4288,
-        "bytes": 116692,
-        "sha256": "8de5312c4d928e778a3bd0e17a122aea1999f1fbeed6bf30283e55b3e0f7cade",
+        "bytes": 116688,
+        "sha256": "5ab869bbd08e7b03737cf2465b40287918659b2eebbe0f84edb85efc0943ecf2",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/honeycomb",
+    "id": "coral/honeycomb",
     "catalogId": "aqua-coral/honeycomb",
     "name": "Honeycomb",
     "scientific": "Favites pentagona",
@@ -12016,30 +12016,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/honeycomb.lod0.glb",
+        "path": "models/coral/honeycomb.lod0.glb",
         "triangles": 248832,
-        "bytes": 339864,
-        "sha256": "1135db26a4d7c57d4f93550470bba9385ed9e868e087de557a7909d1400e0cc9",
+        "bytes": 339856,
+        "sha256": "c906d0fc817350d6bac5f35977f803f406108a4d51b4a9c118de714f15c4a883",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/honeycomb.lod1.glb",
+        "path": "models/coral/honeycomb.lod1.glb",
         "triangles": 16236,
-        "bytes": 66652,
-        "sha256": "f71c12566a3672352edae4f9353c9b18c6d6922f6ee59fa690f879d965583eba",
+        "bytes": 66648,
+        "sha256": "8258d9392e6c7ac7a0d7b0abec56e5feb17cabd638365ffba9b9e7af16a215ec",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/honeycomb.lod2.glb",
+        "path": "models/coral/honeycomb.lod2.glb",
         "triangles": 6636,
-        "bytes": 35964,
-        "sha256": "05b3b67137f075a8e268e8c19375d9565423fb712d5abdf33edbbab5e4db028d",
+        "bytes": 35960,
+        "sha256": "2b8c6809f6e464ed57edadbcca131ca07518bece1ab89db9d992ffdbd9d64ade",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/maze",
+    "id": "coral/maze",
     "catalogId": "aqua-coral/maze",
     "name": "Maze brain",
     "scientific": "Platygyra daedalea",
@@ -12050,30 +12050,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/maze.lod0.glb",
+        "path": "models/coral/maze.lod0.glb",
         "triangles": 155648,
-        "bytes": 4063568,
-        "sha256": "bd4d40860811eff8e4014f3b7854ace3b89b8c55979614cf13847afe961643c3",
+        "bytes": 4063564,
+        "sha256": "de3719ea90763dff15c1c36ece9a7115d0d25dff2333938f6f4520413d078a39",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/maze.lod1.glb",
+        "path": "models/coral/maze.lod1.glb",
         "triangles": 16320,
-        "bytes": 333532,
-        "sha256": "994487a1798f45fcb26ddb1d3509e7dd1691e884096361b6d86ef42673049ee5",
+        "bytes": 333524,
+        "sha256": "bece51c3a0a3d0356e54b46ba7723551a6d08bec38c9bc867026bd143555d419",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/maze.lod2.glb",
+        "path": "models/coral/maze.lod2.glb",
         "triangles": 7440,
-        "bytes": 154532,
-        "sha256": "691668b27c095651e5e2aeaee83cb328bbbf02c0b1499f2222cd006e30dc6f14",
+        "bytes": 154524,
+        "sha256": "905ea79b9658a98fa475fde4526988281e62d4cdabc1df834f66eea08a648b17",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/millepora",
+    "id": "coral/millepora",
     "catalogId": "aqua-coral/millepora",
     "name": "Rose millepora",
     "scientific": "Acropora millepora",
@@ -12084,30 +12084,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/millepora.lod0.glb",
+        "path": "models/coral/millepora.lod0.glb",
         "triangles": 2162976,
-        "bytes": 1968456,
-        "sha256": "e58d1dd9062f5820886cb2b84c229543061beed3afbbbaedfc49c7d736dce391",
+        "bytes": 1968452,
+        "sha256": "622e81e16150c42809373e10de2d6f11f3e1b8e46de7add2fa4574b8cf325079",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/millepora.lod1.glb",
+        "path": "models/coral/millepora.lod1.glb",
         "triangles": 16496,
-        "bytes": 501668,
-        "sha256": "0d2ad57c5a37cdf0c2fc85975a8b49dbbf0b491693be77b9d0ae7c158d25b433",
+        "bytes": 501664,
+        "sha256": "900e50d56a34bb99f32c06c2d9a10aa8c01198b9d33a926054a39b0b56f09ee2",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/millepora.lod2.glb",
+        "path": "models/coral/millepora.lod2.glb",
         "triangles": 5296,
-        "bytes": 192540,
-        "sha256": "33a57d18119deb0b53bbf87e354dea71e4ce6dc1c3499fa35c3834410a5e10df",
+        "bytes": 192536,
+        "sha256": "82c031b321873a21daf1eb17df5b83c81b04268f7e59e26f1a3367c450bde8e5",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/mushroom",
+    "id": "coral/mushroom",
     "catalogId": "aqua-coral/mushroom",
     "name": "Mushroom coral",
     "scientific": "Fungia fungites",
@@ -12118,30 +12118,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/mushroom.lod0.glb",
+        "path": "models/coral/mushroom.lod0.glb",
         "triangles": 87024,
-        "bytes": 1759364,
-        "sha256": "66e65dbb50eb1f7373d4d6d971890c66ce4064c9aa49dd2ef66b8518d981f080",
+        "bytes": 1759360,
+        "sha256": "0757361ff136ada8157e0b3693b75b13ffba2ba6c99764f71f45ef543a91bdd0",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/mushroom.lod1.glb",
+        "path": "models/coral/mushroom.lod1.glb",
         "triangles": 16128,
-        "bytes": 334380,
-        "sha256": "b39d4629c1cefa1c375ca268203d7de3e4c3bafdc7331af24bd1789058eac69c",
+        "bytes": 334372,
+        "sha256": "0fb5cf47ae1c509168bb6d9175e4490370eb4fbfd67416cb37d4d4099d8a0ee4",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/mushroom.lod2.glb",
+        "path": "models/coral/mushroom.lod2.glb",
         "triangles": 7056,
-        "bytes": 150584,
-        "sha256": "8f302bc2f8ef6c210a3a318a42743e3a1476009b811171f05db2a27472e29e31",
+        "bytes": 150576,
+        "sha256": "1810a442ca83e1203d613e4e16ac2eab7187590867366796d55f4c6e574b32bc",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/red-sea-fan",
+    "id": "coral/red-sea-fan",
     "catalogId": "aqua-coral/red-sea-fan",
     "name": "Red sea fan",
     "scientific": "Gorgonia • branching fan",
@@ -12152,30 +12152,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/red-sea-fan.lod0.glb",
+        "path": "models/coral/red-sea-fan.lod0.glb",
         "triangles": 16016,
-        "bytes": 546160,
-        "sha256": "5330b76e7943608eb9b23f4e495047c2fa6efefd1849eeee758d5ccd992c60c2",
+        "bytes": 546156,
+        "sha256": "fd12db3d8024f5654bd40c1f13e224e760ea8a384068614ebe3e6457f446116e",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/red-sea-fan.lod1.glb",
+        "path": "models/coral/red-sea-fan.lod1.glb",
         "triangles": 12414,
-        "bytes": 423696,
-        "sha256": "3b5fd367340cb24044b8b8d988d5be850f9ad5b137a4ffab675c612cb7751afe",
+        "bytes": 423688,
+        "sha256": "33f679fe40812877eb37af2852ff9d4b1a1ee5a264b80588810c58fc05b7709a",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/red-sea-fan.lod2.glb",
+        "path": "models/coral/red-sea-fan.lod2.glb",
         "triangles": 6600,
-        "bytes": 226012,
-        "sha256": "42b22ed13b1c06d09066bfe836282ec372858c4d55ce2ec971277d0a157b8b54",
+        "bytes": 226008,
+        "sha256": "ae2b42e13e488768f2dd212714b471d7fd7765cdd5c6198ed2d5bc7ba536e19e",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/sarcophyton",
+    "id": "coral/sarcophyton",
     "catalogId": "aqua-coral/sarcophyton",
     "name": "Toadstool leather",
     "scientific": "Sarcophyton",
@@ -12186,30 +12186,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/sarcophyton.lod0.glb",
+        "path": "models/coral/sarcophyton.lod0.glb",
         "triangles": 336640,
-        "bytes": 231620,
-        "sha256": "cbe01944ac7cc7458499b1cf47f08c180bd9b589e9e030cc1aa700352fd814dc",
+        "bytes": 231612,
+        "sha256": "fd7a89b3c1a773e9837e1edd3888a52016befcc4974db089742aeca9028bee56",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/sarcophyton.lod1.glb",
+        "path": "models/coral/sarcophyton.lod1.glb",
         "triangles": 16000,
-        "bytes": 85020,
-        "sha256": "d5896e62c822c9789163b80f41a313b59515afb5f0f26681a8f6534349ef7e4f",
+        "bytes": 85016,
+        "sha256": "f5a3e392643df92b9beca70249aedf9f60d9e8f878d2b40fa7022bbb7685502e",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/sarcophyton.lod2.glb",
+        "path": "models/coral/sarcophyton.lod2.glb",
         "triangles": 7360,
-        "bytes": 38520,
-        "sha256": "9a69989f95a9122d7c45902b98d3114150eaaa03342394c111b2a8704b94d75e",
+        "bytes": 38516,
+        "sha256": "78a0b9cb5b1ed988791da92971723ef71fce078412553e295d980de1b179ecd2",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/scroll",
+    "id": "coral/scroll",
     "catalogId": "aqua-coral/scroll",
     "name": "Yellow scroll",
     "scientific": "Turbinaria reniformis",
@@ -12220,30 +12220,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/scroll.lod0.glb",
+        "path": "models/coral/scroll.lod0.glb",
         "triangles": 805432,
-        "bytes": 5218652,
-        "sha256": "0a451e5c01b9f9705190df44b17543cc6ee352d0903d4fed8b081d718b632a3e",
+        "bytes": 5218648,
+        "sha256": "1f46ead79aec19dea7a82a07afe0dda6efd64270612632d9a8eba6348e98d060",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/scroll.lod1.glb",
+        "path": "models/coral/scroll.lod1.glb",
         "triangles": 16496,
-        "bytes": 421384,
-        "sha256": "13b0042df1152aa08a9afaca0a1cfdf28bcfd6baf7ef8faefe7957cb58318452",
+        "bytes": 421380,
+        "sha256": "d0fdf0eeb734ecf24e847389559392606060df46df5b151f770b9bc58caa6d69",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/scroll.lod2.glb",
+        "path": "models/coral/scroll.lod2.glb",
         "triangles": 4880,
-        "bytes": 132228,
-        "sha256": "654e8dbc62159655e4fd3f54e291056c49095327ecb23571bc7d45eed1481306",
+        "bytes": 132220,
+        "sha256": "7d67c6d080fd7aaa5bcdca3311f79f5352ea09cd74abf58a43bf3c19f9848c8c",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/staghorn",
+    "id": "coral/staghorn",
     "catalogId": "aqua-coral/staghorn",
     "name": "Staghorn",
     "scientific": "Acropora cervicornis",
@@ -12254,30 +12254,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/staghorn.lod0.glb",
+        "path": "models/coral/staghorn.lod0.glb",
         "triangles": 1017696,
-        "bytes": 954780,
-        "sha256": "d2826a7fa7bc90b3f047b356aaf0172e7546673d98d2ce82d22416dc667b7fcd",
+        "bytes": 954776,
+        "sha256": "7dfc2caa81bed9ed0783b1df17427a2f2f3fd439a6309514c080b102663ee5d5",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/staghorn.lod1.glb",
+        "path": "models/coral/staghorn.lod1.glb",
         "triangles": 11280,
-        "bytes": 333620,
-        "sha256": "eaf36629e91703c316296a7c67c39053bd1f494f50c4b8a270a4a20061906c2f",
+        "bytes": 333616,
+        "sha256": "ebbb1b294474275b0f0c3779a8ca887f40098d09c577f60bac48c335cbd608e8",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/staghorn.lod2.glb",
+        "path": "models/coral/staghorn.lod2.glb",
         "triangles": 2608,
-        "bytes": 97188,
-        "sha256": "d8e2d97a88ded8294bcdefb3981f929f3c0f893bd04cb1faa62868a5a908268f",
+        "bytes": 97180,
+        "sha256": "d963265215609b795a95776496797bca348fe393de3bea666746b7dca775076f",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/star",
+    "id": "coral/star",
     "catalogId": "aqua-coral/star",
     "name": "Lesser star",
     "scientific": "Cyphastrea serailia",
@@ -12288,30 +12288,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/star.lod0.glb",
+        "path": "models/coral/star.lod0.glb",
         "triangles": 248832,
-        "bytes": 252892,
-        "sha256": "7aaa31f76bf4cc540b73782f69045ddfd15786fc3eaffe9039791f0a5564be65",
+        "bytes": 252884,
+        "sha256": "e1a973f70a6c82d1e2af538060e7428cd2cfd9c2041a6385e8588c0370e2071b",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/star.lod1.glb",
+        "path": "models/coral/star.lod1.glb",
         "triangles": 15936,
-        "bytes": 71456,
-        "sha256": "82ba00d5d3358bf8dd6728851a6019d2d02c6d6fd3f628291da6da6707642775",
+        "bytes": 71448,
+        "sha256": "ea58b7809969ba43eefb6d55b88bdcb7bf12b4370d7ca9667fe3eb67de6f4acf",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/star.lod2.glb",
+        "path": "models/coral/star.lod2.glb",
         "triangles": 6096,
-        "bytes": 43828,
-        "sha256": "93ba178f1cd54ca010da65f871465245e0eade5d9e70932aedade00e51187b0c",
+        "bytes": 43824,
+        "sha256": "3c974c8461a8266ae1c6bf610c4e7c914547f8bc83bf34e6f6ea8e761295c5ca",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/star-polyps",
+    "id": "coral/star-polyps",
     "catalogId": "aqua-coral/star-polyps",
     "name": "Green star polyps",
     "scientific": "Octocorallia • star mat",
@@ -12322,30 +12322,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/star-polyps.lod0.glb",
+        "path": "models/coral/star-polyps.lod0.glb",
         "triangles": 167808,
-        "bytes": 207152,
-        "sha256": "c2eec59190dd947c894832f792d4c36fe2894ebcdcdacb9dbd66be6d6bd41e56",
+        "bytes": 207144,
+        "sha256": "501c69ea662c2a9337408a503c321fb0088422b39dfb780e4a668ee36bd17387",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/star-polyps.lod1.glb",
+        "path": "models/coral/star-polyps.lod1.glb",
         "triangles": 16416,
-        "bytes": 69388,
-        "sha256": "d10223d8cd34c6d58b6160ca3e0184b81231e26fbee0863cf30117898ed78cfa",
+        "bytes": 69380,
+        "sha256": "138cf72609a5635a4e0132fb0fd54da07ec85b307e2ca25e5aa4ce7a975eb52e",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/star-polyps.lod2.glb",
+        "path": "models/coral/star-polyps.lod2.glb",
         "triangles": 6944,
-        "bytes": 27652,
-        "sha256": "860b2fc197ee0eee504283ccc24c030d75fb0fa9c337f1bd2ab6599a2ff8c5b5",
+        "bytes": 27648,
+        "sha256": "8c0d90d3bc14253648896b162f1996e0dcc3e75e27d13c8887afa6c5b2a2f4a1",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/sun",
+    "id": "coral/sun",
     "catalogId": "aqua-coral/sun",
     "name": "Orange cup",
     "scientific": "Tubastraea coccinea",
@@ -12356,30 +12356,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/sun.lod0.glb",
+        "path": "models/coral/sun.lod0.glb",
         "triangles": 377568,
-        "bytes": 1217216,
-        "sha256": "96b699c713d6dc73c60a1d53cfafa345affa196f539d8e7123b86485937396e7",
+        "bytes": 1217212,
+        "sha256": "4b425ed807f52116aacfcd9c8170b40010cd3f89d55ae37edf7cb5e4c793fc4d",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/sun.lod1.glb",
+        "path": "models/coral/sun.lod1.glb",
         "triangles": 15264,
-        "bytes": 106540,
-        "sha256": "491e5f28b4e3a5def18e27d97545a420ddce378a2d3ea429f42f134e248df8b9",
+        "bytes": 106536,
+        "sha256": "e4c27ef3fcd862a033eaa6f78f3a572a8d6badce72589476594aab84c23f08f7",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/sun.lod2.glb",
+        "path": "models/coral/sun.lod2.glb",
         "triangles": 7408,
-        "bytes": 56412,
-        "sha256": "843f705892ae61ed4827436624320ea31e2bae5ced667dc02038f68d08d8f3b2",
+        "bytes": 56404,
+        "sha256": "839037eeabcb8533974aacd27b402f5749dbff7decce7caa9d388f024b7c0d08",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/table",
+    "id": "coral/table",
     "catalogId": "aqua-coral/table",
     "name": "Table coral",
     "scientific": "Acropora hyacinthus",
@@ -12390,30 +12390,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/table.lod0.glb",
+        "path": "models/coral/table.lod0.glb",
         "triangles": 3131994,
-        "bytes": 7951772,
-        "sha256": "9a191219fcfd9a3949e3e8c124562e121083714e61ed830c28cdc2f97fa15b06",
+        "bytes": 7951764,
+        "sha256": "e9bf1d0471d1912e5518bfc0f4fe5904849d84a1bf02a66bde416219ee04fa22",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/table.lod1.glb",
+        "path": "models/coral/table.lod1.glb",
         "triangles": 16144,
-        "bytes": 623204,
-        "sha256": "a2120786c0ae12d564662e9c626fe3b4341c3a9cc5eb8392e961418da6df6c46",
+        "bytes": 623200,
+        "sha256": "52cd5e2a791b7e097e52b60402505e05f7b61816f83a2ab2da1f6075b7ce2fd1",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/table.lod2.glb",
+        "path": "models/coral/table.lod2.glb",
         "triangles": 7398,
-        "bytes": 391628,
-        "sha256": "128590f22ebb11df95bc21015e63cbf2b25864a2d4a4fe5967127df6014313a2",
+        "bytes": 391624,
+        "sha256": "09c1199bee11fec842831f6bc20bcf621b9b809f6879bddee22e58870a9af048",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/torch",
+    "id": "coral/torch",
     "catalogId": "aqua-coral/torch",
     "name": "Gold torch",
     "scientific": "Euphyllia glabrescens",
@@ -12424,30 +12424,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/torch.lod0.glb",
+        "path": "models/coral/torch.lod0.glb",
         "triangles": 181008,
-        "bytes": 973100,
-        "sha256": "230bd53c4949e6365ccfa20f5f77decafc6105ec378c3f886fe95f2e29e0b9fe",
+        "bytes": 973092,
+        "sha256": "7c761236f657de89895a7f8dd8825fc82fefe7f3f6de9cd7049cbe8f7c1cd4cb",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/torch.lod1.glb",
+        "path": "models/coral/torch.lod1.glb",
         "triangles": 15888,
-        "bytes": 138040,
-        "sha256": "b37eddca84fa6eb100e554f346c295afce963dd8f674a004785b4744d59d0a7e",
+        "bytes": 138032,
+        "sha256": "afc893b2b04b9033e8eab4ddb656c2d579eafa01e8dc20e3811a4b77daa3dbd7",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/torch.lod2.glb",
+        "path": "models/coral/torch.lod2.glb",
         "triangles": 6784,
-        "bytes": 62784,
-        "sha256": "9f94180260cd28fd6808b2e2dfe7291562af7c70d19db408be791e2c25efb707",
+        "bytes": 62780,
+        "sha256": "8b33ab489f5b10a145b4a694428c2e81ce7e270d912a69679d788c233d84bf29",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/whorl",
+    "id": "coral/whorl",
     "catalogId": "aqua-coral/whorl",
     "name": "Red whorl",
     "scientific": "Montipora capricornis",
@@ -12458,30 +12458,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/whorl.lod0.glb",
+        "path": "models/coral/whorl.lod0.glb",
         "triangles": 602424,
-        "bytes": 3188608,
-        "sha256": "8431ccfb3f3fa7709c7976d873aff6ee673ab0d126b13f1880683ba589ca1f21",
+        "bytes": 3188604,
+        "sha256": "44afaa911090459408cb419d1ccfeaa9476f3444b7f462f31564d9843dcc6386",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/whorl.lod1.glb",
+        "path": "models/coral/whorl.lod1.glb",
         "triangles": 16344,
-        "bytes": 412892,
-        "sha256": "39d4d87c53edf676de33625a1997e04a0e6013271515296566337180e7da0cdf",
+        "bytes": 412884,
+        "sha256": "e1c5c0a157a79af203015835f0fa0fa026db995b6f21fd6a24a7757efb8350df",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/whorl.lod2.glb",
+        "path": "models/coral/whorl.lod2.glb",
         "triangles": 3104,
-        "bytes": 85572,
-        "sha256": "09148c159d56050343107772297c9fc389b5b4dac4e5846bccfb9a03c9460eac",
+        "bytes": 85568,
+        "sha256": "c8267a4ba36bfc72b2071bb015d967dd9e8243ca8ab85e23bd086500330841db",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/xenia",
+    "id": "coral/xenia",
     "catalogId": "aqua-coral/xenia",
     "name": "Pulsing Xenia",
     "scientific": "Xenia",
@@ -12492,30 +12492,30 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/xenia.lod0.glb",
+        "path": "models/coral/xenia.lod0.glb",
         "triangles": 140544,
-        "bytes": 291988,
-        "sha256": "cd7446bac53f10b08b5dc25fec895d868e7c3192f645c12b2734ff9cfbdf62de",
+        "bytes": 291980,
+        "sha256": "71acf16e937d5fee01fa851bd78c0ff95aa628fcbb00a8956c00711fd6883df8",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/xenia.lod1.glb",
+        "path": "models/coral/xenia.lod1.glb",
         "triangles": 15108,
-        "bytes": 76652,
-        "sha256": "8bd3a553e0e266f2143522fc8a281e4a40bb482fd7b513d581b72c3fcb1a82cf",
+        "bytes": 76648,
+        "sha256": "ecfbcee37854e43155d193e860e6b4cd948fcda6440064ab1e2196a6fa4712a4",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/xenia.lod2.glb",
+        "path": "models/coral/xenia.lod2.glb",
         "triangles": 6914,
-        "bytes": 28044,
-        "sha256": "0010c97c305834bdd55919e5654e791f500413e81276e05017afb4d7d24e49b8",
+        "bytes": 28036,
+        "sha256": "a1d8153f097e95bb9ae9ef133c5ea4df69b5000e50e2363a24aaa60b5e99b580",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "homer-coral/zoanthids",
+    "id": "coral/zoanthids",
     "catalogId": "aqua-coral/zoanthids",
     "name": "Zoanthid garden",
     "scientific": "Zoantharia",
@@ -12526,24 +12526,24 @@
     "motion": "Current",
     "levels": [
       {
-        "path": "models/homer-coral/zoanthids.lod0.glb",
+        "path": "models/coral/zoanthids.lod0.glb",
         "triangles": 138656,
-        "bytes": 253400,
-        "sha256": "0d0385b673f108c801588ea2fc7d6484f473bdcd8736cba98cf372b9bf679e92",
+        "bytes": 253396,
+        "sha256": "d504490c6e70d69cc8a017fceb5678e7f9eb6aa088ac1fbf13301a33d7e26469",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/zoanthids.lod1.glb",
+        "path": "models/coral/zoanthids.lod1.glb",
         "triangles": 16256,
-        "bytes": 71000,
-        "sha256": "c7820ef7da1e13eec7e3876973f54e51fa9222db343f17cc61fe06133dfdb19d",
+        "bytes": 70996,
+        "sha256": "55fdbe20bd5dbab1c92ceb74000de2df0fcdb38e565cf781d739e09d979acf47",
         "textureBytes": 0
       },
       {
-        "path": "models/homer-coral/zoanthids.lod2.glb",
+        "path": "models/coral/zoanthids.lod2.glb",
         "triangles": 7064,
-        "bytes": 25928,
-        "sha256": "8e5575e3b3791e1478b0144b354ab7b6dbf1f345d0d4c5986471292c0e707078",
+        "bytes": 25920,
+        "sha256": "f532ac7cb25bcaf3c2e59ce555c355e33394f8795572a049a9dc056585954f19",
         "textureBytes": 0
       }
     ]
@@ -19326,8 +19326,8 @@
     ]
   },
   {
-    "id": "plant2/azolla",
-    "catalogId": "plant2/azolla",
+    "id": "plant/azolla",
+    "catalogId": "plant/azolla",
     "name": "Red water fern",
     "scientific": "Azolla filiculoides",
     "kind": "plant",
@@ -19340,31 +19340,31 @@
     "motion": "Floating foliage and root sway",
     "levels": [
       {
-        "path": "models/plant2/azolla.lod0.glb",
+        "path": "models/plant/azolla.lod0.glb",
         "triangles": 28140,
-        "bytes": 1085800,
-        "sha256": "3f74472dfb22ec42ed91de742f689a7a6a92b81f6da1c4b9525478d42fbbc11d",
+        "bytes": 1085796,
+        "sha256": "bf18fd1b8675051f8fb38553b4b8fb0e6d2d64dd85b3956bb2d0a0415bc77701",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/azolla.lod1.glb",
+        "path": "models/plant/azolla.lod1.glb",
         "triangles": 5670,
-        "bytes": 307868,
-        "sha256": "91a383fe0a4ea9b302656cd152e56dc4d44312de9d631ac0874c627053b8c30d",
+        "bytes": 307864,
+        "sha256": "32fd83aa58d0b284d1e1a94e936e0969714bdfcdda941018f7e145dfa127aa1b",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/azolla.lod2.glb",
+        "path": "models/plant/azolla.lod2.glb",
         "triangles": 5418,
-        "bytes": 298964,
-        "sha256": "85a9ba146ecf3465a859a0d5269e0ec6a230c04ee8b03f5fc369e4cc07788389",
+        "bytes": 298960,
+        "sha256": "066062f78c2da181c9410eecb4e7716c69a590b61a1ec9dc0e83253e99698d4f",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "plant2/bulrush",
-    "catalogId": "plant2/bulrush",
+    "id": "plant/bulrush",
+    "catalogId": "plant/bulrush",
     "name": "Common bulrush",
     "scientific": "Schoenoplectus lacustris",
     "kind": "plant",
@@ -19377,31 +19377,31 @@
     "motion": "Emergent stem sway",
     "levels": [
       {
-        "path": "models/plant2/bulrush.lod0.glb",
+        "path": "models/plant/bulrush.lod0.glb",
         "triangles": 4544,
-        "bytes": 191372,
-        "sha256": "09f8e364143e46870a4a360f3516c097050281176fc296f347a5aa13496d144c",
+        "bytes": 191368,
+        "sha256": "88c9c0d4c69775b915171c81ead97b2b6bdaa6b0cc6301b07b7664b93cba72f8",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/bulrush.lod1.glb",
+        "path": "models/plant/bulrush.lod1.glb",
         "triangles": 1792,
-        "bytes": 92504,
-        "sha256": "9eba5d656110784ebd6a25cde45f3a9e895144ed3dd6b776049d2422ae1db134",
+        "bytes": 92500,
+        "sha256": "8fd9d4376b1626848a8c4421130f02b00c86baabacfd881113da4003cad861ec",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/bulrush.lod2.glb",
+        "path": "models/plant/bulrush.lod2.glb",
         "triangles": 1440,
         "bytes": 78400,
-        "sha256": "0ac60a3ec3815bdcfc3e8ba89a5e10afe5dcfd5dbd5841843fd39c3751f43279",
+        "sha256": "8fbdd806036289150a68c37df6683a8eb300138be272cfe4e254b6be0c9d90bf",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "plant2/cattail",
-    "catalogId": "plant2/cattail",
+    "id": "plant/cattail",
+    "catalogId": "plant/cattail",
     "name": "Broadleaf cattail",
     "scientific": "Typha latifolia",
     "kind": "plant",
@@ -19414,31 +19414,31 @@
     "motion": "Emergent stem sway",
     "levels": [
       {
-        "path": "models/plant2/cattail.lod0.glb",
+        "path": "models/plant/cattail.lod0.glb",
         "triangles": 4290,
         "bytes": 149364,
-        "sha256": "5f5ba663e7ff779d8910cd8c8c14398c5e2543e5fdbe7d37b4dcc907cb80372c",
+        "sha256": "cecbc9d6690f93313fbe8fd1731179fbc2e54c984e99ba304d66e1ae45dc4a6a",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/cattail.lod1.glb",
+        "path": "models/plant/cattail.lod1.glb",
         "triangles": 920,
-        "bytes": 40928,
-        "sha256": "87a36eecc26663690443895586f6348652f87baf0b33d9e445048900e99a0238",
+        "bytes": 40924,
+        "sha256": "8797c1fe3dc9944bfd55080c8fa1ffed6f43549288fcb21285b5e8ef09b9e7e6",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/cattail.lod2.glb",
+        "path": "models/plant/cattail.lod2.glb",
         "triangles": 570,
-        "bytes": 28468,
-        "sha256": "b7caf55b79e0c8ad20e0536c15a5532f41a4d2096799764db0f015bb8fd70aa7",
+        "bytes": 28464,
+        "sha256": "c0ce07786e995c6665a040cb31fb38b7090d75951ca79a8d50bc8df99ccd128b",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "plant2/duckweed",
-    "catalogId": "plant2/duckweed",
+    "id": "plant/duckweed",
+    "catalogId": "plant/duckweed",
     "name": "Common duckweed",
     "scientific": "Lemna minor",
     "kind": "plant",
@@ -19451,31 +19451,31 @@
     "motion": "Floating foliage and root sway",
     "levels": [
       {
-        "path": "models/plant2/duckweed.lod0.glb",
+        "path": "models/plant/duckweed.lod0.glb",
         "triangles": 14144,
         "bytes": 505756,
-        "sha256": "95cd2a9f290d5d1bf842ef0f1b93d8cabf2383107e76fdff0cde8bb7d641f0d3",
+        "sha256": "eeb4f5ce566be3054fd2953cb6402cc9a416d2ea8a1bb65bb6aa424762f0c041",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/duckweed.lod1.glb",
+        "path": "models/plant/duckweed.lod1.glb",
         "triangles": 3432,
         "bytes": 153212,
-        "sha256": "31dfd7a196e85af58df37385befae551c8c539c2065a7ad4b236d1161730d5ff",
+        "sha256": "26069071cd8f0a51c15d04eccfac39a764bb68f7a03253e4d725d5c1af3c7374",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/duckweed.lod2.glb",
+        "path": "models/plant/duckweed.lod2.glb",
         "triangles": 2184,
-        "bytes": 106824,
-        "sha256": "52e138a8ff678cc7d1f113b7648d1a73e2a32a7fc056ff0a472e5d3c5db9c5f8",
+        "bytes": 106820,
+        "sha256": "f0fe8556b50c781524c540c9df53187736c10934ecbe57a9f84464349d6d5aac",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "plant2/frogbit",
-    "catalogId": "plant2/frogbit",
+    "id": "plant/frogbit",
+    "catalogId": "plant/frogbit",
     "name": "Amazon frogbit",
     "scientific": "Limnobium laevigatum",
     "kind": "plant",
@@ -19488,31 +19488,31 @@
     "motion": "Floating foliage and root sway",
     "levels": [
       {
-        "path": "models/plant2/frogbit.lod0.glb",
+        "path": "models/plant/frogbit.lod0.glb",
         "triangles": 20808,
-        "bytes": 803820,
-        "sha256": "c2e3c3b202d20cee91fede6af5510357cb7b6cfc6ae15cc11ecfcef9110eebec",
+        "bytes": 803816,
+        "sha256": "612bb6884999200aa8aeefbe412c641b57c8f12cafa508b910ff6f2620bd83b3",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/frogbit.lod1.glb",
+        "path": "models/plant/frogbit.lod1.glb",
         "triangles": 7074,
-        "bytes": 380448,
-        "sha256": "a3a977f2f7d3bd4b9f0ab3952dba9a104e54eef10cde44319c2a9a23a2527ee4",
+        "bytes": 380444,
+        "sha256": "bb7e97305c4eff76e959e8317f61dc0fbf04fa0b3b9224ef03ba061a6399395a",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/frogbit.lod2.glb",
+        "path": "models/plant/frogbit.lod2.glb",
         "triangles": 1296,
         "bytes": 59060,
-        "sha256": "3bb85f3701bf52d88f00873a0d7eaf898d3f1e83031f243bdf4c5349fb3aa046",
+        "sha256": "8eda87c05e6818b6fbbaebf94f9df28e04d57dd8a2de3eb9d49af91d9517f103",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "plant2/hyacinth",
-    "catalogId": "plant2/hyacinth",
+    "id": "plant/hyacinth",
+    "catalogId": "plant/hyacinth",
     "name": "Water hyacinth",
     "scientific": "Pontederia crassipes",
     "kind": "plant",
@@ -19525,31 +19525,31 @@
     "motion": "Floating foliage and root sway",
     "levels": [
       {
-        "path": "models/plant2/hyacinth.lod0.glb",
+        "path": "models/plant/hyacinth.lod0.glb",
         "triangles": 14616,
         "bytes": 645572,
-        "sha256": "4020d7c33e2e33e737547ed7c1d5bfd9266e315e11b0451c4b2e5b33feacccb2",
+        "sha256": "3e961729baf33070d0baac659035ec7dfdc2e98b10ab7ba56bec769d4ef527e2",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/hyacinth.lod1.glb",
+        "path": "models/plant/hyacinth.lod1.glb",
         "triangles": 6558,
         "bytes": 375060,
-        "sha256": "305f6066d7e87fd3f9c7103f17506219c02cd3352d3d383bd8aa8deeeba7237c",
+        "sha256": "030e1f3ff22382b0e11be52db18a533820355353d51c3fc28a2234b762255d1a",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/hyacinth.lod2.glb",
+        "path": "models/plant/hyacinth.lod2.glb",
         "triangles": 2490,
         "bytes": 130296,
-        "sha256": "b87ba9c580f0791b6f290e9ca41dd18a445c9d039d57d3851df6900fdaed66b5",
+        "sha256": "4d9e15e6c0cf1d529f4df43819f58bd4b7d364ae9f053f3e64d045ce63fc8b41",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "plant2/red-root",
-    "catalogId": "plant2/red-root",
+    "id": "plant/red-root",
+    "catalogId": "plant/red-root",
     "name": "Red root floater",
     "scientific": "Phyllanthus fluitans",
     "kind": "plant",
@@ -19562,31 +19562,31 @@
     "motion": "Floating foliage and root sway",
     "levels": [
       {
-        "path": "models/plant2/red-root.lod0.glb",
+        "path": "models/plant/red-root.lod0.glb",
         "triangles": 20580,
-        "bytes": 771172,
-        "sha256": "60659b452a2efa573bc977b030501c9454e143f4c8348f8225caddeb2462879c",
+        "bytes": 771168,
+        "sha256": "27c02a12c92e8754b0c9663bf0530c0b13acc6ac9d5efcd25efc75668f4063a4",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/red-root.lod1.glb",
+        "path": "models/plant/red-root.lod1.glb",
         "triangles": 6420,
-        "bytes": 336400,
-        "sha256": "8d42ab08ee4c4eca8a150c5746b57dbe69eada93b59a490ed1a2ad9ff08da049",
+        "bytes": 336396,
+        "sha256": "426c6176e561a53d0ee79724beb7db1cca8450063e1915dee86757f97c9eacdb",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/red-root.lod2.glb",
+        "path": "models/plant/red-root.lod2.glb",
         "triangles": 1260,
-        "bytes": 57268,
-        "sha256": "b502584329d27304c8f14c9514e31af33d6b746b04176f80c70d70b25a9a6b5f",
+        "bytes": 57264,
+        "sha256": "75c7584840dfd9571dfb35032b463203256a420262daf84e78f611dcbd3602eb",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "plant2/salvinia",
-    "catalogId": "plant2/salvinia",
+    "id": "plant/salvinia",
+    "catalogId": "plant/salvinia",
     "name": "Water spangles",
     "scientific": "Salvinia minima",
     "kind": "plant",
@@ -19599,31 +19599,31 @@
     "motion": "Floating foliage and root sway",
     "levels": [
       {
-        "path": "models/plant2/salvinia.lod0.glb",
+        "path": "models/plant/salvinia.lod0.glb",
         "triangles": 19208,
         "bytes": 719896,
-        "sha256": "7c5056cb4a85480887f822ecc37a49d0c99839591d4a58dfc42cefa76c2c037d",
+        "sha256": "55e85a79ee15dab1f20c07dbde463b37feda1a97737c952236847d35360e448d",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/salvinia.lod1.glb",
+        "path": "models/plant/salvinia.lod1.glb",
         "triangles": 5992,
-        "bytes": 314108,
-        "sha256": "fa2c86a88d44e69944b640fb0d189ccdf75db78203d5fbf5332708ad8868e662",
+        "bytes": 314104,
+        "sha256": "838c9165075da3fd7a967eb83c144f813df80d0f348030de3472d094eaf51a53",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/salvinia.lod2.glb",
+        "path": "models/plant/salvinia.lod2.glb",
         "triangles": 1176,
-        "bytes": 53584,
-        "sha256": "e6ab7b5b1c6402652910e9ee3b88b2923e8280100f60ab19f522dd3311cb8c6a",
+        "bytes": 53580,
+        "sha256": "4c77b01eae3f5bfca95e87c3322edf9271fb6f2962e1b46df61f7ba1199deca1",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "plant2/water-lettuce",
-    "catalogId": "plant2/water-lettuce",
+    "id": "plant/water-lettuce",
+    "catalogId": "plant/water-lettuce",
     "name": "Water lettuce",
     "scientific": "Pistia stratiotes",
     "kind": "plant",
@@ -19636,31 +19636,31 @@
     "motion": "Floating foliage and root sway",
     "levels": [
       {
-        "path": "models/plant2/water-lettuce.lod0.glb",
+        "path": "models/plant/water-lettuce.lod0.glb",
         "triangles": 16260,
-        "bytes": 637012,
-        "sha256": "49d8c20ecc26664ee05429fe098c39eb064afe2089e2a4c1210b8786b6149476",
+        "bytes": 637008,
+        "sha256": "1f491444670726571f609a4be804f98f0549238a207caba65811d69a17752820",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/water-lettuce.lod1.glb",
+        "path": "models/plant/water-lettuce.lod1.glb",
         "triangles": 5616,
         "bytes": 307816,
-        "sha256": "7b53e9fc1b0604b82f5dce5697e5b65ecfaa7f9984b3cb790a3140ada6475d3d",
+        "sha256": "8b33b2f62f607b189b7c13bb69baf48d842f413185ea89146c2d41c69eb92f77",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/water-lettuce.lod2.glb",
+        "path": "models/plant/water-lettuce.lod2.glb",
         "triangles": 1080,
-        "bytes": 48792,
-        "sha256": "12a51360e7eb142d9fa0ed30da9386b6551103b94f8b2095942e818152b50a92",
+        "bytes": 48788,
+        "sha256": "e1cbf057a98e1b6169dd97a12ac1e800931eca1242060300806d5cc39828e507",
         "textureBytes": 0
       }
     ]
   },
   {
-    "id": "plant2/white-lily",
-    "catalogId": "plant2/white-lily",
+    "id": "plant/white-lily",
+    "catalogId": "plant/white-lily",
     "name": "White water lily",
     "scientific": "Nymphaea alba",
     "kind": "plant",
@@ -19673,24 +19673,24 @@
     "motion": "Emergent stem sway",
     "levels": [
       {
-        "path": "models/plant2/white-lily.lod0.glb",
+        "path": "models/plant/white-lily.lod0.glb",
         "triangles": 14284,
         "bytes": 448560,
-        "sha256": "39097be99a6ef5d4387f6bea2a961ad0fb7968ea40de0c7bbad15c8f7c70b777",
+        "sha256": "3c769a1b57e420274122324287093d927f96a6ec3b127c5e07f5cf65bdbe800d",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/white-lily.lod1.glb",
+        "path": "models/plant/white-lily.lod1.glb",
         "triangles": 2334,
         "bytes": 88584,
-        "sha256": "b2f143f4d7f14fc784358319d7ecbac3f57520e746c2f8deb733f13e92a685d8",
+        "sha256": "3f9802ef50b0b7e9272f77982aa92ac8b379f3c23b77f9a1bfb1e05c898bcb41",
         "textureBytes": 0
       },
       {
-        "path": "models/plant2/white-lily.lod2.glb",
+        "path": "models/plant/white-lily.lod2.glb",
         "triangles": 1128,
         "bytes": 49880,
-        "sha256": "11b8c9b830cfa4f2056055284469fcc7e4d2c4e226d7bd064a3bf2e951836716",
+        "sha256": "82736592c9998412427656a84a93f17b95e0a3724084579d463e8cb86b847e6f",
         "textureBytes": 0
       }
     ]

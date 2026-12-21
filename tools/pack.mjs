@@ -2,7 +2,7 @@
 // glTF assets. Only the fields selected below are public.
 import {readFileSync,writeFileSync,mkdirSync,realpathSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {join,resolve,extname} from 'node:path';
+import {basename,join,resolve,extname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {Matrix4,Vector3,Quaternion,Color} from 'three';
@@ -13,6 +13,10 @@ import {textureBytes} from './texture.mjs';
 const source=realpathSync(process.argv[2]), raw=resolve(process.argv[3]);
 const root=fileURLToPath(new URL('../',import.meta.url));
 const hash=b=>createHash('sha256').update(b).digest('hex');
+// The authoring checkout prefixes its coral namespace with its own folder name
+// and versions its plant namespace. PolyAqua publishes them as coral/ and plant/.
+const checkout=new RegExp('^'+basename(source).toLowerCase()+'-');
+const publicId=id=>id.replace(checkout,'').replace(/^plant\d+\//,'plant/');
 const read=p=>JSON.parse(readFileSync(join(source,p)));
 const inventory=readFileSync(join(source,'aqua/LOD.tsv'),'utf8').trim().split(/\r?\n/);
 const header=inventory.shift().split('\t');
@@ -51,7 +55,7 @@ function credit(id,key) {
   if (id.startsWith('aquascaping/seiryu')) return 'Aquaria · MIT · object assets CC0 1.0';
   if (id.startsWith('aquascaping/')) return 'Rock · MIT · Poly Haven textures CC0 1.0';
   if (/^(kelp-fish|serenity)\//.test(id) && !id.endsWith('/vent')) return 'Kelp · mrdoob · MIT';
-  if (/^(treegen-shell|homer-coral|plant2)\//.test(id)) return 'Aqua · MIT · includes ProcThreeTree adaptations';
+  if (/^(treegen-shell|coral|plant)\//.test(id)) return 'Aqua · MIT · includes ProcThreeTree adaptations';
   return 'Aqua · Henry Luo · MIT';
 }
 const references=new Map([['habitat/acropora',[
@@ -250,14 +254,14 @@ function pack(info,r,start,count,level,file) {
 mkdirSync(join(root,'src/glsl'),{recursive:true});
 for(const row of rows) {
   if(tankOnly && !tank(row.id)) continue;
-  const id=row.id, key=row.catalog_id, file=id.replace('/','--')+'.json';
+  const id=publicId(row.id), key=row.catalog_id, file=row.id.replace('/','--')+'.json';
   if(!/^[a-z0-9_-]+\/[a-zA-Z0-9_-]+$/.test(id)) throw Error(id);
   const r=JSON.parse(readFileSync(join(raw,file)));
-  if(id!==r.id || (id!==barra && !registry[key])) throw Error(id);
-  const info={id,catalogId:key,name:row.label,scientific:row.scientific||registry[key].scientific||undefined,
+  if(row.id!==r.id || (row.id!==barra && !registry[key])) throw Error(id);
+  const info={id,catalogId:publicId(key),name:row.label,scientific:row.scientific||registry[key].scientific||undefined,
     kind:row.kind,family:r.family,habitat:r.habitat||undefined,credit:credit(id,key),
     variant:r.variant,sourceTextureBytes:+row.shared_texture_bytes,
-    references:references.get(id) || (/^(aqua-life|aqua-sea|aqua-plant|aqua-shell|treegen-shell|world-fish)\//.test(key)
+    references:references.get(row.id) || (/^(aqua-life|aqua-sea|aqua-plant|aqua-shell|treegen-shell|world-fish)\//.test(key)
       ? references.get(key.split('/')[1]) : undefined),
     flat:r.flat||undefined,polar:r.polar||undefined,frequency:r.frequency||undefined,
     motion:r.rigid?undefined:r.clip||(row.kind==='fish'?(r.crawler?'Crawl':'Swim'):

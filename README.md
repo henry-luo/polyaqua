@@ -2,7 +2,7 @@
 
 Explore **626 aquatic models** in your browser and download any one as a GLB. Rotate a flame angelfish, watch a turtle swim or inspect the structure of a branching coral. Each model comes in three levels of detail.
 
-**[Open PolyAqua](https://henry-luo.github.io/polyaqua/)** · **[Wiki](https://henry-luo.github.io/polyaqua/docs/wiki/)** · [Clownfish](https://henry-luo.github.io/polyaqua/#nachat-fish/kakurekumanomi) · [Axolotl](https://henry-luo.github.io/polyaqua/#aqua-life/axolotl) · [Red lionfish](https://henry-luo.github.io/polyaqua/#world-fish/pterois-volitans) · [Anchor hammer](https://henry-luo.github.io/polyaqua/#homer-coral/hammer)
+**[Open PolyAqua](https://henry-luo.github.io/polyaqua/)** · **[Wiki](https://henry-luo.github.io/polyaqua/docs/wiki/)** · [Clownfish](https://henry-luo.github.io/polyaqua/#nachat-fish/kakurekumanomi) · [Axolotl](https://henry-luo.github.io/polyaqua/#aqua-life/axolotl) · [Red lionfish](https://henry-luo.github.io/polyaqua/#world-fish/pterois-volitans) · [Anchor hammer](https://henry-luo.github.io/polyaqua/#coral/hammer)
 
 [![PolyAqua showing a flame angelfish with Swim and Glide controls](docs/viewer.png)](https://henry-luo.github.io/polyaqua/)
 
@@ -15,8 +15,8 @@ Choose **Freshwater Fish** or **Saltwater Fish** from the category list. Search 
 | [Flame angelfish](https://henry-luo.github.io/polyaqua/#aqua-sea/flame-angel) | [Green sea turtle](https://henry-luo.github.io/polyaqua/#aqua-sea/sea-turtle) | [Blueface angelfish](https://henry-luo.github.io/polyaqua/#aqua-sea/blueface-angel) | [Axolotl](https://henry-luo.github.io/polyaqua/#aqua-life/axolotl) |
 |:-:|:-:|:-:|:-:|
 | ![Flame angelfish](docs/cards/aqua-sea/flame-angel.webp) | ![Green sea turtle](docs/cards/aqua-sea/sea-turtle.webp) | ![Blueface angelfish](docs/cards/aqua-sea/blueface-angel.webp) | ![Axolotl](docs/cards/aqua-life/axolotl.webp) |
-| ![Bottlenose dolphin](docs/cards/aqua-sea/bottlenose.webp) | ![White water lily](docs/cards/plant2/white-lily.webp) | ![Longsnout seahorse](docs/cards/aqua-sea/seahorse.webp) | ![Skunk cleaner shrimp](docs/cards/aqua-sea/cleaner-shrimp.webp) |
-| [Bottlenose dolphin](https://henry-luo.github.io/polyaqua/#aqua-sea/bottlenose) | [White water lily](https://henry-luo.github.io/polyaqua/#plant2/white-lily) | [Longsnout seahorse](https://henry-luo.github.io/polyaqua/#aqua-sea/seahorse) | [Skunk cleaner shrimp](https://henry-luo.github.io/polyaqua/#aqua-sea/cleaner-shrimp) |
+| ![Bottlenose dolphin](docs/cards/aqua-sea/bottlenose.webp) | ![White water lily](docs/cards/plant/white-lily.webp) | ![Longsnout seahorse](docs/cards/aqua-sea/seahorse.webp) | ![Skunk cleaner shrimp](docs/cards/aqua-sea/cleaner-shrimp.webp) |
+| [Bottlenose dolphin](https://henry-luo.github.io/polyaqua/#aqua-sea/bottlenose) | [White water lily](https://henry-luo.github.io/polyaqua/#plant/white-lily) | [Longsnout seahorse](https://henry-luo.github.io/polyaqua/#aqua-sea/seahorse) | [Skunk cleaner shrimp](https://henry-luo.github.io/polyaqua/#aqua-sea/cleaner-shrimp) |
 
 | Category | Entries | Category | Entries |
 |---|---:|---|---:|

@@ -135,7 +135,7 @@ export function stage(canvas,ratio=Math.min(2,devicePixelRatio)) {
     const {info}=current;
     const {center,size}=shape;
     const polar=info.polar??(info.flat||info.id.includes('urchin')?.70:
-      info.id.includes('clam')||info.id.startsWith('plant2/')||info.kind==='sand'?.92:
+      info.id.includes('clam')||info.id.startsWith('plant/')||info.kind==='sand'?.92:
       info.kind==='fish'?1.47:1.20);
     const y=angle==='front'?Math.PI/2:angle==='side'?0:angle==='quarter'?.77:info.kind==='fish'?.23:.51;
     const direction=keep?camera.position.clone().sub(controls.target).normalize():

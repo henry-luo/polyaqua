@@ -126,8 +126,8 @@ await chrome(async(page,url)=>{
   await page.click('#wire');
   await checkClips(['Crawl','Idle'],1);
   for (const b of ['#spin','#spin','[data-angle=quarter]','#home','#info','dialog button']) await page.click(b);
-  await page.goto(url+'#homer-coral/star');
-  await ready('homer-coral/star',0);
+  await page.goto(url+'#coral/star');
+  await ready('coral/star',0);
   const initial=await checkFit();
   await page.hover('canvas');
   await page.mouse.wheel({deltaY:-250});
@@ -151,12 +151,12 @@ await chrome(async(page,url)=>{
   await checkOverlays();
   await page.click('#full');
   await page.setViewport({width:390,height:820,isMobile:true,hasTouch:true});
-  await page.goto(url+'#homer-coral/star');
-  await ready('homer-coral/star',0);
+  await page.goto(url+'#coral/star');
+  await ready('coral/star',0);
   await checkFit();
   for(const level of [1,2]) {
     await page.click('[data-level="'+level+'"]');
-    await ready('homer-coral/star',level);
+    await ready('coral/star',level);
     await checkFit();
   }
   await page.goto(url+'#aqua-life/bamboo-shrimp');

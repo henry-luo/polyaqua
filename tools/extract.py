@@ -20,13 +20,16 @@ if '--tank' in sys.argv:
     ids = []
     others = [key for key in others if key.startswith(('habitat/', 'habitat-fauna/'))]
 scratch = source / 'aqua/temp'
+prefix = source.name.upper()
 scratch.mkdir(exist_ok=True)
 
 def run(batch):
     with tempfile.TemporaryDirectory(dir=out) as tmp:
-        env = dict(os.environ, HOMER_CORAL_ROOT='../coral/', HOMER_SERENITY_ROOT='../serenity/',
-                   MEMTRACK_MODE='OFF', LAMBDA_TEMP_DIR=tmp, LAMBDA_LOG_DIR=tmp,
-                   HOMER_AQUA_LOD='auto', POLYAQUA_IDS=json.dumps(batch), POLYAQUA_OUT=str(out)+'/')
+        env = dict(os.environ, MEMTRACK_MODE='OFF', LAMBDA_TEMP_DIR=tmp, LAMBDA_LOG_DIR=tmp,
+                   POLYAQUA_IDS=json.dumps(batch), POLYAQUA_OUT=str(out)+'/', **{
+                       # The checkout's scripts read these under its own folder name.
+                       prefix + '_CORAL_ROOT': '../coral/', prefix + '_SERENITY_ROOT': '../serenity/',
+                       prefix + '_AQUA_LOD': 'auto'})
         proc = subprocess.run(['tools/lambda.sh','run','--no-log',script.name],
                               cwd=source / 'aqua',env=env,capture_output=True,text=True)
         missing = [key for key in batch if not (out / (key.replace('/','--')+'.json')).exists()]
