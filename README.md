@@ -6,7 +6,19 @@ Explore **626 aquatic models** in your browser and download any one as a GLB. Ro
 
 [![PolyAqua showing a flame angelfish with Swim and Glide controls](docs/viewer.png)](https://henry-luo.github.io/polyaqua/)
 
-PolyAqua publishes the model library from Aqua, developed in [Lambda Script](https://github.com/henry-luo/lambda). It joins [PolyPlant](https://github.com/henry-luo/polyplant) and [PolyFlora](https://github.com/henry-luo/polyflora) in the [PolyWorld](https://github.com/henry-luo/polyworld) family. The browser viewer uses [three.js](https://threejs.org). The models are ready to use independently of the original aquarium editor.
+PolyAqua is part of [PolyWorld](https://github.com/henry-luo/polyworld), an open library that aims to become the largest collection of procedural 3D models: photorealistic, physically and biologically accurate, modular, highly configurable, animated and rich in metadata, and as easy for AI agents to use as for people. PolyAqua publishes the model library of Aqua, PolyWorld's aquatic generator, developed in [Lambda Script](https://github.com/henry-luo/lambda), together with 30 corals and sponges grown by PolyWorld's coral generator and 10 floating and marginal plants grown by Plant. The browser viewer uses [three.js](https://threejs.org). The models are ready to use independently of the original aquarium editor.
+
+## What makes PolyAqua different
+
+| | |
+|---|---|
+| **Photorealistic** | Physically based glTF materials with normal maps and WebP textures. Coral colonies grow every branch and polyp and draw them as GPU instances. |
+| **True to life** | Scientific names, families and habitats for 437 fish, from freshwater species to reef and kelp forest fish, and for the invertebrates, corals, water plants and marine mammals. Model details link to photographs of the real animal or plant. |
+| **Animated** | 571 models move in the viewer, and 446 have a second motion, such as Glide alongside Swim. 488 animals also download as an animated GLB. Changing the level keeps the camera, motion and playback time. |
+| **Modular** | One catalog and one set of levels bring together Aqua's fish and scenery, PolyWorld's corals, Plant's water plants and credited community libraries. `catalogId` links each model to its entry in PolyWorld's shared catalog. |
+| **Ready to use** | Each level downloads as a static GLB, a transparent PNG and a three-view sheet. `src/aqua.js` loads any model into a three.js scene and poses its live animation. |
+| **Rich in metadata** | Every catalog record has a credit, a category, a family and a habitat, and every level its triangles, bytes, texture memory and SHA-256 digest. Each wiki page adds an article and facts from kingdom to diet. |
+| **Human and AI friendly** | A plain JSON catalog, Markdown wiki sources and stable IDs in every link, such as `#aqua-sea/flame-angel`. Links to replaced models open their current equivalents. |
 
 ## Find a model
 
@@ -30,6 +42,8 @@ Choose **Freshwater Fish** or **Saltwater Fish** from the category list. Search 
 **All categories** lists 626 distinct entries, including variants. Nine fish tagged for both habitats appear in both fish filters. The fish-shaped Taiyaki pastry is under Decorations.
 
 The [barramundi](https://henry-luo.github.io/polyaqua/#habitat-fauna/barramundi) appears in both fish filters. Try the [bubble-tip anemone](https://henry-luo.github.io/polyaqua/#habitat/bubble-tip-anemone) and [ribbon kelp](https://henry-luo.github.io/polyaqua/#habitat/ribbon-kelp) to see how currents move the tips while the bases stay anchored. Older tank links open their current equivalents.
+
+161 more aquatic models are on their way, among them river dolphins, otters and manatees, new marine species and 88 life stages.
 
 ## View and download
 
@@ -61,6 +75,31 @@ The wiki text is under the MIT license with the rest of PolyAqua. Each photo kee
 
 GLBs use metres and Y up. Swimmers face +X. Some large species use Aqua's aquarium display scale. Coral counts include the repeated branches and polyps. Use a reader with `EXT_mesh_gpu_instancing` for those colonies and `EXT_texture_webp` for WebP textures. Some small meshes still carry high-resolution maps. A reader may need to generate tangent space for normal maps.
 
+## Model standards
+
+PolyAqua follows [the standards that every PolyWorld model shares](https://github.com/henry-luo/polyworld#one-standard-for-every-model), with PolyPlant, PolyFlora and PolyAnimal.
+
+| | |
+|---|---|
+| **One catalog** | Each model has a stable ID, `<collection>/<name>`, and one entry in [PolyWorld's shared catalog](https://github.com/henry-luo/polyworld#one-catalog), named by `catalogId`. Variants such as the four discus color forms share an article and photo. |
+| **Levels of detail** | **L0 Full**, **L1 Game** and **L2 Mobile**, with budgets of 16,500 triangles for L1 and 7,500 for L2. The largest are 16,496 and 7,460. |
+| **Units and axes** | Metres, right-handed, Y up, with swimmers facing +X. A few large species use Aqua's aquarium display scale. |
+| **Format** | glTF 2.0 with physically based materials. Coral colonies use `EXT_mesh_gpu_instancing`, and textures use `EXT_texture_webp`. |
+| **Provenance** | Each GLB embeds its credit. [NOTICE.md](NOTICE.md) lists the sources and licenses of imported models, materials and code. |
+
+## Quality and testing
+
+PolyAqua goes through [PolyWorld's model QA](https://github.com/henry-luo/polyworld#model-qa-and-testing): automatic checks that measure every file, then a review by eye. [Build and test notes](docs/build.md) give the details.
+
+| Check | What it proves |
+|---|---|
+| **File integrity** | `npm test` checks IDs, credits, file lengths, SHA-256 digests, triangle counts including GPU instances, texture sizes, shader dependencies and preview files against the catalog. |
+| **glTF validation** | `npm run test:all` runs the Khronos glTF Validator on every GLB. |
+| **Render and motion** | `node tools/preview.mjs` renders every model at each level in two phases of its motion and checks the visible pixels. `node tools/motions.mjs` compares vertex positions, so the viewer offers a second motion only when it really differs from the first. |
+| **Viewer and wiki** | `npm run test:browser` checks the toolbar at desktop, tablet and phone widths, switches animation clips, validates 48 animated downloads and checks the wiki pages and the framed viewer. |
+| **Wiki** | `node tools/wiki.mjs --check` lists any entry without an article or a photo. |
+
+Tests cannot tell whether a fish looks right, so a model's appearance is reviewed separately from its files: against reference photographs, from the front, side and three-quarter views, at every level. The [wiki](https://henry-luo.github.io/polyaqua/docs/wiki/) shows each model beside a photo of the real species.
 ## Run locally
 
 With Node.js 22 or later, run `npm start` and open [localhost:8080](http://127.0.0.1:8080/). The viewer needs WebGL 2. The checked-in browser modules work offline. A full checkout includes about 865 MB of GLBs. The viewer fetches the chosen model and level on demand.
@@ -79,6 +118,17 @@ model.pose(0.5); // Call with elapsed seconds before each frame.
 ```
 
 The release includes the extracted geometry, shaders, previews, viewer and export tools. The upstream procedural builders and aquarium simulation run in the authoring checkout. [Build and test notes](docs/build.md) describe how the library is prepared and checked.
+
+## The PolyWorld family
+
+| Project | Subjects | Models |
+|---|---|---:|
+| [PolyPlant](https://github.com/henry-luo/polyplant) | Trees, shrubs, grasses, ferns, crops and climbers | 978 |
+| [PolyFlora](https://github.com/henry-luo/polyflora) | Flowers, succulents, cacti, orchids, wildflowers, mushrooms, cones and nuts | 1,194 |
+| [PolyAqua](https://github.com/henry-luo/polyaqua) | Fish, corals, invertebrates, marine mammals, water plants and aquarium scenery | 626 |
+| [PolyAnimal](https://github.com/henry-luo/polyanimal) | Insects, arachnids, molluscs, reptiles, amphibians, myriapods and crustaceans, with their life stages | 1,553 |
+
+PolyWorld's shared catalog holds 6,421 models, and 2,098 of them are still to be released. Coming soon are **PolyGarden**, to design gardens and walk through them, **PolyInterior**, with 600 interior designs from around the world, and **PolyStudio**, an offline editor for every PolyWorld model, developed in Lambda Script. [Read more on PolyWorld](https://github.com/henry-luo/polyworld#coming-soon).
 
 ## Licenses
 
