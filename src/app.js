@@ -9,6 +9,8 @@ const first=['aqua-sea/flame-angel','aqua-sea/sea-turtle','nachat-fish/kakurekum
   'homer-coral/hammer','aqua-sea/whale-shark','plant2/white-lily','aqua-sea/octopus',
   'aqua-sea/copperband-butterflyfish','aqua-sea/moon-jelly','world-fish/pterois-volitans','aquascaping/rock-arch'];
 const canvas=$('canvas');
+// A wiki page frames the viewer with ?embed: no library, header or downloads.
+const embed=document.documentElement.classList.contains('embed');
 let viewer;
 try {viewer=stage(canvas);} catch {canvas.hidden=true;}
 let selected,level=0,rows=[],filtered=[],active,request,wire=false,alpha=false,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -107,8 +109,11 @@ async function choose(row,l,write=true) {
   if(same && l===level && viewer?.model?.info===row && viewer.model.level===l) return;
   selected=row;level=l;
   if(!same) time=0;
+  const hash='#'+row.id+(l?'&lod='+l:'');
   if(!location.hash && !write) history.replaceState(null,'','#'+row.id);
-  if(write) history.pushState(null,'','#'+row.id+(l?'&lod='+l:''));
+  // A framed viewer must not add entries to the wiki page's history.
+  if(write) history[embed?'replaceState':'pushState'](null,'',hash);
+  $('#open-full').href='./'+hash;
   reveal();
   const asset=row.levels[l];
   document.title=row.name+' · PolyAqua';
@@ -123,7 +128,7 @@ async function choose(row,l,write=true) {
     el.href=address(asset);
     el.download=asset.path.split('/').at(-1);
   }
-  $('#wiki-link').href='docs/wiki/#'+row.id+(l?'&lod='+l:'');
+  $('#wiki-link').href='docs/wiki/'+row.id+'.html'+(l?'#lod='+l:'');
   $('#sheet').href='docs/views/'+row.id+'.webp';
   $('#animate').disabled=$('#photo').disabled=true;
   if(!same) showMotion(null);
@@ -200,7 +205,12 @@ $('#wire').onclick=()=>{
   $('#wire').setAttribute('aria-pressed',wire);
   $('#motion').hidden=wire||!$('#loading').hidden||!$('#fallback').hidden||!viewer?.model?.clips.length;
 };
-$('#full').onclick=()=>$('#full').setAttribute('aria-pressed',document.body.classList.toggle('wide'));
+$('#full').onclick=()=>{
+  if(!embed) return $('#full').setAttribute('aria-pressed',document.body.classList.toggle('wide'));
+  if(document.fullscreenElement) document.exitFullscreen();
+  else $('#stage').requestFullscreen?.().catch(()=>tell('Full screen is unavailable here.'));
+};
+if(embed) document.addEventListener('fullscreenchange',()=>$('#full').setAttribute('aria-pressed',!!document.fullscreenElement));
 $('#share').onclick=async()=>{
   try{await navigator.clipboard.writeText(location.href);tell('Model link copied');}
   catch{window.prompt('Copy model link',location.href);}
@@ -233,7 +243,7 @@ document.addEventListener('keydown',e=>{
     toggleLibrary(false);menu(false);
     if(document.body.classList.contains('wide')) $('#full').click();
   }
-  if(e.altKey || e.ctrlKey || e.metaKey || e.target.matches('input,select')) return;
+  if(embed || e.altKey || e.ctrlKey || e.metaKey || e.target.matches('input,select')) return;
   if(e.key==='/') {
     e.preventDefault();
     if(matchMedia('(max-width:860px)').matches) toggleLibrary(true);

@@ -76,7 +76,7 @@ await chrome(async(page,url)=>{
       clips:names.length>1?names.map((name,i)=>[name,String(i===selected)]):[]});
   }
   await ready('aqua-sea/flame-angel',0);
-  assert.equal(await page.$eval('#wiki-link',a=>a.href),url+'docs/wiki/#aqua-sea/flame-angel');
+  assert.equal(await page.$eval('#wiki-link',a=>a.href),url+'docs/wiki/aqua-sea/flame-angel.html');
   await checkClips(['Swim','Glide']);
   await page.click('#clips button:last-child');
   await checkClips(['Swim','Glide'],1);
@@ -117,7 +117,7 @@ await chrome(async(page,url)=>{
   for(const level of [2,1,0]) {
     await page.click('[data-level="'+level+'"]');
     await ready('aqua-life/axolotl',level);
-    assert.equal(await page.$eval('#wiki-link',a=>a.href),url+'docs/wiki/#aqua-life/axolotl'+(level?'&lod='+level:''));
+    assert.equal(await page.$eval('#wiki-link',a=>a.href),url+'docs/wiki/aqua-life/axolotl.html'+(level?'#lod='+level:''));
     await checkClips(['Crawl','Idle'],1);
   }
   await page.click('#wire');
@@ -183,18 +183,29 @@ await chrome(async(page,url)=>{
   await page.click('.item[data-id="aqua-sea/bottlenose"]');
   await ready('aqua-sea/bottlenose',1);
   assert(await page.evaluate(()=>document.body.scrollWidth<=innerWidth && document.body.scrollHeight<=innerHeight));
+  // The embedded viewer hides the editor chrome and links out with the same model and level.
+  await page.goto(url+'?embed#aqua-life/axolotl&lod=1');
+  await ready('aqua-life/axolotl',1);
+  assert(await page.evaluate(()=>getComputedStyle(document.querySelector('header')).display==='none' &&
+    getComputedStyle(document.querySelector('aside')).display==='none' && getComputedStyle(document.querySelector('#open-full')).display!=='none'));
+  assert.equal(await page.$eval('#open-full',a=>a.href),url+'#aqua-life/axolotl&lod=1');
+  // Older wiki links name the model in the hash and redirect to its static page.
   await page.goto(url+'docs/wiki/#aqua-life/axolotl&lod=2');
-  await page.waitForSelector('article:not([hidden])');
-  assert.equal(await page.$eval('.editor-link',a=>a.href),url+'#aqua-life/axolotl&lod=2');
-  assert.equal(await page.$eval('#detailName',el=>el.textContent),'Axolotl');
-  await page.$eval('#views',img=>img.decode());
+  await page.waitForFunction(()=>location.pathname.endsWith('/axolotl.html'));
+  await page.waitForSelector('h1');
+  assert.equal(page.url(),url+'docs/wiki/aqua-life/axolotl.html#lod=2');
+  assert.equal(await page.$eval('h1',el=>el.textContent),'Axolotl');
+  assert.deepEqual(await page.$$eval('.editor-link',links=>[...new Set(links.map(a=>a.href))]),[url+'#aqua-life/axolotl&lod=2']);
+  assert.equal(await page.$eval('section.model iframe',f=>f.src),url+'?embed#aqua-life/axolotl&lod=2');
+  assert(await page.$eval('section.views img',img=>fetch(img.src).then(r=>r.ok)));
+  assert(await page.$eval('.text',el=>el.textContent.length>300));
   await page.click('header .brand');
   await page.waitForSelector('#filter',{visible:true});
   assert.equal(await page.$$eval('#cards .item',cards=>cards.length),650);
   await page.type('#filter','Centropyge loricula');
-  await page.click('#cards .item:not([hidden])');
-  await page.waitForSelector('article:not([hidden])');
-  assert.equal(await page.$eval('.editor-link',a=>a.href),url+'#aqua-sea/flame-angel');
+  await Promise.all([page.waitForNavigation(),page.click('#cards .item:not([hidden])')]);
+  assert.equal(page.url(),url+'docs/wiki/aqua-sea/flame-angel.html');
+  assert.equal(await page.$eval('header .editor-link',a=>a.href),url+'#aqua-sea/flame-angel');
   assert.deepEqual(failures,[]);
   console.log('Desktop and mobile controls and wiki links passed');
   await page.goto(url+'tools/bake.html');

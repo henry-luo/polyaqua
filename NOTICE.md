@@ -27,3 +27,7 @@ The [Acropora model](https://henry-luo.github.io/polyaqua/#aquaria/acropora) ret
 - The browser modules under `vendor/` and shader adaptations use [three.js](https://github.com/mrdoob/three.js) 0.187.0, © 2010–2026 three.js authors, [MIT](licenses/three.txt).
 
 The catalog links to photographs for comparison. Their respective owners retain the rights to the photographs. Preview images in this repository are renders of the models.
+
+## Wiki photos
+
+The [wiki](docs/wiki/) pages show reference photos from [Wikimedia Commons](https://commons.wikimedia.org/). The photos are not copied into this repository. Each page links to the file on Commons, and its caption names the author and license. [photos.json](docs/wiki/photos.json) records the file, author, license and license URL for every page. The wiki text is original PolyAqua work under the [MIT license](LICENSE).

@@ -8,6 +8,10 @@
 <link rel="icon" href="mark.svg">
 <title>PolyAqua · Aquatic model library</title>
 <link rel="stylesheet" href="style.css">
+<script>
+// ?embed shows only the 3D view, for frames such as the wiki pages.
+if(new URLSearchParams(location.search).has('embed')) document.documentElement.classList.add('embed');
+</script>
 <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/"}}</script>
 <script type="module" src="src/app.js"></script>
 </head>
@@ -45,7 +49,8 @@
   </aside>
   <section id="stage" aria-label="Model viewer">
     <div class="top">
-      <div><div class="eyebrow" id="group"></div><h1 id="title">PolyAqua</h1><i id="latin"></i></div>
+      <div class="heading"><div class="eyebrow" id="group"></div><h1 id="title">PolyAqua</h1><i id="latin"></i></div>
+      <a id="open-full" href="./" target="_top" data-icon="cube">Open in PolyAqua</a>
       <div class="levels segmented" aria-label="Geometry detail">
         <button data-level="0" title="L0 · full detail">L0 <span>Full</span></button>
         <button data-level="1" title="L1 · game">L1 <span>Game</span></button>

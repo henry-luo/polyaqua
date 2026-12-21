@@ -90,6 +90,12 @@ dialog img{display:block;width:100%;margin:13px 0;background:#1c4251;border-radi
 #credit{overflow-wrap:anywhere}
 dialog a{color:var(--mint);padding-left:0}
 body.wide :is(aside,header,footer){display:none}
+#open-full{display:none;pointer-events:auto;font-size:13px;color:#c2d8e1;padding:7px 11px;gap:6px}
+.embed :is(header,aside,#stage>footer,.heading){display:none}
+.embed #open-full{display:inline-flex}
+.embed .top{padding:12px 12px 0;align-items:center}
+.embed .controls{padding-bottom:14px}
+.embed #toast{bottom:70px}
 @media(max-width:1080px){.guide,.levels button span{display:none}.top{padding:24px 24px 0}.brand{font-size:21px}}
 @media(max-width:860px){
   header{padding:0 14px;height:60px;gap:2px}

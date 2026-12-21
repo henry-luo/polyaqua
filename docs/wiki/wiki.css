@@ -1,30 +1,61 @@
-body { height: auto; }
+/* PolyAqua wiki: the index and the model pages written by tools/wiki.mjs. */
+body.wiki { height: auto; min-height: 100vh; display: block; }
 header a { color: #c2d4db; }
 header .brand { padding: 0; color: var(--ink); }
-.brand small {
-  border-left: 1px solid #ffffff38;
-  padding-left: 14px;
-  margin-left: 4px;
-  font: 500 15px/1.3 system-ui, sans-serif;
-  letter-spacing: normal;
-  color: #c2d4db;
-}
-main { display: block; width: min(100%, 1160px); margin: 0 auto; padding: 26px; }
-.search { max-width: 420px; margin-bottom: 24px; }
-#cards { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,225px),1fr)); gap: 10px; }
+.brand small { border-left: 1px solid #ffffff38; padding-left: 14px; margin-left: 4px; font: 500 15px/1.3 system-ui, sans-serif; letter-spacing: normal; color: #c2d4db; }
+.wiki main { display: block; width: min(100%, 1160px); margin: 0 auto; padding: 26px; }
+/* Links in running text: the editor's button styling does not apply here. */
+.wiki main :is(p, td, figcaption, li) a, .back, .pager a { display: inline; padding: 0; border-radius: 0; white-space: normal; font-weight: inherit; color: var(--mint); text-decoration: none; }
+.wiki main :is(p, td, figcaption, li) a:hover, .back:hover, .pager a:hover { background: none; color: #a8fff1; text-decoration: underline; }
+
+/* Index */
+.index h1 { margin: 0; }
+.intro { color: #c2d4db; max-width: 760px; margin: 10px 0 18px; font-size: 15px; }
+.index .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; }
+.index .search { margin: 0; flex: 1 1 280px; max-width: 420px; }
+.index .select { flex: 0 1 240px; }
+#cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 225px), 1fr)); gap: 10px; }
 #cards .item { margin: 0; background: #ffffff06; }
 #cards .item:hover { background: #12404a; }
-#cards :is(strong,i) { white-space: normal; overflow-wrap: anywhere; }
-article { max-width: 960px; margin: 0 auto; overflow-wrap: anywhere; }
-article a { color: var(--mint); padding-left: 0; }
-#group { margin-top: 24px; }
-#views { display: block; width: 100%; height: auto; background: #1c4251; border-radius: 10px; margin: 24px 0; }
-#metrics { font-variant-numeric: tabular-nums; }
-#metrics span:first-child { flex: none; }
-#metrics span:last-child { text-align: right; }
+#cards :is(strong, i) { white-space: normal; overflow-wrap: anywhere; }
+#empty { color: var(--muted); }
+
+/* Model page */
+.species { max-width: 1040px; margin: 0 auto; overflow-wrap: break-word; font-size: 15.5px; line-height: 1.65; }
+.species .eyebrow { margin-top: 20px; }
+.species h1 { margin: 8px 0 4px; }
+.species .latin { margin: 0 0 22px; font: 19px/1.4 Georgia, serif; color: #c0d7dd; }
+.species .latin i { font-style: italic; }
+.species h2 { font-size: 20px; letter-spacing: -.2px; margin: 26px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-weight: 620; }
+.species .text p { margin: 0 0 13px; color: #dbe9ed; }
+.species .text b { color: var(--ink); }
+.missing, .shared { color: var(--muted); font-style: italic; }
+table.infobox { float: right; width: 330px; margin: 4px 0 18px 26px; border-collapse: collapse; background: #0d2633; border: 1px solid #a6deeb2e; border-radius: 10px; overflow: hidden; font-size: 13px; line-height: 1.45; }
+.infobox th, .infobox td { text-align: left; vertical-align: top; padding: 5px 10px; border-top: 1px solid #ffffff0d; }
+.infobox th { width: 38%; font-weight: 600; color: #a9c2ca; }
+.infobox td { color: var(--ink); overflow-wrap: anywhere; }
+.infobox th.title { width: auto; text-align: center; font-size: 16px; padding: 10px; color: var(--ink); background: #12404a; border-top: 0; }
+.infobox th.section { width: auto; text-align: center; color: var(--mint); background: #ffffff08; font-size: 11px; text-transform: uppercase; letter-spacing: 1.6px; }
+.infobox code { font-size: 12px; }
+figure.photo { float: left; width: 300px; margin: 4px 26px 14px 0; font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+figure.photo a { display: block; padding: 0; }
+figure.photo img { display: block; width: 100%; height: auto; border-radius: 10px; background: #1c4251; }
+figure.photo figcaption { padding: 7px 2px 0; }
+section.views, section.model { clear: both; }
+section.views img { display: block; width: 100%; height: auto; background: #1c4251; border-radius: 10px; }
+section.model iframe { display: block; width: 100%; height: min(72vh, 620px); border: 1px solid #a6deeb2e; border-radius: 12px; background: #0d3142; }
+.hint { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+.back { font-size: 14px; }
+.pager { max-width: 1040px; margin: 10px auto 0; padding: 18px 26px 34px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 14px; }
+.pager p { flex-basis: 100%; margin: 0; color: var(--muted); font-size: 12.5px; }
+@media (max-width: 760px) {
+  figure.photo, table.infobox { float: none; width: 100%; margin: 8px 0 16px; }
+  figure.photo img { max-width: 460px; }
+}
 @media (max-width: 600px) {
-  main { padding: 16px; }
+  .wiki main { padding: 16px; }
   header a { padding: 8px 6px; font-size: 13px; gap: 6px; }
-  header a[data-icon] span { display: none; }
+  header a[aria-label] span { display: none; }
   .brand small { margin-left: 3px; padding-left: 8px; font-size: 13px; }
+  section.model iframe { height: 70vh; }
 }

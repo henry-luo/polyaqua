@@ -1,4 +1,5 @@
-// Shared by the editor and the wiki. No WebGL context needed for model details.
+// Shared by the editor, the wiki pages and the wiki builder (tools/wiki.mjs),
+// which imports it in Node. No WebGL context needed for model details.
 const $=selector=>document.querySelector(selector);
 const $$=selector=>document.querySelectorAll(selector);
 const icons={
@@ -18,12 +19,13 @@ const icons={
   wire:'m12 2 9 5v10l-9 5-9-5V7zm0 20V12L3 7m9 5 9-5m-9-5L3 17h18z',
   expand:'M3 9V3h6M3 15v6h6M15 3h6v6m0 6v6h-6'
 };
+export const svg=name=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+
+  (name==='pause'?3:1.8)+'" stroke-linejoin="round" stroke-linecap="round"><path d="'+icons[name]+'"/></svg>';
 export function icon(el,name) {
   el.querySelector('svg')?.remove();
-  el.insertAdjacentHTML('afterbegin','<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+
-    (name==='pause'?3:1.8)+'" stroke-linejoin="round" stroke-linecap="round"><path d="'+icons[name]+'"/></svg>');
+  el.insertAdjacentHTML('afterbegin',svg(name));
 }
-for(const el of $$('[data-icon]')) icon(el,el.dataset.icon);
+if(typeof document!=='undefined') for(const el of $$('[data-icon]')) icon(el,el.dataset.icon);
 export const number=n=>n.toLocaleString('en-US');
 export const bytes=n=>n>=1e6?(n/1e6).toFixed(2)+' MB':number(Math.round(n/1e3))+' KB';
 
