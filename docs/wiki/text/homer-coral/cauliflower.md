@@ -1,4 +1,3 @@
-models: aquaria/pocillopora
 phylum: Cnidaria
 class: Anthozoa
 order: Scleractinia (stony corals)

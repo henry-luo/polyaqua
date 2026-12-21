@@ -1,4 +1,3 @@
-models: aquaria/finger-montipora
 phylum: Cnidaria
 class: Anthozoa
 order: Scleractinia (stony corals)

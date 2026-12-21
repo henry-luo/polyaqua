@@ -1,4 +1,3 @@
-models: aquaria/star-polyps
 phylum: Cnidaria
 class: Anthozoa
 order: Scleralcyonacea

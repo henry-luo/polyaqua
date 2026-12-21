@@ -1,3 +1,4 @@
+import {aliases} from './aliases.js';
 import {catalog,loadModel,address} from './aqua.js';
 import {stage} from './stage.js';
 import {icon,number,bytes,categories,showDetails} from './ui.js';
@@ -171,7 +172,7 @@ async function choose(row,l,write=true) {
 function navigate() {
   const [key,...options]=location.hash.slice(1).split('&');
   const l=Number(new URLSearchParams(options.join('&')).get('lod'));
-  const row=rows.find(r=>r.id===key)||rows.find(r=>r.id.split('/')[1]===key)||rows[0];
+  const row=rows.find(r=>r.id===(aliases[key]??key))||rows.find(r=>r.id.split('/')[1]===key)||rows[0];
   choose(row,[0,1,2].includes(l)?l:0,false);
 }
 function menu(show) {

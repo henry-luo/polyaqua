@@ -1,4 +1,4 @@
-models: aquascaping/seiryu-1, aquascaping/seiryu-2, aquascaping/seiryu-3, aquascaping/seiryu-4, aquascaping/seiryu-5, aquaria/seiryu-stone
+models: aquascaping/seiryu-1, aquascaping/seiryu-2, aquascaping/seiryu-3, aquascaping/seiryu-4, aquascaping/seiryu-5
 type: Gray limestone with white calcite veins
 origin: Quarried in southern China and sold under its Japanese trade name
 use: Hardscape in nature aquariums and iwagumi layouts

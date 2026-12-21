@@ -2447,5 +2447,11 @@
       "sha256": "25229ff2157d44e5028572a8aeae8a8ad0e6467ff1eb7d0634679663abeff0cd",
       "skinHash": "16b885ebb82bf0fe72bf748ac3885f9642fc1ca3076661f9483b07de065f06d4"
     }
+  ],
+  "habitat-fauna/barramundi": [
+    {
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BarramundiFish",
+      "sha256": "e47356fb92d550a3288554009c812c5381f0435766a09671da209a810186c01e"
+    }
   ]
 }

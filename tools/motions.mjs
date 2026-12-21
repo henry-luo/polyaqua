@@ -3,6 +3,7 @@ import {chrome} from './chrome.mjs';
 
 // Compare positions at equal phases to exclude changes in playback speed.
 // A reduced gait must still animate on its own at every level of detail.
+const only=new Set(process.argv.slice(2));
 await chrome(async(page,url)=>{
   await page.goto(url+'tools/bake.html');
   const rows=await page.evaluate(async()=>{
@@ -27,7 +28,7 @@ await chrome(async(page,url)=>{
   });
   const counts={};
   for(const [i,row] of rows.entries()) {
-    if(row.kind!=='fish'||!row.motion) continue;
+    if(row.kind!=='fish'||!row.motion||(only.size&&!only.has(row.id))) continue;
     const {levels,alternateMotion,...info}=row;
     const name=row.motion==='Swim'?'Glide':'Idle';
     const candidate={...info,alternateMotion:name,levels};

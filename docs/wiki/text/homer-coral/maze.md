@@ -1,4 +1,3 @@
-models: aquaria/platygyra
 phylum: Cnidaria
 class: Anthozoa
 order: Scleractinia (stony corals)

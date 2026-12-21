@@ -4,7 +4,7 @@
 // for example text/aqua-sea/flame-angel.md. It holds the facts as
 // "key: value" lines, a line "---", then the article in light Markdown.
 // "models: id, id" lists further models that share the article, such as the
-// six Seiryu stones or the two Aquaria and reef builds of one coral.
+// six Seiryu stones or the four discus color forms.
 import {readFileSync, existsSync, readdirSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {join} from 'node:path';

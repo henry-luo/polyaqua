@@ -81,7 +81,7 @@ await chrome(async(page,url)=>{
   await page.click('#clips button:last-child');
   await checkClips(['Swim','Glide'],1);
   await checkOverlays();
-  assert.equal(await page.$$eval('.item',els=>els.length),650);
+  assert.equal(await page.$$eval('.item',els=>els.length),626);
   assert.equal(await page.$eval('#group',el=>el.textContent),'Saltwater Fish');
   assert.equal(await page.$('#family option[value="Fish"]'),null);
   const selectCategory=async(name,count)=>{
@@ -92,16 +92,17 @@ await chrome(async(page,url)=>{
     assert.equal(new Set(ids).size,count);
     return new Set(ids);
   };
-  const fresh=await selectCategory('Freshwater Fish',189);
+  const fresh=await selectCategory('Freshwater Fish',190);
   assert(fresh.has('nachat-fish/guppy') && !fresh.has('aqua-life/axolotl'));
   await page.type('#query','guppy');
   assert.equal(await page.$$eval('.item',items=>items.length),1);
   await page.select('#family','Saltwater Fish');
   assert.equal(await page.$$eval('.item',items=>items.length),0);
   await page.$eval('#query',q=>{q.value='';q.dispatchEvent(new Event('input'));});
-  const salt=await selectCategory('Saltwater Fish',255);
+  const salt=await selectCategory('Saltwater Fish',256);
   assert(salt.has('aqua-sea/flame-angel') && salt.has('kelp-fish/garibaldi') && !salt.has('aqua-sea/bottlenose'));
-  assert.equal([...fresh].filter(id=>salt.has(id)).length,8);
+  assert.equal([...fresh].filter(id=>salt.has(id)).length,9);
+  assert(fresh.has('habitat-fauna/barramundi') && salt.has('habitat-fauna/barramundi'));
   assert(fresh.has('world-fish/salmo-salar') && salt.has('world-fish/salmo-salar'));
   assert((await selectCategory('Decorations',6)).has('nachat-fish/taiyaki'));
   await page.select('#family','');
@@ -163,21 +164,26 @@ await chrome(async(page,url)=>{
   await page.tap('#clips button:last-child');
   await checkClips(['Filter feeding · fan sweeps','Idle'],1);
   await checkOverlays();
+  await page.goto(url+'#aquaria/java-fern&lod=1');
+  await ready('nachat-plant/fern',1);
+  await page.goto(url+'#habitat-fauna/barramundi');
+  await ready('habitat-fauna/barramundi',0);
+  await checkClips(['Swim','Glide']);
   await page.goto(url+'#aquaria/acropora&lod=2');
-  await ready('aquaria/acropora',2);
+  await ready('habitat/acropora',2);
   await checkClips([]);
   await checkOverlays();
   for(const level of [0,1,2]) {
     await page.click('[data-level="'+level+'"]');
-    await ready('aquaria/acropora',level);
+    await ready('habitat/acropora',level);
   }
   await page.goto(url+'#aqua-sea/sea-turtle&lod=1');
   await ready('aqua-sea/sea-turtle',1);
   await checkClips(['Swimming · flipper strokes and glides']);
   await page.click('#browse');
   await page.$eval('#query',q=>{q.value='';q.dispatchEvent(new Event('input'));});
-  await selectCategory('Freshwater Fish',189);
-  await selectCategory('Saltwater Fish',255);
+  await selectCategory('Freshwater Fish',190);
+  await selectCategory('Saltwater Fish',256);
   await page.select('#family','Marine mammals');
   assert.equal(await page.$$eval('.item',els=>els.length),12);
   await page.click('.item[data-id="aqua-sea/bottlenose"]');
@@ -189,6 +195,9 @@ await chrome(async(page,url)=>{
   assert(await page.evaluate(()=>getComputedStyle(document.querySelector('header')).display==='none' &&
     getComputedStyle(document.querySelector('aside')).display==='none' && getComputedStyle(document.querySelector('#open-full')).display!=='none'));
   assert.equal(await page.$eval('#open-full',a=>a.href),url+'#aqua-life/axolotl&lod=1');
+  await page.goto(url+'docs/wiki/aquaria/sea-lettuce.html#lod=2');
+  await page.waitForFunction(()=>location.pathname.endsWith('/habitat/sea-lettuce.html'));
+  assert.equal(page.url(),url+'docs/wiki/habitat/sea-lettuce.html#lod=2');
   // Older wiki links name the model in the hash and redirect to its static page.
   await page.goto(url+'docs/wiki/#aqua-life/axolotl&lod=2');
   await page.waitForFunction(()=>location.pathname.endsWith('/axolotl.html'));
@@ -201,7 +210,7 @@ await chrome(async(page,url)=>{
   assert(await page.$eval('.text',el=>el.textContent.length>300));
   await page.click('header .brand');
   await page.waitForSelector('#filter',{visible:true});
-  assert.equal(await page.$$eval('#cards .item',cards=>cards.length),650);
+  assert.equal(await page.$$eval('#cards .item',cards=>cards.length),626);
   await page.type('#filter','Centropyge loricula');
   await Promise.all([page.waitForNavigation(),page.click('#cards .item:not([hidden])')]);
   assert.equal(page.url(),url+'docs/wiki/aqua-sea/flame-angel.html');
@@ -268,7 +277,7 @@ await chrome(async(page,url)=>{
     };
     return rows.filter(r=>r.kind==='fish' && r.motion).map(r=>r.id);
   });
-  const focus=['aqua-sea/flame-angel','aqua-sea/sea-turtle','nachat-fish/akaei','world-fish/pterois-volitans',
+  const focus=['habitat-fauna/barramundi','aqua-sea/flame-angel','aqua-sea/sea-turtle','nachat-fish/akaei','world-fish/pterois-volitans',
     'aqua-sea/bottlenose','aqua-life/axolotl','kelp-fish/garibaldi','aqua-sea/bigfin-squid'];
   let n=0;
   for(const id of process.argv.includes('--all')?ids:focus) {

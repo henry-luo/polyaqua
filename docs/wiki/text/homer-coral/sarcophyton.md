@@ -1,4 +1,3 @@
-models: aquaria/sarcophyton
 phylum: Cnidaria
 class: Anthozoa
 order: Malacalcyonacea (soft corals and sea fans)

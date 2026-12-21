@@ -1,4 +1,3 @@
-models: aquaria/coral-rubble
 type: Reef substrate
 material: Broken, worn coral skeletons
 use: Base and fill around reef rock

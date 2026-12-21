@@ -26,7 +26,7 @@ await chrome(async (page,url)=>{
         for(const [key,a] of Object.entries(streams)) packed[key]=Buffer.from(new Float32Array(a).buffer).toString('base64');
         const textures={};
         for(const t of r.textures) {
-          const data=readFileSync(resolve(source,'aquaria',t.src));
+          const data=readFileSync(resolve(source,'aqua',t.src));
           textures[t.id]='data:image/'+t.src.split('.').at(-1)+';base64,'+data.toString('base64');
         }
         const rgba=await page.evaluate(async input=>{

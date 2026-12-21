@@ -10532,1118 +10532,6 @@
     ]
   },
   {
-    "id": "aquaria/acropora",
-    "catalogId": "aquaria/acropora",
-    "name": "Acropora",
-    "scientific": "Acropora tenuis",
-    "kind": "object",
-    "family": "Corals & sponges",
-    "credit": "Aqua · Henry Luo · MIT",
-    "variant": 2,
-    "sourceTextureBytes": 1048576,
-    "references": [
-      "https://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/acropora-tenuis/",
-      "https://www.coralsoftheworld.org/image/0074_C04_04/",
-      "https://waltsmith.com/PhotoGallery/CulturedCorals/S_Farm_A_tenuis.jpg"
-    ],
-    "levels": [
-      {
-        "path": "models/aquaria/acropora.lod0.glb",
-        "triangles": 74000,
-        "bytes": 3852964,
-        "sha256": "9534c651538fd57179cc922c14247fd2e1ad7a2884a8bf72d13b7d67039fbd5b",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/acropora.lod1.glb",
-        "triangles": 16100,
-        "bytes": 934968,
-        "sha256": "bb560a74569ce7344bb1e97c9c8cc6c291c9da13c712133a8e2771f490a7e258",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/acropora.lod2.glb",
-        "triangles": 7200,
-        "bytes": 632332,
-        "sha256": "c69c7dcc724d8d293530800ee4bc196f0afafbfb018ad4c5662d45c96743f22f",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/anubias",
-    "catalogId": "aquaria/anubias",
-    "name": "Anubias",
-    "kind": "plant",
-    "family": "Water plants",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 3,
-    "sourceTextureBytes": 1048576,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/anubias.lod0.glb",
-        "triangles": 1040,
-        "bytes": 126580,
-        "sha256": "11d9d4d472b2cc89dbc79d17ab9d97cace3b0a88d84647fae4c616ba45e31dbc",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/anubias.lod1.glb",
-        "triangles": 125,
-        "bytes": 99304,
-        "sha256": "db607e01ff31fbcbcf59690ac52fceff8ddf2df6769513838b2e2b8d1297c086",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/anubias.lod2.glb",
-        "triangles": 29,
-        "bytes": 95296,
-        "sha256": "029b6c43cb0c852dffa4f080dca5aef73656e1f38e6d7af3cc77cbb64e51ee3d",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/branching-driftwood",
-    "catalogId": "aquaria/branching-driftwood",
-    "name": "Branching driftwood",
-    "kind": "object",
-    "family": "Rocks & wood",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "levels": [
-      {
-        "path": "models/aquaria/branching-driftwood.lod0.glb",
-        "triangles": 60000,
-        "bytes": 1201040,
-        "sha256": "50bf0ebf7ed2e2c8f1a33b0ed58863e9ee48fbdf575a903cd91589bd88127f86",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/branching-driftwood.lod1.glb",
-        "triangles": 7192,
-        "bytes": 144968,
-        "sha256": "fbfd67ffeb0d9787846173135d934c1fd18f130266624d9295307aafd74c74a0",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/branching-driftwood.lod2.glb",
-        "triangles": 1678,
-        "bytes": 34924,
-        "sha256": "a53ee90f7b200ef2ece13776fabecfa0194965ce16a429f6d53d2feecd2e9bdc",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/bubble-tip-anemone",
-    "catalogId": "aquaria/bubble-tip-anemone",
-    "name": "Bubble-tip anemone",
-    "kind": "plant",
-    "family": "Invertebrates",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/bubble-tip-anemone.lod0.glb",
-        "triangles": 18240,
-        "bytes": 379536,
-        "sha256": "80ba614fdde5d297439bc962bd5635035ff3c213cc6a84e9cae9c4ba91b9d01a",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/bubble-tip-anemone.lod1.glb",
-        "triangles": 2188,
-        "bytes": 52176,
-        "sha256": "d47bbb1863022556047d4f6394350aace40e7a0c06597175d285970ee445e0c5",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/bubble-tip-anemone.lod2.glb",
-        "triangles": 481,
-        "bytes": 16872,
-        "sha256": "89427e20e7c6a60a096d4c7046e35c80c02d339ce641e4c3bbf224877ac23a79",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/carpet-anemone",
-    "catalogId": "aquaria/carpet-anemone",
-    "name": "Carpet anemone",
-    "kind": "plant",
-    "family": "Invertebrates",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/carpet-anemone.lod0.glb",
-        "triangles": 70692,
-        "bytes": 1488784,
-        "sha256": "3a24d2f318c27800e68be0c84d6a1a0c64d3313085c8673bef228ce73bbaa9ac",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/carpet-anemone.lod1.glb",
-        "triangles": 8483,
-        "bytes": 240032,
-        "sha256": "2a86cece6d5320a6712756139760571ae08bfffd2b4a67b7e3460bb5ded702fc",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/carpet-anemone.lod2.glb",
-        "triangles": 1979,
-        "bytes": 85212,
-        "sha256": "35d1d8b45cae2d0b745a4df3dc6f02049687a841ba07c8817e68c64c800424aa",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/coral-rubble",
-    "catalogId": "aquaria/coral-rubble",
-    "name": "Coral rubble",
-    "kind": "object",
-    "family": "Rocks & wood",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 2,
-    "sourceTextureBytes": 0,
-    "levels": [
-      {
-        "path": "models/aquaria/coral-rubble.lod0.glb",
-        "triangles": 572,
-        "bytes": 14112,
-        "sha256": "de4506ed511ea4e76054177d78a097932bbfcdb484dbbec12d0fb7b6380e504b",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/coral-rubble.lod1.glb",
-        "triangles": 214,
-        "bytes": 6968,
-        "sha256": "fb2455ac3841f5ed37548d4a60ed16807337dd818477b7f1764e8206ac5b48b7",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/coral-rubble.lod2.glb",
-        "triangles": 20,
-        "bytes": 2364,
-        "sha256": "48cd302428e63ccd56d7d89a590897eebe591751fd81779ef6f677ef34b53385",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/cryptocoryne",
-    "catalogId": "aquaria/cryptocoryne",
-    "name": "Cryptocoryne",
-    "kind": "plant",
-    "family": "Water plants",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 3,
-    "sourceTextureBytes": 1048576,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/cryptocoryne.lod0.glb",
-        "triangles": 1664,
-        "bytes": 144772,
-        "sha256": "db3d788ee2340425dd26871bafb8750689354ac4243a838361cca659fd3a086a",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/cryptocoryne.lod1.glb",
-        "triangles": 200,
-        "bytes": 102136,
-        "sha256": "c90363c2ca3a89e7c4e61d9507b0628809d5b7f0f81b9963dd1b1b0ca8159c95",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/cryptocoryne.lod2.glb",
-        "triangles": 47,
-        "bytes": 95576,
-        "sha256": "2ecd713ffeecf77bcb5b7ae17ce8fbb04fb81bd4a14c228ea4c8e2d2e3efd43b",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/encrusting-montipora",
-    "catalogId": "aquaria/encrusting-montipora",
-    "name": "Encrusting montipora",
-    "kind": "object",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 1048576,
-    "levels": [
-      {
-        "path": "models/aquaria/encrusting-montipora.lod0.glb",
-        "triangles": 3000,
-        "bytes": 323344,
-        "sha256": "e2ee3d10f30a1993ca0a3a635a66be2cd6191b1d603adb1d5bc687a78f26ea67",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/encrusting-montipora.lod1.glb",
-        "triangles": 359,
-        "bytes": 259500,
-        "sha256": "0f64e351baa3653754f3b5242c4358bc2bc16ff31e80d4ad6e2a438388de0fe2",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/encrusting-montipora.lod2.glb",
-        "triangles": 83,
-        "bytes": 252380,
-        "sha256": "f0909ae2fd1595aee12d9f21a2955029bbd2544536e8dd5beca41931a45d2133",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/finger-montipora",
-    "catalogId": "aquaria/finger-montipora",
-    "name": "Finger coral (living)",
-    "kind": "object",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 2,
-    "sourceTextureBytes": 1048576,
-    "levels": [
-      {
-        "path": "models/aquaria/finger-montipora.lod0.glb",
-        "triangles": 5587,
-        "bytes": 223748,
-        "sha256": "e331180e7c4d2c7fc9bb8870d6c5cc0ca28822524f9c234deecfd712873fd2d7",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/finger-montipora.lod1.glb",
-        "triangles": 670,
-        "bytes": 102664,
-        "sha256": "3364a18663abc01eee845c793da2770bb106d6360f45ccc4724043dbf7456fb8",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/finger-montipora.lod2.glb",
-        "triangles": 153,
-        "bytes": 86128,
-        "sha256": "87024d6dcd471e52032ee8a21ceef1b8f8c862cdc43fec784a690a540b17a47e",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/hairgrass",
-    "catalogId": "aquaria/hairgrass",
-    "name": "Dwarf hairgrass",
-    "kind": "plant",
-    "family": "Water plants",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 1048576,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/hairgrass.lod0.glb",
-        "triangles": 1656,
-        "bytes": 73240,
-        "sha256": "52568c5179332e7fb8aedaed716793680c5ccd49a9119a522bef6e9094ba62e0",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/hairgrass.lod1.glb",
-        "triangles": 199,
-        "bytes": 24484,
-        "sha256": "d851811fa7c0cc3ebf559be4c2b0b3ce6efd1a402ac7e2d95c8b7c1379978dd3",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/hairgrass.lod2.glb",
-        "triangles": 46,
-        "bytes": 15180,
-        "sha256": "5099ba63bec6cd2b8586f550b9b65e2f9470fb6715e5da2b397a82d095d69993",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/java-fern",
-    "catalogId": "aquaria/java-fern",
-    "name": "Java fern",
-    "kind": "plant",
-    "family": "Water plants",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 1048576,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/java-fern.lod0.glb",
-        "triangles": 1360,
-        "bytes": 199988,
-        "sha256": "c815bd678d8802c26b5fb8df53e3b93e62a16838831048718f41d2b6a842fbf5",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/java-fern.lod1.glb",
-        "triangles": 163,
-        "bytes": 165256,
-        "sha256": "6add733a3c87995ae1520c67c372b4da68ee88d6d4e825dddaea54c541fbb98c",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/java-fern.lod2.glb",
-        "triangles": 38,
-        "bytes": 161004,
-        "sha256": "5127924ed6ea33c10533c67e01ca3684fe69c11c5adbf2076e1486802e3f6ce5",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/long-tentacle-anemone",
-    "catalogId": "aquaria/long-tentacle-anemone",
-    "name": "Long-tentacle anemone",
-    "kind": "plant",
-    "family": "Invertebrates",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/long-tentacle-anemone.lod0.glb",
-        "triangles": 66060,
-        "bytes": 1363872,
-        "sha256": "7919e28502c96eca3088abbd871a3b88a379e93b6f79920d99e94a774b2e705b",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/long-tentacle-anemone.lod1.glb",
-        "triangles": 7905,
-        "bytes": 189268,
-        "sha256": "2c210279b36a81d9b7a0b1a2200e797bacb5cbabe4373983cb29a241af65bc80",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/long-tentacle-anemone.lod2.glb",
-        "triangles": 1395,
-        "bytes": 52792,
-        "sha256": "94ed002f93268d1e3dfbe1b27deb4a61219389c3a1fbb9db7220e58e05bee309",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/magnificent-anemone",
-    "catalogId": "aquaria/magnificent-anemone",
-    "name": "Magnificent anemone",
-    "kind": "plant",
-    "family": "Invertebrates",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/magnificent-anemone.lod0.glb",
-        "triangles": 102432,
-        "bytes": 2104008,
-        "sha256": "bde8ff72e0d37978d2b17d233968865d3d689bad3b4e57ea164e949ae99348b5",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/magnificent-anemone.lod1.glb",
-        "triangles": 12291,
-        "bytes": 286188,
-        "sha256": "b9f0b59e5a7002e9fdd8ec3b0aed3bf05c62af513fc7a0e0c7a115389c60f72b",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/magnificent-anemone.lod2.glb",
-        "triangles": 2864,
-        "bytes": 83404,
-        "sha256": "8decfcb2e80faae9445533887933acdf93f5135d82e969f632b5f1018cb08943",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/moss-cushion",
-    "catalogId": "aquaria/moss-cushion",
-    "name": "Moss cushion",
-    "kind": "plant",
-    "family": "Water plants",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 1048576,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/moss-cushion.lod0.glb",
-        "triangles": 3560,
-        "bytes": 163972,
-        "sha256": "eb45301b716072241f363a02a3e4abfe25ebaec9956ba025b1eb8b6827433894",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/moss-cushion.lod1.glb",
-        "triangles": 427,
-        "bytes": 57816,
-        "sha256": "ae74164d554064787891cbceb3437f2a7669d422548302cf3a5d10ffb647e5b8",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/moss-cushion.lod2.glb",
-        "triangles": 100,
-        "bytes": 37100,
-        "sha256": "4d31bf662da460f70e26077efca3fcce4e8e2d83261bf86d5bf374c67e498db8",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/pebble",
-    "catalogId": "aquaria/pebble",
-    "name": "Pebbles",
-    "kind": "object",
-    "family": "Rocks & wood",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "levels": [
-      {
-        "path": "models/aquaria/pebble.lod0.glb",
-        "triangles": 180,
-        "bytes": 4508,
-        "sha256": "2479994fb62569272c38f92216a9b372b56d3515605ef65ec2f1f9fe9a491aad",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/pebble.lod1.glb",
-        "triangles": 172,
-        "bytes": 4364,
-        "sha256": "414a6296e1b2e8f4fdb27a8fcdcaa6e86b47769114444adcaae79318b99b54da",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/pebble.lod2.glb",
-        "triangles": 48,
-        "bytes": 2128,
-        "sha256": "17927205a11129580e41bee08c406f6ef39bc6770529da2b2fba0d7143310316",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/plating-montipora",
-    "catalogId": "aquaria/plating-montipora",
-    "name": "Plating montipora",
-    "kind": "object",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 1048576,
-    "levels": [
-      {
-        "path": "models/aquaria/plating-montipora.lod0.glb",
-        "triangles": 11208,
-        "bytes": 524324,
-        "sha256": "5096d286300f5b2713e0446b1a16d9693f251b56d50a747a0857c6ae6ee01253",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/plating-montipora.lod1.glb",
-        "triangles": 1345,
-        "bytes": 285712,
-        "sha256": "f35aac5c81da31b8e070adac2322c47c33fe46d0f64d0162b3b55f31e41fd3ea",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/plating-montipora.lod2.glb",
-        "triangles": 313,
-        "bytes": 259156,
-        "sha256": "be50cb75edc72091b9e195ab17c506cd38ad610779f2bbbcd309d8f470959397",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/platygyra",
-    "catalogId": "aquaria/platygyra",
-    "name": "Brain coral (living)",
-    "kind": "object",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 2,
-    "sourceTextureBytes": 183184,
-    "levels": [
-      {
-        "path": "models/aquaria/platygyra.lod0.glb",
-        "triangles": 11347,
-        "bytes": 230024,
-        "sha256": "1079262e079052aa602650fa33bf457f9367b115e441a5d815a1a9a0c6c127c8",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/platygyra.lod1.glb",
-        "triangles": 1362,
-        "bytes": 29076,
-        "sha256": "2531307583d485b3716b709767e75ed088a35ec8a5d73f07efdf107404163ae9",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/platygyra.lod2.glb",
-        "triangles": 317,
-        "bytes": 7992,
-        "sha256": "fb78c4f9b711d33e6e6304d4db67f7a1df6d49ca40e1c978154f2f8285e49953",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/pocillopora",
-    "catalogId": "aquaria/pocillopora",
-    "name": "Cauliflower coral (living)",
-    "kind": "object",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 1048576,
-    "levels": [
-      {
-        "path": "models/aquaria/pocillopora.lod0.glb",
-        "triangles": 14293,
-        "bytes": 451116,
-        "sha256": "0833bb79ad7256b8fdf80fb2faeb621cfb39a5ba9202b64b35e6d2271650efb2",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/pocillopora.lod1.glb",
-        "triangles": 1715,
-        "bytes": 142164,
-        "sha256": "22b3f8160bf1010b00c2b26f221fa40eeaf993a5fc1ed66cf9147042335ecb00",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/pocillopora.lod2.glb",
-        "triangles": 388,
-        "bytes": 97308,
-        "sha256": "7b3d0b676a667de758af603b24335c3fd60889998aff99ddfd7f5c8f9bb84397",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/ribbon-kelp",
-    "catalogId": "aquaria/ribbon-kelp",
-    "name": "Ribbon kelp",
-    "kind": "plant",
-    "family": "Water plants",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 1,
-    "sourceTextureBytes": 0,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/ribbon-kelp.lod0.glb",
-        "triangles": 5376,
-        "bytes": 122828,
-        "sha256": "b997318d3a8e8d63e31da6a2b9c06b09ffb2ecf58508c51b46d76e17302faf9f",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/ribbon-kelp.lod1.glb",
-        "triangles": 645,
-        "bytes": 17600,
-        "sha256": "29194df2f62bb7f9f3c4fa616a1b15ba7bb1e38d1a9a4510884e07af4cfc4f75",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/ribbon-kelp.lod2.glb",
-        "triangles": 150,
-        "bytes": 5968,
-        "sha256": "8faca9dd9e4638048a94c36ee8fa006c696dbcb49290feac55cc48a286f01449",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/rock",
-    "catalogId": "aquaria/rock",
-    "name": "Rocks",
-    "kind": "object",
-    "family": "Rocks & wood",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "levels": [
-      {
-        "path": "models/aquaria/rock.lod0.glb",
-        "triangles": 720,
-        "bytes": 14240,
-        "sha256": "42cab146a284e05d7e77dc831e2191fd24f12c0253d9309ef9adf6a701204b82",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/rock.lod1.glb",
-        "triangles": 346,
-        "bytes": 7508,
-        "sha256": "ad26fc5029c5c924d2710a1f365a9b1b45544da161c2b8385a07d240d816846a",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/rock.lod2.glb",
-        "triangles": 158,
-        "bytes": 4116,
-        "sha256": "f6d31b0fbebf72408a828c3e2fb28c01328dd9fd08423f00c52c1163574bcc94",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/rotala",
-    "catalogId": "aquaria/rotala",
-    "name": "Rotala",
-    "kind": "plant",
-    "family": "Water plants",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 1,
-    "sourceTextureBytes": 1048576,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/rotala.lod0.glb",
-        "triangles": 8768,
-        "bytes": 343004,
-        "sha256": "54dedbea3dbc6d5f8f245f95810cdc201c8dc33a48a614f1d7ef8a4f4909d7db",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/rotala.lod1.glb",
-        "triangles": 1052,
-        "bytes": 104460,
-        "sha256": "9f00b008f30a0c06d875dac063f0bbaa08a1c91b326af72244c4d4e01fae4f4e",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/rotala.lod2.glb",
-        "triangles": 246,
-        "bytes": 65880,
-        "sha256": "5f6c24f3dc0cf430abf55ca7ca088a96171a710393c034d2a77db230f06b2703",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/sarcophyton",
-    "catalogId": "aquaria/sarcophyton",
-    "name": "Leather coral (living)",
-    "kind": "plant",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/sarcophyton.lod0.glb",
-        "triangles": 1714,
-        "bytes": 54916,
-        "sha256": "6a5f28910b327d43ac8b3573b7eaeab60b64e858e8c640c6eeff11bcdf2f3730",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/sarcophyton.lod1.glb",
-        "triangles": 206,
-        "bytes": 6404,
-        "sha256": "62b7cf559657fa627c600e904a98c11a0859e24b7d231dbd667a462cdcbf67d8",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/sarcophyton.lod2.glb",
-        "triangles": 48,
-        "bytes": 2884,
-        "sha256": "86866a2c04b662f9a2f037257d12920ad7f5de6d1459931b72c298a070ee2ef7",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/sea-lettuce",
-    "catalogId": "aquaria/sea-lettuce",
-    "name": "Sea lettuce",
-    "kind": "plant",
-    "family": "Water plants",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/sea-lettuce.lod0.glb",
-        "triangles": 2160,
-        "bytes": 49512,
-        "sha256": "f71ff318333f4a277709259ce5cca0bace12dcc2572e8de15873c9b697f38227",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/sea-lettuce.lod1.glb",
-        "triangles": 258,
-        "bytes": 8356,
-        "sha256": "7d901e55db4fe1e5faa54dddf40cf751728abc5c8358f678bcb169cc3d563034",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/sea-lettuce.lod2.glb",
-        "triangles": 60,
-        "bytes": 3576,
-        "sha256": "8b483b45ca460f6f4e092db3aebef706c8dd15339d307d95d0958a8dd9941fbf",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/seiryu-stone",
-    "catalogId": "aquaria/seiryu-stone",
-    "name": "Seiryu stones",
-    "kind": "object",
-    "family": "Rocks & wood",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "levels": [
-      {
-        "path": "models/aquaria/seiryu-stone.lod0.glb",
-        "triangles": 28000,
-        "bytes": 639128,
-        "sha256": "8a71f329f170464ef382b5cf5e08684781d0fa23d208be2fdaf3629690776c4d",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/seiryu-stone.lod1.glb",
-        "triangles": 3360,
-        "bytes": 82956,
-        "sha256": "42886936d2ce10fca6a9ba7d2134b43d776fcf0a68098093caee9c2a9b860295",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/seiryu-stone.lod2.glb",
-        "triangles": 784,
-        "bytes": 20424,
-        "sha256": "fd4b188b9bb6afaf7ffaca7dc3fe85bdb9c483aea71ef9bbbe0399616ae56ad6",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/shell",
-    "catalogId": "aquaria/shell",
-    "name": "Shells",
-    "kind": "object",
-    "family": "Rocks & wood",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "levels": [
-      {
-        "path": "models/aquaria/shell.lod0.glb",
-        "triangles": 960,
-        "bytes": 24416,
-        "sha256": "fc9903557e04d03ddf213cc2320d8f492a51863a6c2f0255b165c030337090a8",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/shell.lod1.glb",
-        "triangles": 460,
-        "bytes": 12676,
-        "sha256": "648b7d01f818a836577399f59d1872522fa406da3f089a55089b657fca88901d",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/shell.lod2.glb",
-        "triangles": 210,
-        "bytes": 6696,
-        "sha256": "ad6993219c7c41440318d971997f978fec3a34489e043e065aff6ad021533bb0",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/star-polyps",
-    "catalogId": "aquaria/star-polyps",
-    "name": "Green star polyps",
-    "kind": "object",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 27552,
-    "levels": [
-      {
-        "path": "models/aquaria/star-polyps.lod0.glb",
-        "triangles": 1690,
-        "bytes": 130336,
-        "sha256": "22f968c6dd56803a2d8b932e809e8bc3fc05a22f446a12f3de00b4b32c3c67cc",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/star-polyps.lod1.glb",
-        "triangles": 202,
-        "bytes": 10820,
-        "sha256": "706fc47eb38e954fc5096631d1f0da86a570fe747dc70c212ccd388860b471af",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/star-polyps.lod2.glb",
-        "triangles": 46,
-        "bytes": 3324,
-        "sha256": "ab828540d528c78953aea73df8fe75491b08f15a0ecbdad49d930b323ae94929",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/table-acropora",
-    "catalogId": "aquaria/table-acropora",
-    "name": "Table acropora",
-    "kind": "object",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 1048576,
-    "levels": [
-      {
-        "path": "models/aquaria/table-acropora.lod0.glb",
-        "triangles": 40921,
-        "bytes": 1148152,
-        "sha256": "e3a21627955fb40e34b30f8c5f85f0c9b42148c5510f2698caef4fc0abe85116",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/table-acropora.lod1.glb",
-        "triangles": 4911,
-        "bytes": 254380,
-        "sha256": "007944d1f5dd2c57c46fab7c3de31b769aab56d697810a8fe036ba64e497549d",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/table-acropora.lod2.glb",
-        "triangles": 1137,
-        "bytes": 132656,
-        "sha256": "4c886914b325323f8b9a95712baeb7d11db8ca02e19118eb5d717922fdfdaee7",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/torch-coral",
-    "catalogId": "aquaria/torch-coral",
-    "name": "Torch coral",
-    "kind": "plant",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 2,
-    "sourceTextureBytes": 0,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/torch-coral.lod0.glb",
-        "triangles": 16432,
-        "bytes": 345476,
-        "sha256": "0eb151c70842336366e4486f18eb7ced263d741a918644cd5f6620e0b815ffd1",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/torch-coral.lod1.glb",
-        "triangles": 1971,
-        "bytes": 50552,
-        "sha256": "4da2a3ea85d223172cb3608f130d433c5e04aa102d1f7650f59d5c8fd282323a",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/torch-coral.lod2.glb",
-        "triangles": 304,
-        "bytes": 13648,
-        "sha256": "d79bb55daffa4bd2239cfbd6c833ad6419b6d6397299bae058abcc58ff81dba6",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/tube-sponge",
-    "catalogId": "aquaria/tube-sponge",
-    "name": "Tube sponge",
-    "kind": "object",
-    "family": "Rocks & wood",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 2,
-    "sourceTextureBytes": 0,
-    "levels": [
-      {
-        "path": "models/aquaria/tube-sponge.lod0.glb",
-        "triangles": 2262,
-        "bytes": 48028,
-        "sha256": "4e77f76b4ce379b76baf877bf72d9d0f9874e08a8fe0eee0637a92a8fc6dd4ee",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/tube-sponge.lod1.glb",
-        "triangles": 489,
-        "bytes": 11928,
-        "sha256": "cd2af188ce28819bab4b2dfdcd3e5cf9bf2d3e436754356717cda20b806115b1",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/tube-sponge.lod2.glb",
-        "triangles": 184,
-        "bytes": 5668,
-        "sha256": "5794c1ea0126498b9965258c20985db2240f5b6eda4d8377c3743a80f2d95de9",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/turtle-grass",
-    "catalogId": "aquaria/turtle-grass",
-    "name": "Turtle grass",
-    "kind": "plant",
-    "family": "Water plants",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 1,
-    "sourceTextureBytes": 0,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/turtle-grass.lod0.glb",
-        "triangles": 2016,
-        "bytes": 58872,
-        "sha256": "31e99ec83602ab4848c21310080f05536d620b4a58c165581fe5e18eafaacae7",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/turtle-grass.lod1.glb",
-        "triangles": 242,
-        "bytes": 11404,
-        "sha256": "c66589152c8829a2e280d448754763535e16c00feb790788e508a0d52443f4ab",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/turtle-grass.lod2.glb",
-        "triangles": 56,
-        "bytes": 4964,
-        "sha256": "0598a3a4605e2334725c6665254310b364a411dd32ec37a5fe1704d844fe43a7",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/vallisneria",
-    "catalogId": "aquaria/vallisneria",
-    "name": "Vallisneria",
-    "kind": "plant",
-    "family": "Water plants",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 2,
-    "sourceTextureBytes": 1048576,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/vallisneria.lod0.glb",
-        "triangles": 2112,
-        "bytes": 118716,
-        "sha256": "f512bdcda7ed7894295afffd6b204e7c8186f8c2db1b0198c49473f018f6116b",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/vallisneria.lod1.glb",
-        "triangles": 253,
-        "bytes": 67876,
-        "sha256": "696a394f968d4fd9360378cebe542893839f418330c7fafe52949ba878f99747",
-        "textureBytes": 1048576
-      },
-      {
-        "path": "models/aquaria/vallisneria.lod2.glb",
-        "triangles": 59,
-        "bytes": 59720,
-        "sha256": "06dd780a7626166f3aca28a15e5cb0e2ab2793d6523cbb76b67773fe92a00d22",
-        "textureBytes": 1048576
-      }
-    ]
-  },
-  {
-    "id": "aquaria/xenia",
-    "catalogId": "aquaria/xenia",
-    "name": "Xenia",
-    "kind": "plant",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 0,
-    "sourceTextureBytes": 0,
-    "motion": "Current",
-    "levels": [
-      {
-        "path": "models/aquaria/xenia.lod0.glb",
-        "triangles": 828,
-        "bytes": 33568,
-        "sha256": "59cb4f82d2fd83040a1ff6a3c57700c406924ff8ebc5a966a5675af3dff71c4f",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/xenia.lod1.glb",
-        "triangles": 324,
-        "bytes": 16460,
-        "sha256": "14bf07ab87774792876a7c18def14eb50fe016b374c50b0e98e5d9d1077ab0ba",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/xenia.lod2.glb",
-        "triangles": 58,
-        "bytes": 3596,
-        "sha256": "b05d15cfcdcbd0f71c65d3644b25ca09ba883283e93f5f2e8bb439501e4a72d9",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
-    "id": "aquaria/zoanthids",
-    "catalogId": "aquaria/zoanthids",
-    "name": "Zoanthids",
-    "kind": "object",
-    "family": "Corals & sponges",
-    "credit": "Aquaria · MIT · object assets CC0 1.0",
-    "variant": 2,
-    "sourceTextureBytes": 68640,
-    "levels": [
-      {
-        "path": "models/aquaria/zoanthids.lod0.glb",
-        "triangles": 4268,
-        "bytes": 93000,
-        "sha256": "c43626da9ede584d3aab314325d75336b8df6c5c5f266950427629ebde9d2fd0",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/zoanthids.lod1.glb",
-        "triangles": 512,
-        "bytes": 16444,
-        "sha256": "5ce94565c1bc4e860cecaa29eb3ea0896863531be378e9e3103d6b30907ddacb",
-        "textureBytes": 0
-      },
-      {
-        "path": "models/aquaria/zoanthids.lod2.glb",
-        "triangles": 120,
-        "bytes": 6356,
-        "sha256": "779cd9c795b0e57a9138a87d4ea159ada3600f54fb6176ad0dac208c2ed6ac97",
-        "textureBytes": 0
-      }
-    ]
-  },
-  {
     "id": "aquascaping/barnacle-rock",
     "catalogId": "aquascaping/barnacle-rock",
     "name": "Barnacle-encrusted rock",
@@ -12295,6 +11183,351 @@
         "bytes": 1552192,
         "sha256": "96fc866bc6bcc0e1074e33d5084a3d994c2e4b7dc783362e60dc4adb31aec889",
         "textureBytes": 33554432
+      }
+    ]
+  },
+  {
+    "id": "habitat-fauna/barramundi",
+    "catalogId": "habitat-fauna/barramundi",
+    "name": "Barramundi",
+    "scientific": "Lates calcarifer",
+    "kind": "fish",
+    "family": "Fish",
+    "habitat": "Both",
+    "credit": "Aqua · Henry Luo · MIT · Barramundi Fish by Microsoft · CC0 1.0",
+    "sourceTextureBytes": 20971528,
+    "references": [
+      "https://www.umpan.com.my/mengenal-identiti-spesies-ikan-kayangan/"
+    ],
+    "frequency": 1.1,
+    "motion": "Swim",
+    "alternateMotion": "Glide",
+    "levels": [
+      {
+        "path": "models/habitat-fauna/barramundi.lod0.glb",
+        "triangles": 15456,
+        "bytes": 3140548,
+        "sha256": "e9faed960d2d8d127046139e6d1fd1a64db24032015fe7aa83f1cc4c7749885e",
+        "textureBytes": 12582912
+      },
+      {
+        "path": "models/habitat-fauna/barramundi.lod1.glb",
+        "triangles": 1854,
+        "bytes": 2629208,
+        "sha256": "af2a9c16a491f7ea005cb2923cb37215ebe27a361a8f580c48034b19d1a5ca48",
+        "textureBytes": 12582912
+      },
+      {
+        "path": "models/habitat-fauna/barramundi.lod2.glb",
+        "triangles": 430,
+        "bytes": 2573132,
+        "sha256": "1ae2dc6ae6957d507e40c7dfdcafb17c05b8f5c8be361811a5b57369ba1f64a6",
+        "textureBytes": 12582912
+      }
+    ]
+  },
+  {
+    "id": "habitat/acropora",
+    "catalogId": "habitat/acropora",
+    "name": "Acropora",
+    "scientific": "Acropora tenuis",
+    "kind": "object",
+    "family": "Corals & sponges",
+    "credit": "Aqua · Henry Luo · MIT",
+    "variant": 2,
+    "sourceTextureBytes": 1048576,
+    "references": [
+      "https://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/acropora-tenuis/",
+      "https://www.coralsoftheworld.org/image/0074_C04_04/",
+      "https://waltsmith.com/PhotoGallery/CulturedCorals/S_Farm_A_tenuis.jpg"
+    ],
+    "levels": [
+      {
+        "path": "models/habitat/acropora.lod0.glb",
+        "triangles": 74000,
+        "bytes": 3852964,
+        "sha256": "f6d775a58ac321ada13eec035a4bf71429bea2f2b2230a99619187d226f9da65",
+        "textureBytes": 1048576
+      },
+      {
+        "path": "models/habitat/acropora.lod1.glb",
+        "triangles": 16100,
+        "bytes": 934968,
+        "sha256": "d0be1d37eab3d75142cc2d81848883dff8e2d35333e0c8733f234a834ef39f95",
+        "textureBytes": 1048576
+      },
+      {
+        "path": "models/habitat/acropora.lod2.glb",
+        "triangles": 7200,
+        "bytes": 632332,
+        "sha256": "b79576720d3d0ef8c9f96560c16ba4620ded2131d675e279f4a59087ad32bc8d",
+        "textureBytes": 1048576
+      }
+    ]
+  },
+  {
+    "id": "habitat/bubble-tip-anemone",
+    "catalogId": "habitat/bubble-tip-anemone",
+    "name": "Bubble-tip anemone",
+    "scientific": "Entacmaea quadricolor",
+    "kind": "plant",
+    "family": "Invertebrates",
+    "credit": "Aqua · Henry Luo · MIT · source dimensions and pigments by nispa and contributors · CC0 1.0",
+    "variant": 0,
+    "sourceTextureBytes": 0,
+    "references": [
+      "https://worldwidecorals.com/products/nexus-burst-bubble-anemone"
+    ],
+    "motion": "Current",
+    "levels": [
+      {
+        "path": "models/habitat/bubble-tip-anemone.lod0.glb",
+        "triangles": 59370,
+        "bytes": 1898736,
+        "sha256": "f8029a229eb01a7149371273f576e57ffb12d1b04d81f647a134d75154d5516f",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/bubble-tip-anemone.lod1.glb",
+        "triangles": 14442,
+        "bytes": 525104,
+        "sha256": "f849e6d5cfcf65df4c48b7b5df00375fcc88f1e569251ea2d8b161ea28a5ff99",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/bubble-tip-anemone.lod2.glb",
+        "triangles": 6969,
+        "bytes": 274172,
+        "sha256": "9b399d63958ef5db54c8cb2ca1778124323b2d67eef4d7baed0b511f2a010603",
+        "textureBytes": 0
+      }
+    ]
+  },
+  {
+    "id": "habitat/carpet-anemone",
+    "catalogId": "habitat/carpet-anemone",
+    "name": "Carpet anemone",
+    "scientific": "Stichodactyla haddoni",
+    "kind": "plant",
+    "family": "Invertebrates",
+    "credit": "Aqua · Henry Luo · MIT · source dimensions and pigments by nispa and contributors · CC0 1.0",
+    "variant": 0,
+    "sourceTextureBytes": 0,
+    "references": [
+      "https://www.underwaterkwaj.com/uw-misc/clowns/Stichodactyla-haddoni.htm"
+    ],
+    "motion": "Current",
+    "levels": [
+      {
+        "path": "models/habitat/carpet-anemone.lod0.glb",
+        "triangles": 96225,
+        "bytes": 3412572,
+        "sha256": "21260b8785abb075fb4048ea7b6c1ce16de212ec7c8ffc5bd031ab6bc8374c4a",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/carpet-anemone.lod1.glb",
+        "triangles": 16062,
+        "bytes": 712572,
+        "sha256": "20c7341235e520f5ef720b69dc8b560f814a6e56456b45ee0728c250de4d7103",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/carpet-anemone.lod2.glb",
+        "triangles": 7284,
+        "bytes": 382956,
+        "sha256": "2187a023fbb6b2dace00f75a270b4a25adbf8d8f7804dc124a9390368105757e",
+        "textureBytes": 0
+      }
+    ]
+  },
+  {
+    "id": "habitat/long-tentacle-anemone",
+    "catalogId": "habitat/long-tentacle-anemone",
+    "name": "Long-tentacle anemone",
+    "scientific": "Macrodactyla doreensis",
+    "kind": "plant",
+    "family": "Invertebrates",
+    "credit": "Aqua · Henry Luo · MIT · source dimensions and pigments by nispa and contributors · CC0 1.0",
+    "variant": 0,
+    "sourceTextureBytes": 0,
+    "references": [
+      "https://commons.wikimedia.org/wiki/File%3AMacrodactyla_doreensis_-_corkscrew-tentacle-anemone-5.jpg"
+    ],
+    "motion": "Current",
+    "levels": [
+      {
+        "path": "models/habitat/long-tentacle-anemone.lod0.glb",
+        "triangles": 55905,
+        "bytes": 1786044,
+        "sha256": "5409491c412022622cc8bb8b07b0aff6107915a01cc97e9eaf3a7213d43dac52",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/long-tentacle-anemone.lod1.glb",
+        "triangles": 13617,
+        "bytes": 494076,
+        "sha256": "9629d0fd12d80f40086bfd20717bd2aa0f2f268dab12e7bc3614af742ae0f896",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/long-tentacle-anemone.lod2.glb",
+        "triangles": 6844,
+        "bytes": 267976,
+        "sha256": "98da206361a774c3d099894996c7e17747762ae317771431fcb03f6249be1677",
+        "textureBytes": 0
+      }
+    ]
+  },
+  {
+    "id": "habitat/magnificent-anemone",
+    "catalogId": "habitat/magnificent-anemone",
+    "name": "Magnificent anemone",
+    "scientific": "Heteractis magnifica",
+    "kind": "plant",
+    "family": "Invertebrates",
+    "credit": "Aqua · Henry Luo · MIT · source dimensions and pigments by nispa and contributors · CC0 1.0",
+    "variant": 0,
+    "sourceTextureBytes": 0,
+    "references": [
+      "https://www.haifuyu.com/product_view_2642.html"
+    ],
+    "motion": "Current",
+    "levels": [
+      {
+        "path": "models/habitat/magnificent-anemone.lod0.glb",
+        "triangles": 111345,
+        "bytes": 4258108,
+        "sha256": "56d1721826dd8679b079b22bac5e1e55f9e6a102216e7a3ddf4cb97b24fce1c4",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/magnificent-anemone.lod1.glb",
+        "triangles": 13812,
+        "bytes": 522956,
+        "sha256": "575fa352cfeb9dd61ef912809a57008e00b929638ec6925b9e114db253bd39cd",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/magnificent-anemone.lod2.glb",
+        "triangles": 6969,
+        "bytes": 274216,
+        "sha256": "4f6c92c5c21cb74701932590751d199141de40aac28262fd67d421c8d4056e20",
+        "textureBytes": 0
+      }
+    ]
+  },
+  {
+    "id": "habitat/ribbon-kelp",
+    "catalogId": "habitat/ribbon-kelp",
+    "name": "Ribbon kelp",
+    "scientific": "Alaria marginata",
+    "kind": "plant",
+    "family": "Water plants",
+    "credit": "Aqua · Henry Luo · MIT · source dimensions and pigments by nispa and contributors · CC0 1.0",
+    "variant": 0,
+    "sourceTextureBytes": 0,
+    "references": [
+      "https://lostcoastoutpost.com/nature/7699/"
+    ],
+    "motion": "Current",
+    "levels": [
+      {
+        "path": "models/habitat/ribbon-kelp.lod0.glb",
+        "triangles": 20736,
+        "bytes": 625188,
+        "sha256": "cc126f464887e30d0e94cee466274dc127d1210f76a4738790d029a7f1622750",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/ribbon-kelp.lod1.glb",
+        "triangles": 6656,
+        "bytes": 209812,
+        "sha256": "0ce47c5cd1a092d8a7f739505d982fe06cadae96a858655905f77f0a141cbe93",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/ribbon-kelp.lod2.glb",
+        "triangles": 1792,
+        "bytes": 63760,
+        "sha256": "a30c8d80c37fd4d930c32a41da92f08c01b7524b92b9488eb3392ba0aba159f0",
+        "textureBytes": 0
+      }
+    ]
+  },
+  {
+    "id": "habitat/sea-lettuce",
+    "catalogId": "habitat/sea-lettuce",
+    "name": "Sea lettuce",
+    "scientific": "Ulva lactuca",
+    "kind": "plant",
+    "family": "Water plants",
+    "credit": "Aqua · Henry Luo · MIT · source dimensions and pigments by nispa and contributors · CC0 1.0",
+    "variant": 0,
+    "sourceTextureBytes": 0,
+    "references": [
+      "https://bih.gov.hk/en/hong-kong-species/seaweeds/index.html"
+    ],
+    "motion": "Current",
+    "levels": [
+      {
+        "path": "models/habitat/sea-lettuce.lod0.glb",
+        "triangles": 32164,
+        "bytes": 941884,
+        "sha256": "1291bd791fe64b7728c2f038e190d4f9aeb5118a02c25e4ed15c5a0d29b80a0d",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/sea-lettuce.lod1.glb",
+        "triangles": 9504,
+        "bytes": 290588,
+        "sha256": "83d01512dd99ff7830107a4173f0d9d8122dc2839050e571ce046221758ed60a",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/sea-lettuce.lod2.glb",
+        "triangles": 3300,
+        "bytes": 107848,
+        "sha256": "770440f11d96007a8c8a3377c9656a6d22f87511e0298689d239dc051cde88f0",
+        "textureBytes": 0
+      }
+    ]
+  },
+  {
+    "id": "habitat/turtle-grass",
+    "catalogId": "habitat/turtle-grass",
+    "name": "Turtle grass",
+    "scientific": "Thalassia testudinum",
+    "kind": "plant",
+    "family": "Water plants",
+    "credit": "Aqua · Henry Luo · MIT · source dimensions and pigments by nispa and contributors · CC0 1.0",
+    "variant": 0,
+    "sourceTextureBytes": 0,
+    "references": [
+      "https://hakaimagazine.com/news/scientists-discover-underwater-pollinator/"
+    ],
+    "motion": "Current",
+    "levels": [
+      {
+        "path": "models/habitat/turtle-grass.lod0.glb",
+        "triangles": 19152,
+        "bytes": 620180,
+        "sha256": "26315b1421e1facc1af8cec6eaf29d03d8c525dc45634ae93089b9d597d6a158",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/turtle-grass.lod1.glb",
+        "triangles": 6992,
+        "bytes": 244576,
+        "sha256": "c852142e21de8c115522599860176459a6b2082f64e7266b16def340e657b12d",
+        "textureBytes": 0
+      },
+      {
+        "path": "models/habitat/turtle-grass.lod2.glb",
+        "triangles": 1976,
+        "bytes": 84060,
+        "sha256": "cf0a439836a9968648b060427bb9ba54a87deaf5a13866bd9a52e245ad37f46a",
+        "textureBytes": 0
       }
     ]
   },

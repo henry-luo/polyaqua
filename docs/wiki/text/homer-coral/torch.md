@@ -1,4 +1,3 @@
-models: aquaria/torch-coral
 phylum: Cnidaria
 class: Anthozoa
 order: Scleractinia (stony corals)

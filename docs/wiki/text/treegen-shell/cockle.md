@@ -1,4 +1,3 @@
-models: aquaria/shell
 scientific: Cerastoderma edule
 phylum: Mollusca
 class: Bivalvia (bivalves)

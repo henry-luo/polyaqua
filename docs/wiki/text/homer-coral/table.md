@@ -1,4 +1,3 @@
-models: aquaria/table-acropora
 phylum: Cnidaria
 class: Anthozoa
 order: Scleractinia (stony corals)

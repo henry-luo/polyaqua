@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import {readFileSync,existsSync} from 'node:fs';
+import {aliases} from '../src/aliases.js';
+import {readFileSync,existsSync,readdirSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {read} from '../src/glb.js';
 import {textureBytes} from '../tools/texture.mjs';
@@ -10,6 +11,13 @@ const catalog=JSON.parse(readFileSync('data/models.json'));
 const sync=JSON.parse(readFileSync('sync.json'));
 assert.equal(catalog.length,sync.models);
 assert.equal(new Set(catalog.map(m=>m.id)).size,catalog.length);
+const ids=new Set(catalog.map(m=>m.id));
+assert.deepEqual(new Set(Object.keys(sync.revisions)),ids);
+for(const [old,id] of Object.entries(aliases)) {
+  assert(!ids.has(old) && ids.has(id),old);
+  assert(readFileSync('docs/wiki/'+old+'.html','utf8').includes('../'+id+'.html'),old);
+}
+assert.equal(readdirSync('models',{recursive:true}).filter(f=>f.endsWith('.glb')).length,sync.files);
 const errors=new Map(), warnings=new Set();
 let files=0,bytes=0;
 for(const m of catalog) {
@@ -29,6 +37,17 @@ for(const m of catalog) {
     assert.equal(textureBytes(d,data),l.textureBytes,l.path);
     assert.equal(d.extras.id,m.id);
     assert.equal(d.extras.level,level);
+    if(m.id==='habitat-fauna/barramundi' || m.id.startsWith('habitat/')) {
+      assert(m.scientific && m.references?.length,m.id);
+      assert.equal(d.extras.scientificName,m.scientific);
+      const attrs=d.meshes[0].primitives[0].attributes;
+      if(m.kind==='plant') assert(attrs._FLEX!=null && m.motion==='Current',m.id);
+      if(m.kind==='fish') {
+        assert(attrs._FISHMOTION!=null && attrs._FISHDIRECTION!=null,m.id);
+        assert.equal(m.alternateMotion,'Glide');
+        assert.equal(d.nodes[0].scale[0],.6);
+      }
+    }
     assert.equal(d.extras.commonName,m.name);
     assert(!JSON.stringify(d).match(/file:\/\/|\/Users\/|\/private\/|\.\.\//),m.id);
     for(const resource of [...(d.images||[]),...d.buffers]) assert(!resource.uri);
@@ -64,6 +83,7 @@ assert.equal(errors.size,0);
 // Catch vertically mirrored texture atlases. These vertices are known from
 // the original glTF inputs before conversion to the renderer convention.
 for(const [id,u,v] of [
+  ['habitat-fauna/barramundi',.06152437627315521,.232471227645874],
   ['nachat-fish/kakurekumanomi',.0003937007859349251,.625],
   ['world-fish/pterois-volitans',.0005268703680485487,.625],
   ['aqua-sea/sea-turtle',.6693522334098816,.19511711597442627]

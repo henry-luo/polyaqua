@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {Matrix4,Vector3,Quaternion,Color} from 'three';
 import {Binary,read as decode} from '../src/glb.js';
+import {aliases} from '../src/aliases.js';
 import {textureBytes} from './texture.mjs';
 
 const source=realpathSync(process.argv[2]), raw=resolve(process.argv[3]);
@@ -15,13 +16,28 @@ const hash=b=>createHash('sha256').update(b).digest('hex');
 const read=p=>JSON.parse(readFileSync(join(source,p)));
 const inventory=readFileSync(join(source,'aqua/LOD.tsv'),'utf8').trim().split(/\r?\n/);
 const header=inventory.shift().split('\t');
+const tankOnly=process.argv.includes('--tank');
 const rows=inventory.map(line=>Object.fromEntries(line.split('\t').map((v,i)=>[header[i],v])));
 const registry=read('asset/models.json').models;
 const world=read('asset/models/world-fish/index.json');
 const sources=read('asset/aquarium/manifest.json');
 const gallery=read('asset/models/nachat/index.json');
-const shaders=new Set(), publicSources={};
-const catalog=[];
+// Population models are registered in World HD separately from the tank library.
+const barra='habitat-fauna/barramundi';
+const specimen=read('world/catalog/models.json').models['aqua:'+barra];
+const original=read('aqua/assets/models/source-fish/metadata.json').barramundi;
+if(specimen?.kind!=='fish' || !specimen.scientific) throw Error('Missing World HD entry for '+barra);
+// Check the separate population profile against the measurements in SHORELIFE.md.
+rows.push({...specimen,id:barra,catalog_id:barra,shared_texture_bytes:20971528,
+  L0_triangles:15456,L1_triangles:1854,L2_triangles:430});
+const tank=id=>id.startsWith('habitat/') || id===barra;
+const prior=file=>JSON.parse(readFileSync(join(root,file)));
+const keep=id=>!Object.hasOwn(aliases,id) && !tank(id);
+const previous=tankOnly?prior('sync.json'):null;
+const publicSources=tankOnly?Object.fromEntries(Object.entries(prior('data/sources.json')).filter(([id])=>keep(id))):{};
+const shaders=new Set();
+const catalog=tankOnly?prior('data/models.json').filter(m=>keep(m.id)):[];
+const revisions=Object.fromEntries(catalog.map(m=>[m.id,previous.revisions[m.id]]));
 const base='https://github.com/henry-luo/polyaqua/blob/main/NOTICE.md';
 const turtle='Sea Turtle by Eloi (https://sketchfab.com/Eloiart), https://sketchfab.com/3d-models/sea-turtle-23dcb315dea44f5082b020b04710bd31, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · adapted mesh, pose, maps and levels';
 function credit(id,key) {
@@ -29,20 +45,22 @@ function credit(id,key) {
   if (key.startsWith('world-fish/')) return 'World Fish GLB · codepawl · CC0 1.0';
   if (id.startsWith('nachat-') || /^aquascaping\/[kr]\d$/.test(id)) return 'Aquarium gallery · Nachat · CC0 1.0';
   if (id==='aqua-sea/bigfin-squid') return 'Aqua · MIT · measurements and maps from Nachat · CC0 1.0';
-  if (id==='aquaria/acropora') return 'Aqua · Henry Luo · MIT';
-  if (id.startsWith('aquaria/') || id.startsWith('aquascaping/seiryu')) return 'Aquaria · MIT · object assets CC0 1.0';
+  if (id==='habitat/acropora') return 'Aqua · Henry Luo · MIT';
+  if (id===barra) return 'Aqua · Henry Luo · MIT · Barramundi Fish by Microsoft · CC0 1.0';
+  if (id.startsWith('habitat/')) return 'Aqua · Henry Luo · MIT · source dimensions and pigments by nispa and contributors · CC0 1.0';
+  if (id.startsWith('aquascaping/seiryu')) return 'Aquaria · MIT · object assets CC0 1.0';
   if (id.startsWith('aquascaping/')) return 'Rock · MIT · Poly Haven textures CC0 1.0';
   if (/^(kelp-fish|serenity)\//.test(id) && !id.endsWith('/vent')) return 'Kelp · mrdoob · MIT';
   if (/^(treegen-shell|homer-coral|plant2)\//.test(id)) return 'Aqua · MIT · includes ProcThreeTree adaptations';
   return 'Aqua · Henry Luo · MIT';
 }
-const references=new Map([['aquaria/acropora',[
+const references=new Map([['habitat/acropora',[
   'https://www.coralsoftheworld.org/species_factsheets/species_factsheet_summary/acropora-tenuis/',
   'https://www.coralsoftheworld.org/image/0074_C04_04/',
   'https://waltsmith.com/PhotoGallery/CulturedCorals/S_Farm_A_tenuis.jpg'
 ]]]);
 for(const doc of ['AQUATIC','COMMUNITY','SWIMMERS','NEW-ANIMALS','ORNAMENTALS',
-    'TROPICALS','SEAWATER','SCENERY','WORLD_FISH_REVIEW']) {
+    'TROPICALS','SEAWATER','SCENERY','SHORELIFE','WORLD_FISH_REVIEW']) {
   for(const line of readFileSync(join(source,'aqua',doc+'.md'),'utf8').split('\n')) {
     if(!line.startsWith('|')) continue;
     if (doc==='SCENERY') {
@@ -51,14 +69,21 @@ for(const doc of ['AQUATIC','COMMUNITY','SWIMMERS','NEW-ANIMALS','ORNAMENTALS',
       if(id && urls.length) references.set(id,urls);
       continue;
     }
-    const preview=line.match(/\((?:previews|review)\/(?:aquatic|scenery|world-fish)\/([a-z0-9-]+)\.webp\)/);
+    const preview=line.match(/\((?:previews|review)\/(?:aquatic|scenery|shorelife|world-fish)\/([a-z0-9-]+)\.webp\)/);
     if(!preview) continue;
     const links=[...line.matchAll(/\]\((https:\/\/[^)\s]+)\)/g)].map(match=>match[1])
       .filter(url=>!/[?&](token|key|sig|signature|expires|auth)=/i.test(url));
-    if(links.length) references.set(preview[1],links);
+    if(links.length) {
+      const key=doc==='SHORELIFE'?(preview[1]==='barramundi'?barra:'habitat/'+preview[1]):preview[1];
+      references.set(key,links);
+    }
   }
 }
 function recordSource(id,key) {
+  if(id===barra) {
+    publicSources[id]=[{url:original.manifest.credit.source,sha256:original.source_sha256}];
+    return;
+  }
   const fish=world.models.find(m=>m.id===key);
   if (fish) {
     const {original,sha256,skinHash}=fish;
@@ -122,10 +147,10 @@ function pack(info,r,start,count,level,file) {
     if(images.has(id)) return images.get(id);
     const t=r.textures.find(t=>t.id===id);
     if(!t) throw Error('Missing texture '+id);
-    const path=realpathSync(t.src.startsWith('file:')?fileURLToPath(t.src):resolve(source,'aquaria',t.src));
+    const path=realpathSync(t.src.startsWith('file:')?fileURLToPath(t.src):resolve(source,'aqua',t.src));
     const rel=path.slice(source.length+1);
-    const tissue=info.id==='aquaria/acropora' && rel==='aqua/assets/acropora/tissue.png';
-    if(!path.startsWith(source+'/') || (!tissue && !/^(asset\/(models\/(nachat|world-fish)|creature\/squid)|rock\/assets\/(rockery|aquascaping)|aquaria\/assets\/models\/textures|serenity\/assets\/kelp)\/[\w./-]+\.(png|webp|jpg)$/.test(rel))) throw Error('Unexpected image '+rel);
+    const tissue=info.id==='habitat/acropora' && rel==='aqua/assets/acropora/tissue.png';
+    if(!path.startsWith(source+'/') || (!tissue && !/^(asset\/(models\/(nachat|world-fish)|creature\/squid)|rock\/assets\/(rockery|aquascaping)|aqua\/assets\/models\/textures|serenity\/assets\/kelp)\/[\w./-]+\.(png|webp|jpg)$/.test(rel))) throw Error('Unexpected image '+rel);
     let data=readFileSync(path),ext=extname(path).slice(1);
     if (level && rel.startsWith('rock/assets/rockery/')) {
       data=execFileSync('cwebp',['-quiet','-q','93','-resize',level===1?'1024':'512','0',path,'-o','-'],{maxBuffer:10000000});
@@ -204,7 +229,7 @@ function pack(info,r,start,count,level,file) {
       node.extensions={EXT_mesh_gpu_instancing:instances(bin,g.instances)};
       scale=.001;
     }
-    if (info.id.startsWith('aquaria/')) {
+    if (info.id.startsWith('habitat/')) {
       scale=r.height||1;
       if(g.transform) {
         node.matrix=new Matrix4().makeScale(scale,scale,scale).multiply(new Matrix4().fromArray(g.transform)).toArray();
@@ -224,10 +249,11 @@ function pack(info,r,start,count,level,file) {
 }
 mkdirSync(join(root,'src/glsl'),{recursive:true});
 for(const row of rows) {
+  if(tankOnly && !tank(row.id)) continue;
   const id=row.id, key=row.catalog_id, file=id.replace('/','--')+'.json';
   if(!/^[a-z0-9_-]+\/[a-zA-Z0-9_-]+$/.test(id)) throw Error(id);
   const r=JSON.parse(readFileSync(join(raw,file)));
-  if(!registry[key] || id!==r.id) throw Error(id);
+  if(id!==r.id || (id!==barra && !registry[key])) throw Error(id);
   const info={id,catalogId:key,name:row.label,scientific:row.scientific||registry[key].scientific||undefined,
     kind:row.kind,family:r.family,habitat:r.habitat||undefined,credit:credit(id,key),
     variant:r.variant,sourceTextureBytes:+row.shared_texture_bytes,
@@ -239,6 +265,9 @@ for(const row of rows) {
       (row.kind==='coral' && !['blue-tube-sponge','coral-rubble','giant-barrel-sponge'].includes(id.split('/')[1])) ||
       (row.kind==='object' && id.startsWith('aqua-sea/')) ? 'Current' : undefined),
     levels:[]};
+  // Texture names contain content digests. Exclude the authoring checkout path.
+  revisions[id]=id===barra?'sha256:'+hash(JSON.stringify({...r,
+    textures:r.textures.map(t=>({...t,src:t.src.split('/').at(-1)}))})):registry[key].revision;
   recordSource(id,key);
   mkdirSync(join(root,'models',id.split('/')[0]),{recursive:true});
   const counts=r.parts?.length?r.parts:Array(3).fill(r.geometry.length/3);
@@ -246,7 +275,7 @@ for(const row of rows) {
   for(const [level,count] of counts.entries()) {
     const item=pack(info,r,start,count,level,file);
     const expected=+row['L'+level+'_triangles'];
-    if(item.triangles!==expected && !(id.startsWith('aquaria/') && id!=='aquaria/acropora' && item.triangles<expected)) throw Error('Unexpected triangles '+id);
+    if(item.triangles!==expected) throw Error('Unexpected triangles '+id);
     info.levels.push(item);
     start+=count;
   }
@@ -254,9 +283,12 @@ for(const row of rows) {
   if(catalog.length%50===0) console.log('Packed',catalog.length);
 }
 const json=(file,data)=>writeFileSync(join(root,file),JSON.stringify(data,null,2)+'\n');
+catalog.sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
 json('data/models.json',catalog);
 json('data/sources.json',publicSources);
-json('sync.json',{schema:1,inventory:hash(readFileSync(join(source,'aqua/LOD.tsv'))),
-  models:catalog.length,files:catalog.length*3,worldFish:world.commit,
-  revisions:Object.fromEntries(rows.map(row=>[row.id,registry[row.catalog_id].revision]))});
-console.log('GLBs',catalog.length*3,'shaders',shaders.size);
+json('sync.json',{schema:1,
+  inventory:tankOnly?previous.inventory:hash(readFileSync(join(source,'aqua/LOD.tsv'))),
+  ...(tankOnly?{tankInventory:hash(JSON.stringify(rows.filter(row=>tank(row.id))))}:{}),
+  models:catalog.length,files:catalog.length*3,worldFish:tankOnly?previous.worldFish:world.commit,
+  revisions:Object.fromEntries(catalog.map(m=>[m.id,revisions[m.id]]))});
+console.log('GLBs',catalog.length*3,'shaders written',shaders.size);

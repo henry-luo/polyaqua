@@ -1,4 +1,3 @@
-models: aquaria/zoanthids
 phylum: Cnidaria
 class: Anthozoa
 order: Zoantharia (zoanthids)

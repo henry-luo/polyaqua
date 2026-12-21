@@ -1,4 +1,3 @@
-models: aquaria/plating-montipora
 phylum: Cnidaria
 class: Anthozoa
 order: Scleractinia (stony corals)

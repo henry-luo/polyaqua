@@ -14,6 +14,7 @@
 import {writeFileSync, mkdirSync, readFileSync, existsSync, readdirSync, unlinkSync, rmdirSync} from 'node:fs';
 import {join, dirname} from 'node:path';
 import {WIKI, catalog, texts, pageKey} from './wiki-text.mjs';
+import {aliases} from '../src/aliases.js';
 import {categories, svg, number, bytes} from '../src/ui.js';
 
 const check = process.argv.includes('--check');
@@ -208,7 +209,8 @@ ${cards.join('\n')}
 </main>
 <script>
 // Older links named the model in the hash: docs/wiki/#aqua-life/axolotl&lod=2.
-const [id,option]=location.hash.slice(1).split('&');
+const [key,option]=location.hash.slice(1).split('&');
+const id=${JSON.stringify(aliases)}[key]??key;
 if(id && document.querySelector('#cards a[href="'+CSS.escape(id)+'.html"]'))
   location.replace(id+'.html'+(/^lod=[12]$/.test(option||'')?'#'+option:''));
 const filter=document.getElementById('filter'), family=document.getElementById('family');
@@ -241,10 +243,24 @@ rows.forEach((row, i) => {
   writeFileSync(file, page(row, i));
 });
 if (!check) {
-  // Pages of models no longer in the catalog go.
+  // Preserve bookmarks to the former tank pages, including their LOD.
+  for(const [old,id] of Object.entries(aliases)) {
+    if(!byId.has(id) || byId.has(old)) throw Error('Invalid alias '+old);
+    const file=join(WIKI,old+'.html');
+    mkdirSync(dirname(file),{recursive:true});
+    writeFileSync(file,`<!doctype html>
+<meta charset="utf-8">
+<title>${esc(byId.get(id).name)} · PolyAqua</title>
+<a href="${href(id)}">${esc(byId.get(id).name)}</a>
+<script>location.replace('${href(id)}'+location.hash)</script>
+`);
+  }
   for (const group of readdirSync(WIKI, {withFileTypes: true}).filter(d => d.isDirectory() && d.name !== 'text')) {
     const dir = join(WIKI, group.name);
-    for (const f of readdirSync(dir)) if (f.endsWith('.html') && !byId.has(`${group.name}/${f.slice(0, -5)}`)) unlinkSync(join(dir, f));
+    for (const f of readdirSync(dir)) {
+      const id=group.name+'/'+f.slice(0,-5);
+      if (f.endsWith('.html') && !byId.has(id) && !aliases[id]) unlinkSync(join(dir,f));
+    }
     if (!readdirSync(dir).length) rmdirSync(dir);
   }
   writeFileSync(join(WIKI, 'index.html'), index());
