@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081b25">
+<link rel="icon" href="../../mark.svg">
+<title>PolyAqua Wiki</title>
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="wiki.css">
+<script type="module" src="wiki.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="../../mark.svg" width="38" alt=""><span>Poly<span class="aqua">Aqua</span></span> <small>Wiki</small></a>
+  <div class="grow"></div>
+  <a class="editor-link" data-icon="cube" href="../../">3D editor</a>
+  <a href="https://github.com/henry-luo/polyaqua" data-icon="github" target="_blank" rel="noopener" aria-label="GitHub repository"><span>GitHub</span></a>
+</header>
+<main>
+  <p id="status" role="status">Loading catalog…</p>
+  <section hidden>
+    <div class="row"><h1>Aquatic models</h1><span id="total"></span></div>
+    <label class="search" data-icon="search"><input id="filter" type="search" placeholder="Search names, categories or IDs" aria-label="Search models"></label>
+    <div id="cards"></div>
+    <p id="empty" hidden>No matching models.</p>
+  </section>
+  <article hidden>
+    <a href="./">← All models</a>
+    <div class="eyebrow" id="group"></div>
+    <h1 id="detailName" tabindex="-1"></h1>
+    <i id="latin"></i>
+    <img id="views" width="960" height="200" alt="Front, side and three-quarter views">
+    <div id="metrics"></div>
+    <p id="credit"></p>
+    <div id="photos"></div>
+    <a href="https://github.com/henry-luo/polyaqua/blob/main/NOTICE.md">Sources and licenses ↗</a>
+  </article>
+</main>
+</body>
+</html>

@@ -11,7 +11,8 @@ export function serve(port = 0) {
   const server = createServer(async (req, res) => {
     try {
       const url = new URL(req.url, 'http://localhost');
-      const name = decodeURIComponent(url.pathname.slice(1)) || 'index.html';
+      const path = decodeURIComponent(url.pathname.slice(1));
+      const name = url.pathname.endsWith('/') ? path+'index.html' : path;
       if (name.split('/').some(s => s.startsWith('.') || s === 'node_modules')) throw Error();
       const file = resolve(root, name);
       if (!file.startsWith(resolve(root)+sep)) throw Error();

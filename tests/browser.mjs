@@ -76,6 +76,7 @@ await chrome(async(page,url)=>{
       clips:names.length>1?names.map((name,i)=>[name,String(i===selected)]):[]});
   }
   await ready('aqua-sea/flame-angel',0);
+  assert.equal(await page.$eval('#wiki-link',a=>a.href),url+'docs/wiki/#aqua-sea/flame-angel');
   await checkClips(['Swim','Glide']);
   await page.click('#clips button:last-child');
   await checkClips(['Swim','Glide'],1);
@@ -116,6 +117,7 @@ await chrome(async(page,url)=>{
   for(const level of [2,1,0]) {
     await page.click('[data-level="'+level+'"]');
     await ready('aqua-life/axolotl',level);
+    assert.equal(await page.$eval('#wiki-link',a=>a.href),url+'docs/wiki/#aqua-life/axolotl'+(level?'&lod='+level:''));
     await checkClips(['Crawl','Idle'],1);
   }
   await page.click('#wire');
@@ -181,8 +183,20 @@ await chrome(async(page,url)=>{
   await page.click('.item[data-id="aqua-sea/bottlenose"]');
   await ready('aqua-sea/bottlenose',1);
   assert(await page.evaluate(()=>document.body.scrollWidth<=innerWidth && document.body.scrollHeight<=innerHeight));
+  await page.goto(url+'docs/wiki/#aqua-life/axolotl&lod=2');
+  await page.waitForSelector('article:not([hidden])');
+  assert.equal(await page.$eval('.editor-link',a=>a.href),url+'#aqua-life/axolotl&lod=2');
+  assert.equal(await page.$eval('#detailName',el=>el.textContent),'Axolotl');
+  await page.$eval('#views',img=>img.decode());
+  await page.click('header .brand');
+  await page.waitForSelector('#filter',{visible:true});
+  assert.equal(await page.$$eval('#cards .item',cards=>cards.length),650);
+  await page.type('#filter','Centropyge loricula');
+  await page.click('#cards .item:not([hidden])');
+  await page.waitForSelector('article:not([hidden])');
+  assert.equal(await page.$eval('.editor-link',a=>a.href),url+'#aqua-sea/flame-angel');
   assert.deepEqual(failures,[]);
-  console.log('Desktop and mobile controls passed');
+  console.log('Desktop and mobile controls and wiki links passed');
   await page.goto(url+'tools/bake.html');
   const ids=await page.evaluate(async()=>{
     const lib=await import('/src/aqua.js');

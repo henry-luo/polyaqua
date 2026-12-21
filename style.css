@@ -12,6 +12,7 @@ svg{width:18px;height:18px;flex:none}
 header,.row,footer,.controls,.brand,.segmented,.search,.top,.download{display:flex;align-items:center}
 header{border-bottom:1px solid var(--line);padding:0 26px;height:70px;flex:none;gap:4px;background:#081b25;z-index:5}
 .brand{gap:10px;letter-spacing:-1px;font-size:23px;font-weight:680}
+.brand .aqua{color:var(--mint)}
 .quiet,#share{color:#c2d4db}
 .grow{flex:1;min-width:0}
 .download{position:relative;margin-left:12px}
@@ -92,7 +93,8 @@ body.wide :is(aside,header,footer){display:none}
 @media(max-width:1080px){.guide,.levels button span{display:none}.top{padding:24px 24px 0}.brand{font-size:21px}}
 @media(max-width:860px){
   header{padding:0 14px;height:60px;gap:2px}
-  header span,.quiet{display:none}
+  header .quiet span,#share span,header .quiet:not(#wiki-link){display:none}
+  #wiki-link{padding:7px}
   #browse,#close{display:flex}
   #browse{margin-left:12px;background:#ffffff0d}
   aside{display:none;position:absolute;left:0;top:60px;bottom:0;width:min(370px,94vw)}
@@ -129,5 +131,9 @@ body.wide :is(aside,header,footer){display:none}
   footer{padding:0 12px 0 3px;gap:9px;font-size:12px;min-height:48px}
   footer button{gap:4px}
   kbd{display:none}
+}
+@media(max-width:380px){
+  #browse span{display:none}
+  #browse{margin-left:0}
 }
 @media(max-height:560px){.top{display:flex;padding:10px 16px 0}.levels{margin:0}.levels button span{display:none}.controls{padding:2px 0 10px}h1{font-size:22px;margin:2px 0}#latin{font-size:14px}footer{display:none}.filters{padding:6px 14px}.search{margin:5px 0}}

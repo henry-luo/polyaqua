@@ -2,7 +2,7 @@
 
 Explore **650 aquatic models** in your browser and download any one as a GLB. Rotate a flame angelfish, watch a turtle swim or inspect the structure of a branching coral. Each model comes in three levels of detail.
 
-**[Open PolyAqua](https://henry-luo.github.io/polyaqua/)** · [Clownfish](https://henry-luo.github.io/polyaqua/#nachat-fish/kakurekumanomi) · [Axolotl](https://henry-luo.github.io/polyaqua/#aqua-life/axolotl) · [Red lionfish](https://henry-luo.github.io/polyaqua/#world-fish/pterois-volitans) · [Anchor hammer](https://henry-luo.github.io/polyaqua/#homer-coral/hammer)
+**[Open PolyAqua](https://henry-luo.github.io/polyaqua/)** · **[Wiki](https://henry-luo.github.io/polyaqua/docs/wiki/)** · [Clownfish](https://henry-luo.github.io/polyaqua/#nachat-fish/kakurekumanomi) · [Axolotl](https://henry-luo.github.io/polyaqua/#aqua-life/axolotl) · [Red lionfish](https://henry-luo.github.io/polyaqua/#world-fish/pterois-volitans) · [Anchor hammer](https://henry-luo.github.io/polyaqua/#homer-coral/hammer)
 
 [![PolyAqua showing a flame angelfish with Swim and Glide controls](docs/viewer.png)](https://henry-luo.github.io/polyaqua/)
 
