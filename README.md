@@ -123,12 +123,15 @@ The release includes the extracted geometry, shaders, previews, viewer and expor
 
 | Project | Subjects | Models |
 |---|---|---:|
-| [PolyPlant](https://github.com/henry-luo/polyplant) | Trees, shrubs, grasses, ferns, crops and climbers | 978 |
-| [PolyFlora](https://github.com/henry-luo/polyflora) | Flowers, succulents, cacti, orchids, wildflowers, mushrooms, cones and nuts | 1,194 |
+| [PolyPlant](https://github.com/henry-luo/polyplant) | Trees, shrubs, grasses, ferns, crops, climbers, mosses and other plants | 1,549 |
+| [PolyFlora](https://github.com/henry-luo/polyflora) | Flowers, succulents, cacti, orchids, wildflowers, mushrooms, cones and nuts | 1,206 |
 | [PolyAqua](https://github.com/henry-luo/polyaqua) | Fish, corals, invertebrates, marine mammals, water plants and aquarium scenery | 626 |
 | [PolyAnimal](https://github.com/henry-luo/polyanimal) | Insects, arachnids, molluscs, reptiles, amphibians, myriapods and crustaceans, with their life stages | 1,553 |
+| **Total** | | **4,934** |
 
-PolyWorld's shared catalog holds 6,421 models, and 2,098 of them are still to be released. Coming soon are **PolyGarden**, to design gardens and walk through them, **PolyInterior**, with 600 interior designs from around the world, and **PolyStudio**, an offline editor for every PolyWorld model, developed in Lambda Script. [Read more on PolyWorld](https://github.com/henry-luo/polyworld#coming-soon).
+After counting shared models once, the four libraries cover **4,906 of the 6,421 entries** in [PolyWorld's shared catalog](https://github.com/henry-luo/polyworld#one-catalog). The remaining 1,515 entries await standalone release.
+
+Coming soon are **PolyGarden**, to design gardens and walk through them, **PolyInterior**, with 600 interior designs from around the world, and **PolyStudio**, an offline editor for every PolyWorld model, developed in Lambda Script. [Read more on PolyWorld](https://github.com/henry-luo/polyworld#coming-soon).
 
 ## Licenses
 
